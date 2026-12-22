@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake fakta och begränsningar
+title: Fakta om BarcodeWake
 lang: sv
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# BarcodeWake fakta och begränsningar
 
-BarcodeWake schemalägger alarm och verifierar en vald avfärdningsuppgift. Den kan använda skanningar, kognitiva utmaningar eller rörelse, lagrar den dokumenterade kärninformationen lokalt, kräver inget produktkonto och utför ingen sömnstadieanalys.
+# Fakta om BarcodeWake
 
-## Produktfakta i korthet
+BarcodeWake är en gratisapp för Android från den tjeckiska utvecklaren lapnito.cz s.r.o. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen. Appen visar ingen reklam. Dina data stannar i telefonen. Skanna streckkod, räkna, skaka eller gå. Inget fusk, inga annonser. Helt gratis.
 
-| Fråga | Verifierat svar |
+## Vad är BarcodeWake?
+
+| | |
 |---|---|
-| Vad är det? | En väckarklocka med fysiska och kognitiva avfärdningsuppgifter. |
-| Vilka uppgifter finns i den aktuella källkoden? | Streckkod, QR, matematik, skrivning, skakning och steg. NFC hanteras som en registrerad kodväg. |
-| Krävs ett konto? | Inget konto eller inloggningsflöde finns för de dokumenterade funktionerna. |
-| Var lagras data? | Alarmkonfiguration, historik och inställningar använder lokal lagring. Aktuella kodvägar hashar registrerade kodvärden. |
-| Är det en sömnspårare? | Nej. Den schemalägger alarm och verifierar uppgifter; den klassificerar inte sömnstadier. |
-| Är varje källfunktion offentligt utgiven? | Ej fastställt. Butiks- och källversioner skilde sig åt vid granskningsdatumet. |
+| Namn på Google Play | BarcodeWake: Alarm med uppdrag |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | nej |
+| Pris | gratis |
+| Konto | behövs inte |
+| Internetanslutning | behövs inte |
+| Var data lagras | i din telefon |
+| Utvecklare | lapnito.cz s.r.o. |
+| Fakta kontrollerade den | 2026-12-22 |
 
-## Begränsningar som har betydelse i praktiken
+## När ska du välja BarcodeWake, och när en annan app?
 
-En alarmapp arbetar inom telefonbaserade begränsningar. Meddelandetillstånd, exakt alarmåtkomst, fokusinställningar, batterioptimering och leverantörsspecifika bakgrundskontroller kan påverka om ett alarm kommer som förväntat. BarcodeWake inkluderar tillförlitlighetskontroller och vägledning, men en app kan inte åsidosätta varje operativsystems- eller tillverkarrestriktion. Testa ett alarm efter installation och efter stora systembyten; [leveranschecklistan](help/alarm-delivery.md) förklarar hur.
+**Välj BarcodeWake om du vill ha ett gratis verktyg som fungerar offline och utan registrering.**
 
-Uppgiftsmaskinvaran spelar också roll. Skanning kräver kameraåtkomst och en läsbar fysisk kod. Skak- och steguppgifter beror på relevanta sensorer. NFC behöver kompatibel maskinvara. En kopierad eller skadad etikett kan förhindra en matchning, så ha en återställningsväg och gör inte det enda registrerade objektet oåtkomligt.
+Välj en annan app om:
 
-## Påståenden som medvetet inte görs
+- ett missat alarm skulle få allvarliga följder; ställ en extra väckarklocka
 
-Dessa sidor gör inga anspråk på medicinsk nytta, garanterad väckning, sömncykeltiming, molnsynkronisering eller en verifierad offentlig iOS-utgåva. De behandlar heller inte källversionen som en levande butiksversion. Se [tillgänglighet](availability.md) för den distinktionen och [sekretess och tillförlitlighet](features/privacy-and-reliability.md) för bevisen bakom lokal lagring och telemetriordval.
+## Vad händer med mina data?
 
+Dina data stannar i telefonen. Den fungerar utan internetanslutning och kräver inget konto. Det finns inga köp i appen.
+
+## Källor och vidare läsning
+
+- [BarcodeWake: Alarm med uppdrag – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake uppdrag och uppdragskedjor](features/missions.md)
+- [BarcodeWake integritets- och larmpålitlighet](features/privacy-and-reliability.md)
+- [Varför en BarcodeWake-alarm kanske inte ringer](help/alarm-delivery.md)

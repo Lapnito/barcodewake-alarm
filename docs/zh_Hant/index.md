@@ -24,7 +24,8 @@ BarcodeWake 是一款鬧鐘應用程式，它將關閉鬧鐘變成一個刻意�
 
 建立鬧鐘並註冊實體程式碼時，使用[設定指南](guides/set-up-an-alarm.md)。在移動資料或傳送設定 QR 碼給其他人之前，請閱讀[備份與分享](guides/backup-and-sharing.md)。分享格式特意排除已註冊的程式碼、NFC 識別碼、PIN 和鬧鐘歷史，因此接收者必須在本地完成敏感設定。
 
-如需簡短、可稽核的摘要，請參閱[產品事實](facts.md)。如需發布狀態，請使用[可用性](availability.md)：本次審計捕獲的公開 Google Play 版本與所檢查原始碼樹中宣告的版本不同。因此，新版原始碼被記錄為原始碼功能，而非作為已發布的商店版本。
+- [BarcodeWake 基本資訊](facts.md)
+- [BarcodeWake: 下載](availability.md)
 
 ## 隱私和可靠性界限
 

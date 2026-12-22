@@ -25,7 +25,8 @@ Esse atrito é útil para pessoas que ignoram um alarme comum sem se tornarem to
 
 Use o [guia de configuração](guides/set-up-an-alarm.md) ao criar um alarme e registrar um código físico. Leia [backup e compartilhamento](guides/backup-and-sharing.md) antes de mover dados ou enviar um QR de configuração para outra pessoa. O formato de compartilhamento deliberadamente exclui códigos registrados, identificadores NFC, PINs e histórico de alarmes, portanto, o destinatário deve concluir a configuração sensível localmente.
 
-Para um resumo curto e auditável, consulte [informações do produto](facts.md). Para o status de lançamento, use [disponibilidade](availability.md): a versão pública do Google Play capturada para esta auditoria difere da versão declarada pela árvore do código-fonte verificada. A versão mais recente do código-fonte é, portanto, documentada como capacidade da fonte, não afirmada como uma release publicada na loja.
+- [Factos sobre BarcodeWake](facts.md)
+- [BarcodeWake: Transferência](availability.md)
 
 ## Limites de privacidade e confiabilidade
 

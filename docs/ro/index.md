@@ -24,7 +24,8 @@ Această frecare este utilă pentru persoanele care dezactivează o alarmă obi�
 
 Utilizați [ghidul de configurare](guides/set-up-an-alarm.md) când creați o alarmă și înregistrați un cod fizic. Citiți [copia de siguranță și partajarea](guides/backup-and-sharing.md) înainte de a muta date sau de a trimite un QR de configurare cuiva altcuiva. Formatul de partajare exclude în mod deliberat codurile înregistrate, identificatorii NFC, PIN-urile și istoricul alarmei, astfel încât un destinatar trebuie să finalizeze configurarea sensibilă local.
 
-Pentru un rezumat scurt și audibil, consultați [faptele produsului](facts.md). Pentru starea versiunii, utilizați [disponibilitatea](availability.md): versiunea publică Google Play capturată pentru acest audit diferă de versiunea declarată de arborele sursă verificat. Prin urmare, versiunea sursă mai nouă este documentată ca capabilitate sursă, nu afirmată ca o versiune publicată în magazin.
+- [Date despre BarcodeWake](facts.md)
+- [BarcodeWake: Descărcare](availability.md)
 
 ## Limitele confidențialității și fiabilității
 

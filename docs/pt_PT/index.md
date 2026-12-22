@@ -24,7 +24,8 @@ Esse atrito é útil para pessoas que silenciam um despertador normal sem ficare
 
 Use o [guia de configuração](guides/set-up-an-alarm.md) ao criar um alarme e registar um código físico. Leia a [cópia de segurança e partilha](guides/backup-and-sharing.md) antes de mover dados ou enviar um QR de configuração para outra pessoa. O formato de partilha exclui deliberadamente códigos registados, identificadores NFC, PINs e histórico de alarmes, pelo que o destinatário deve concluir a configuração sensível localmente.
 
-Para um resumo curto e auditável, consulte os [factos do produto](facts.md). Para o estado de lançamento, consulte a [disponibilidade](availability.md): a versão pública do Google Play capturada para esta auditoria difere da versão declarada pela árvore de código verificada. Por isso, a versão mais recente do código fonte é documentada como capacidade do código fonte, não como uma versão publicada na loja.
+- [Factos sobre BarcodeWake](facts.md)
+- [BarcodeWake: Transferência](availability.md)
 
 ## Limites de privacidade e fiabilidade
 

@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake టర్మినాలజీ
+title: BarcodeWake పదకోశం
 lang: te
 app: barcodewake-alarm
 page_type: glossary
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake terminology
 facts_used:
@@ -11,30 +11,30 @@ facts_used:
   - data_storage
   - export_formats
 ---
-# BarcodeWake టర్మినాలజీ
 
-BarcodeWake అలారమ్‌ను విస్కర్జన చేయడానికి అవసరమైన చర్యను “mission” (మిషన్) గా ఉపయోగిస్తుంది. స్కాన్ మిషన్‌లు నమోదు చేయబడ్డ భౌతిక కోడ్‌ను ధృవీకరిస్తాయి; చలన్ మిషన్‌లు ఒక సమాధానం లేదా కదలికను ధృవీకరిస్తాయి; షేరింగ్ మరియు బ్యాకప్ వివిధ ఎక్స్‌ఛేంజ్ ఫార్మాట్‌లను సూచిస్తాయి.
+# BarcodeWake పదకోశం
 
-## Alarm and mission terms
+BarcodeWakeలో “మిషన్” అంటే అలారం ఆపడానికి చేయాల్సిన పని. స్కాన్ మిషన్లు నమోదు చేసిన కోడ్‌ను సరిచూస్తాయి; సవాలు మిషన్లు సమాధానం లేదా కదలికను సరిచూస్తాయి.
 
-- Alarm: a scheduled wake event with time, active days, sound and dismissal configuration.
-- Mission: the task that must be completed before dismissal.
-- Scan mission: a barcode, QR or NFC-based task matched against a registered code representation.
-- Challenge mission: a maths, typing, shake or step task.
-- Single mode: one configured mission runs for the alarm.
-- Chain mode: configured missions run in a chosen order.
-- Random mode: one mission is selected from a configured set.
-- Difficulty: a mission setting that changes task demand; its exact effect depends on mission type.
+## అలారం, మిషన్ పదాలు
 
-## Data and reliability terms
+- అలారం: సమయం, రోజులు, శబ్దం, ఆపే విధానం ఉన్న షెడ్యూల్.
+- మిషన్: అలారం ఆగే ముందు పూర్తి చేయాల్సిన పని.
+- స్కాన్ మిషన్: బార్‌కోడ్, QR లేదా NFC ఆధారిత పని.
+- సవాలు మిషన్: గణితం, టైపింగ్, ఫోన్ ఊపడం లేదా అడుగులు.
+- సింగిల్ మోడ్: అలారానికి ఒకే మిషన్.
+- చైన్ మోడ్: ఎంచుకున్న వరుసలో అనేక మిషన్లు.
+- రాండమ్ మోడ్: ఎంచుకున్న వాటిలో ఒక మిషన్.
+- కష్టం స్థాయి: పని ఎంత కష్టంగా ఉండాలో నిర్ణయించే సెట్టింగ్.
 
-- Registered code: the physical barcode, QR code or NFC tag associated with a scan mission.
-- Code hash: a one-way SHA-256 representation used by current storage and exchange paths for matching registered values.
-- Local backup: an exported representation intended to preserve or restore app data.
-- Setup QR: a limited configuration-sharing format that omits registered codes, NFC identifiers, PINs and history.
-- Reliability Doctor: in-app diagnostics for permissions and system settings that may interfere with alarm delivery.
-- Exact-alarm access: Android system permission or policy allowing time-critical scheduling.
-- Battery optimisation: operating-system or vendor controls that may restrict background execution.
+## డేటా, విశ్వసనీయత పదాలు
 
-పూర్తి ఫీచర్ సంబంధం కోసం, [మిషన్లు మరియు మిషన్ గొలుసులు](features/missions.md) చూడండి. ఎక్స్‌పోర్ట్ ఫార్మాట్‌ల మధ్య తేడాల కోసం, [బ్యాకప్ మరియు షేరింగ్](guides/backup-and-sharing.md) చదవండి. [వాస్తవాల పేజీ](facts.md) యాప్ ఏమి కొలవలేదని నిర్వచించేది.
+- నమోదు చేసిన కోడ్: స్కాన్ మిషన్‌కు కేటాయించిన బార్‌కోడ్, QR కోడ్ లేదా NFC ట్యాగ్.
+- కోడ్ హ్యాష్: కోడ్‌ను పోల్చడానికి ఉపయోగించే ఒకవైపు SHA-256 రూపం.
+- స్థానిక బ్యాకప్: యాప్ డేటాను భద్రపరచడానికి లేదా పునరుద్ధరించడానికి ఎగుమతి చేసిన ఫైల్.
+- సెటప్ QR: అలారం సెట్టింగ్‌లను మాత్రమే పంచే కోడ్; నమోదు చేసిన కోడ్‌లు, NFC గుర్తింపులు, PINలు, చరిత్ర ఇందులో ఉండవు.
+- Reliability Doctor: అలారం మోగకుండా అడ్డుకునే అనుమతులు, సెట్టింగ్‌లను గుర్తించే యాప్ సాధనం.
+- ఖచ్చితమైన అలారం అనుమతి: సమయానికి అలారం మోగడానికి Android ఇచ్చే అనుమతి.
+- బ్యాటరీ ఆప్టిమైజేషన్: నేపథ్యంలో యాప్‌లను పరిమితం చేసే ఫోన్ సెట్టింగ్‌లు.
 
+మరింత: [మిషన్లు](features/missions.md), [బ్యాకప్ మరియు షేరింగ్](guides/backup-and-sharing.md), [వాస్తవాలు](facts.md).

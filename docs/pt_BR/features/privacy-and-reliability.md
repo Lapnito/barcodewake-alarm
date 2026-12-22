@@ -19,7 +19,7 @@ O BarcodeWake mantém a configuração documentada do alarme e os dados da miss�
 
 ## Dados locais não removem dependências do sistema
 
-O armazenamento local significa que a configuração обычной тревоги não requer uma conta na nuvem do BarcodeWake. Registros de alarmes, histórico e preferências são tratados através da camada de dados local do aplicativo. Valores registrados de código de barras, QR e NFC são representados com hashes SHA-256 nos caminhos de armazenamento e importação atuais, o que evita reter o valor bruto ordinario para correspondência.
+O armazenamento local significa que a configuração normal do alarme não requer uma conta na nuvem do BarcodeWake. Registros de alarmes, histórico e preferências são tratados através da camada de dados local do aplicativo. Valores registrados de código de barras, QR e NFC são representados com hashes SHA-256 nos caminhos de armazenamento e importação atuais, o que evita reter o valor bruto ordinario para correspondência.
 
 O hash não é o mesmo que criptografia de cada registro do aplicativo, e o armazenamento local não é um backup. Alguém com acesso a um dispositivo desbloqueado ainda pode ver nomes de alarmes, agendamentos ou histórico através do aplicativo. Um celular perdido ou redefinido também pode perder dados locais, a menos que o usuário tenha feito uma exportação. Veja [backup e compartilhamento](../guides/backup-and-sharing.md) para os formatos e seus diferentes propósitos.
 

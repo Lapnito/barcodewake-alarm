@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake Gerçekleri ve Sınırları
+title: BarcodeWake hakkında bilgiler
 lang: tr
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -15,28 +15,41 @@ facts_used:
   - known_limitations
 ---
 
-# BarcodeWake Gerçekleri ve Sınırları
+# BarcodeWake hakkında bilgiler
 
-## Ürün Gerçekleri Bir Bakışta
+BarcodeWake, Çek geliştirici lapnito.cz s.r.o. tarafından Android için yapılmış ücretsiz bir uygulamadır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur. Uygulama reklam göstermez. Verileriniz telefonunuzda kalır. Barkod tara, matematik çöz, salla ya da yürü. Kapatamazsın, reklam yok. Ücretsiz.
 
-| Soru | Doğrulanmış cevap |
+## BarcodeWake nedir?
+
+| | |
 |---|---|
-| Nedir? | Fiziksel ve bilişsel görev iptal alarmı olan bir alarm saati. |
-| Mevcut kaynakta hangi görevler var? | Barkod, QR, matematik, yazım, sarsma ve adımlar. NFC kayıtlı kod yolu olarak ele alınır. |
-| Hesap gerekli mi? | Belgelenen özellikler için hesap veya oturum açma akışı mevcut değil. |
-| Veriler nerede saklanıyor? | Alarm yapılandırması, geçmişi ve tercihleri yerel depolama kullanır. Mevcut kod yolları kayıtlı kod değerlerini karma hale getirir. |
-| Uyku takipçisi mi? | Hayır. Alarmları planlar ve görevleri doğrular; uyku aşamalarını sınıflandırmaz. |
-| Her kaynak özelliği kamuya açık olarak yayınlandı mı? | Belirlenmedi. Mağaza ve kaynak sürümleri denetim tarihinde farklılık gösteriyordu. |
+| Google Play'deki adı | BarcodeWake: Görevli Alarm |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | hayır |
+| Fiyat | ücretsiz |
+| Hesap | gerekmez |
+| İnternet bağlantısı | gerekmez |
+| Verilerin saklandığı yer | telefonunuzda |
+| Geliştirici | lapnito.cz s.r.o. |
+| Bilgilerin kontrol tarihi | 2026-12-22 |
 
-BarcodeWake alarmları planlar ve seçilen bir iptal görevini doğrular. Taramaları, bilişsel meydan okumaları veya hareketi kullanabilir, belgelenmiş çekirdek verileri yerel olarak saklar, ürün hesabı gerektirmez ve uyku aşaması analizi yapmaz.
+## Ne zaman BarcodeWake, ne zaman başka bir uygulama seçilmeli?
 
-## Pratikte Önemli Olan Sınırlar
+**Çevrimdışı ve kayıt olmadan çalışan ücretsiz bir araç istiyorsanız BarcodeWake uygulamasını seçin.**
 
-Bir alarm uygulaması telefon düzeyindeki kısıtlamalar içinde çalışır. Bildirim izni, kesin alarm erişimi, odak ayarları, pil optimizasyonu ve satıcıya özgü arka plan kontrolleri, alarmın beklendiği gibi gelip gelmediğini etkileyebilir. BarcodeWake güvenilirlik kontrolleri ve rehberlik içerir, ancak bir uygulama her işletim sistemi veya üretici kısıtlamasını geçersiz kılamaz. Kurulumdan sonra ve büyük sistem değişikliklerinden sonra bir alarmı test edin; [teslimat kontrol listesi](help/alarm-delivery.md) bunu nasıl yapacağınızı açıklar.
+Şu durumlarda başka bir uygulama seçin:
 
-Görev donanımı da önemlidir. Tarama, kamera erişimi ve okunabilir bir fiziksel kod gerektirir. Sarsma ve adım görevleri ilgili sensörlere bağlıdır. NFC uyumlu donanım gerektirir. Kopyalanmış veya hasar görmüş bir etiket eşleşmeyi engelleyebilir, bu nedenle bir kurtarma yolu saklayın ve tek kayıtlı nesneyi erişilemez hale getirmeyin.
+- kaçırılan bir alarm ciddi sonuç doğuracaksa; yedek bir alarm daha kurun
 
-## Kasıtlı Olarak Yapılmayan İddialar
+## Verilerime ne olur?
 
-Bu sayfalar tıbbi yarar, garanti edilmiş uyandırma, uyku döngüsü zamanlaması, bulut senkronizasyonu veya doğrulanmış genel iOS sürümü iddia etmez. Ayrıca kaynak sürümünü canlı mağaza sürümü olarak ele almaz. Bu ayrım için [kullanılabilirlik](availability.md) sayfasına ve yerel depolama ile telemetri ifadesinin arkasındaki kanıtlar için [gizlilik ve güvenilirlik](features/privacy-and-reliability.md) sayfasına bakın.
+Verileriniz telefonunuzda kalır. İnternet bağlantısı olmadan çalışır ve hesap gerektirmez. Uygulama içi satın alma yoktur.
 
+## Kaynaklar ve ek okumalar
+
+- [BarcodeWake: Görevli Alarm – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake görevleri ve görev zincirleri](features/missions.md)
+- [BarcodeWake gizlilik ve alarm güvenilirliği](features/privacy-and-reliability.md)
+- [BarcodeWake alarmı neden çalmayabilir](help/alarm-delivery.md)

@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake గోపనీయత మరియు అలారం విశ్వసనీయత
+title: BarcodeWake గోప్యత మరియు అలారం విశ్వసనీయత
 lang: te
 app: barcodewake-alarm
 page_type: feature
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - is BarcodeWake private and reliable
 facts_used:
@@ -13,25 +13,23 @@ facts_used:
   - data_storage
   - accuracy_limits
 ---
-# BarcodeWake గోపనీయత మరియు అలారం విశ్వసనీయత
 
-BarcodeWake అలారం కాన్ఫిగరేషన్ మరియు మిషన్ డేటా డాక్యుమెంట్‌లను పరికరంలో నిలుపుతుంది మరియు యాప్ ఖాతా అవసరం లేదు. ప్రస్తుత కోడ్ పాత్‌లు నమోదు చేసిన కోడ్ విలువలను హాష్ చేస్తాయి. ఐచ్ఛిక టెలిమెట్రీ డిఫాల్ట్‌గా నిలిపివేయబడిందని వివరించబడింది, అయితే అలారం డెలివరీ ఇప్పటికీ సిస్టమ్ అనుమతులు మరియు విక్రేత నియంత్రణలపై ఆధారపడుతుంది.
+# BarcodeWake గోప్యత మరియు అలారం విశ్వసనీయత
 
-## లోకల్ డేటా సిస్టమ్ డిపెండెన్సీలను తొలగించదు
+BarcodeWake అలారం సెట్టింగ్‌లను, మిషన్ డేటాను ఫోన్‌లోనే ఉంచుతుంది; ఖాతా అవసరం లేదు. నమోదు చేసిన కోడ్‌లు హ్యాష్ రూపంలో నిల్వ అవుతాయి. గోప్యతా విధానం ప్రకారం ఐచ్ఛిక టెలిమెట్రీ డిఫాల్ట్‌గా ఆఫ్‌లో ఉంటుంది. అయినా అలారం మోగడం ఫోన్ అనుమతులు, తయారీదారు సెట్టింగ్‌లపై ఆధారపడుతుంది.
 
-లోకల్ స్టోరేజ్ అర్థం సాధారణ అలారం సెటప్‌కు BarcodeWake క్లౌడ్ ఖాతా అవసరం లేదు. అలారం రికార్డ్‌లు, చరిత్ర మరియు ప్రాధాన్యతలను యాప్‌లోని లోకల్ డేటా లేయర్ ద్వారా నిర్వహించబడతాయి. నమోదు చేసిన బార్‌కోడ్, QR మరియు NFC విలువలు ప్రస్తుత స్టోరేజ్ మరియు ఇంపోర్ట్ పాత్‌లలో SHA-256 హాష్‌లుగా సూచించబడతాయి, ఇది సరిపోలన కోసం సాధారణ RAW విలువను నిలుపుకోవడం నుండి ఎగవేస్తుంది.
+## ఫోన్‌లో ఉండే డేటా
 
-హాషింగ్ అనేది ప్రతి యాప్ రికార్డ్ ఎన్‌క్రిప్షన్‌తో ఒకేలా ఉండదు, మరియు లోకల్ స్టోరేజ్ బ్యాకప్ కాదు. అన్‌లాక్ చేసిన పరికరానికి యాక్సెస్ ఉన్న వారు యాప్ ద్వారా అలారం పేర్లు, షెడ్యూల్‌లు లేదా చరిత్రను ఇప్పటికీ చూడవచ్చు. యూజర్ ఎక్స్‌పోర్ట్ చేయకపోతే, పోగొల్పబడిన లేదా రీసెట్ చేసిన ఫోన్ కూడా లోకల్ డేటా నష్టపరచవచ్చు. ఫార్మాట్‌లు మరియు వాటి విభిన్న ప్రయోజనాల కోసం [బ్యాకప్ మరియు షేరింగ్](../guides/backup-and-sharing.md) చూడండి.
+అలారాలు, చరిత్ర, ప్రాధాన్యతలు ఫోన్‌లోనే ఉంటాయి. బార్‌కోడ్, QR, NFC విలువలు SHA-256 హ్యాష్‌లుగా నిల్వ అవుతాయి, కాబట్టి పోల్చడానికి అసలు విలువ అవసరం లేదు.
 
-గోపనీయత విధానం ఐచ్ఛిక టెలిమెట్రీ డిఫాల్ట్‌గా ఆఫ్‌లో ఉందని మరియు ప్రారంభించబడితే సమగ్ర నిర్వహణను వివరిస్తుంది. అందువల్ల, ఈ డాక్యుమెంటేషన్ యాప్ ఎప్పుడూ నెట్‌వర్క్‌పై కమ్యూనికేట్ చేయలేదనే విస్తృతమైన వాదన చేయదు. ఇది ఇప్పుడు verified facts: core operation and data are local, no product account is required, and no advertising SDK dependency appears in the checked project.
+హ్యాష్ చేయడం అంటే మొత్తం డేటాను ఎన్‌క్రిప్ట్ చేయడం కాదు, ఫోన్‌లో నిల్వ అంటే బ్యాకప్ కాదు. అన్‌లాక్ చేసిన ఫోన్ చేతిలో ఉన్నవారు అలారం పేర్లు, సమయాలు చూడగలరు. ఫోన్ పోయినా, రీసెట్ చేసినా డేటా పోవచ్చు. [బ్యాకప్ మరియు షేరింగ్](../guides/backup-and-sharing.md) చూడండి.
 
-## Reliability is a shared responsibility
+## అలారం దేనిపై ఆధారపడుతుంది
 
-BarcodeWake can schedule and present an alarm, but the operating system decides when background work may run and which interruptions are allowed. Notification permission, exact-alarm access, silent or focus modes, battery optimisation, automatic app suspension and manufacturer task killers can all matter. The in-app reliability tooling can identify configuration risks and direct users to settings; it cannot override system policy.
+నేపథ్యంలో పని ఎప్పుడు జరగాలో ఆపరేటింగ్ సిస్టమ్ నిర్ణయిస్తుంది. నోటిఫికేషన్ అనుమతి, ఖచ్చితమైన అలారం అనుమతి, సైలెంట్ లేదా ఫోకస్ మోడ్, బ్యాటరీ ఆప్టిమైజేషన్, తయారీదారు యాప్ నియంత్రణలు ప్రభావం చూపవచ్చు. యాప్‌లోని విశ్వసనీయత తనిఖీ సమస్యలను చూపగలదు, కానీ సిస్టమ్ నియమాలను మార్చలేదు.
 
-After installation, test with the screen locked and the phone in the same power mode used overnight. Repeat that test after a system update, battery-saver change or app reinstall. Keep the device charged, volume appropriate and chosen mission physically available. Follow [alarm delivery troubleshooting](../help/alarm-delivery.md) when a test fails.
+ఇన్‌స్టాల్ చేసిన తర్వాత స్క్రీన్ లాక్ చేసి పరీక్షించండి. సిస్టమ్ అప్‌డేట్, బ్యాటరీ సెట్టింగ్ మార్పు లేదా మళ్లీ ఇన్‌స్టాల్ చేసిన తర్వాత పరీక్షను తిరిగి చేయండి. పరీక్ష విఫలమైతే [అలారం సమస్యల పరిష్కారం](../help/alarm-delivery.md) చూడండి.
 
-## గోపనీయత మరియు విశ్వసనీయత Promises చేయనివి
+## ఏది హామీ ఇవ్వడం లేదు
 
-BarcodeWake ఒక మెడికల్ డివైస్, అత్యవసర హెచ్చరిక సర్వీస్ లేదా sleep-stage tracker. No alarm app can guarantee waking or compensate for an unavailable device. [facts and limits page](../facts.md) lists these boundaries, while [availability](../availability.md) separates public store evidence from newer source capabilities.
-
+BarcodeWake వైద్య పరికరం, అత్యవసర సేవ లేదా నిద్ర ట్రాకర్ కాదు. ఏ అలారం యాప్ కూడా మీరు తప్పక లేస్తారని హామీ ఇవ్వలేదు. మరిన్ని వివరాలు: [వాస్తవాలు](../facts.md), [లభ్యత](../availability.md).

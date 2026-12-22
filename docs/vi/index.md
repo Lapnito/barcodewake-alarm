@@ -24,7 +24,8 @@ Sự cản trở đó hữu ích cho những người tắt báo thức thông t
 
 Sử dụng [hướng dẫn thiết lập](guides/set-up-an-alarm.md) khi tạo báo thức và đăng ký một mã vật lý. Đọc [sao lưu và chia sẻ](guides/backup-and-sharing.md) trước khi di chuyển dữ liệu hoặc gửi mã QR thiết lập cho người khác. Định dạng chia sẻ cố tình loại trừ các mã đã đăng ký, mã định danh NFC, mã PIN và lịch sử báo thức, vì vậy người nhận phải hoàn thành cài đặt nhạy cảm tại chỗ.
 
-Để xem tóm tắt ngắn gọn và có thể kiểm toán, hãy xem [thông tin sản phẩm](facts.md). Để biết trạng thái phát hành, hãy sử dụng [tính khả dụng](availability.md): phiên bản Google Play công khai được ghi nhận cho cuộc kiểm toán này khác với phiên bản được tuyên bố trong cây nguồn đã kiểm tra. Do đó, phiên bản nguồn mới hơn được ghi nhận như là khả năng của mã nguồn, không phải là xác nhận phát hành trên cửa hàng.
+- [Thông tin về BarcodeWake](facts.md)
+- [BarcodeWake: Tải về](availability.md)
 
 ## Giới hạn về quyền riêng tư và độ tin cậy
 

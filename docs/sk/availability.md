@@ -1,34 +1,41 @@
 ---
-title: Dostupnosť a verzie aplikácie BarcodeWake
+title: BarcodeWake – Stiahnutie
 lang: sk
 app: barcodewake-alarm
 page_type: availability
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - where is BarcodeWake available
 facts_used:
   - known_limitations
   - hardware_requirements
 ---
-# Dostupnosť a verzie aplikácie BarcodeWake
 
-Aplikácia BarcodeWake má overený verejný záznam v obchode Google Play pre Android. V deň auditu Google Play zobrazoval verziu 1.0.0, zatiaľ čo kontrolovaný zdrojový projekt deklaroval verziu 2.0.0+2. Neboli overené žiadne verejné záznamy v App Store.
+# BarcodeWake: Stiahnutie
 
-## Overená verejná distribúcia
+BarcodeWake je bezplatná aplikácia pre Android od českého vývojára lapnito.cz s.r.o.
 
-Android balík je verejne uvedený ako [BarcodeWake: No Cheat Alarm na Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm&hl=en&gl=us). Snímka obchodu zachytená pre túto dokumentáciu hlásila verziu 1.0.0 a dátum poslednej aktualizácie v marci 2026. Táto snímka je dôkazom záznamu v danom čase, nie zárukou, že každý región vidí rovnaké zavedenie alebo že záznam zostane nezmenený.
+[**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
 
-Zdrojový strom obsahuje projekty platforiem Android a iOS. Zdroj platformy nepreukazuje publikáciu v obchode. Keďže žiadna stránka App Store nebola overená, tieto dokumenty popisujú položky súvisiace s iOS iba ako podporu zo zdroja a neinformujú čitateľov, že aplikácia BarcodeWake je momentálne stiahnuteľná od spoločnosti Apple.
+## Na akých telefónoch BarcodeWake funguje?
 
-## Prečo sa zobrazujú dve čísla verzií
+Telefóny s Androidom cez Google Play
 
-Repositár `pubspec.yaml` deklaruje zdrojovú verziu 2.0.0+2 a jeho zoznam zmien popisuje širší systém misií ako zachytený verejný záznam. Zavedenie v obchode môže zaostať za vývojovou vetvou, byť fázované podľa regiónu, alebo jednoducho nebyť publikované. Bez zodpovedajúceho záznamu v obchode je bezpečné tvrdenie úzke: schopnosť existuje v kontrolovanom zdroji, zatiaľ čo verejná dostupnosť je preukázaná iba pre zachytenú verziu obchodu.
+| | |
+|---|---|
+| Názov na Google Play | BarcodeWake: Budík s úlohami |
+| Google Play | 2.0.3 (2026-10-15) |
+| iPhone (App Store) | nie |
+| Fakty overené dňa | 2026-12-22 |
 
-Keď stránka funkcií hovorí „aktuálny zdroj", toto formulovanie je úmyselné. Pred spoliehaním sa na reťazce misií, zdieľanie nastavení alebo inú novšiu schopnosť, skontrolujte verziu nainštalovanej aplikácie a viditeľné ovládacie prvky. Začnite so [správaním misií](features/missions.md), potom použite [príručku nastavenia](guides/set-up-an-alarm.md) iba pre možnosti, ktoré vaša nainštalovaná verzia skutočne zobrazuje.
+## Je BarcodeWake zadarmo?
 
-## Požiadavky na zariadenie a kontroly inštalácie
+Áno. Stiahnutie je zadarmo, bez nákupov v aplikácii a bez predplatného.
 
-Skenovanie vyžaduje povolenie fotoaparátu. NFC, pohybové a krokové misie vyžadujú zodpovedajúci hardvér zariadenia. Doručenie budíka v Android môže vyžadovať prístup k notifikáciám a presnému budíku, s ďalšími nastaveniami batérie u niektorých výrobcov. Inštalujte z overeného záznamu v obchode, vytvorte krátkodobý testovací budík, zamknite obrazovku a potvrďte zvuk aj vybranú misiu pred tým, ako sa na ňu budete spoliehať pri dôležitom budíku.
+## Funguje BarcodeWake offline?
 
-Pre stručný zoznam hraníc si prečítajte [fakty o produkte](facts.md). Ak testovací budík zlyhá, postupujte podľa [riešenia problémov s doručením budíka](help/alarm-delivery.md) namiesto opakovaného vytvárania budíka.
+Áno. Hlavné funkcie fungujú bez pripojenia na internet.
 
+- [Ako nastaviť alarm BarcodeWake](guides/set-up-an-alarm.md)
+- [Prečo nemusí budík BarcodeWake zaznieť](help/alarm-delivery.md)
+- [Fakty o aplikácii BarcodeWake](facts.md)

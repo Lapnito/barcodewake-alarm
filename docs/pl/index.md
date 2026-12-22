@@ -24,7 +24,8 @@ To utrudnienie jest przydatne dla osób, które wyciszają zwykły alarm bez pe�
 
 Użyj [przewodnika konfiguracji](guides/set-up-an-alarm.md) podczas tworzenia alarmu i rejestrowania fizycznego kodu. Przeczytaj [tworzenie kopii zapasowej i udostępnianie](guides/backup-and-sharing.md) przed przenoszeniem danych lub wysyłaniem kodu QR konfiguracji komuś innemu. Format udostępniania celowo wyklucza zarejestrowane kody, identyfikatory NFC, kody PIN i historię alarmów, więc odbiorca musi ukończyć wrażliwą konfigurację lokalnie.
 
-Aby uzyskać krótkie, podlegające audytowi podsumowanie, zobacz [fakty o produkcie](facts.md). Aby sprawdzić status wydania, użyj [dostępności](availability.md): publiczna wersja z Google Play przechwycona podczas tego audytu różni się od wersji zadeklarowanej przez sprawdzane drzewo źródłowe. Nowsza wersja źródłowa jest dlatego dokumentowana jako możliwość źródła, a nie jako opublikowane wydanie sklepowe.
+- [Fakty o aplikacji BarcodeWake](facts.md)
+- [BarcodeWake: Pobieranie](availability.md)
 
 ## Granice prywatności i niezawodności
 

@@ -24,7 +24,8 @@ Bu sürtünme, sıradan bir alarmı tamamen uyanmadan kapatan insanlar için kul
 
 Alarm oluştururken ve fiziksel bir kod kaydederken [kurulum kılavuzunu](guides/set-up-an-alarm.md) kullanın. Verileri taşımadan veya başka birine kurulum QR'ı göndermeden önce [yedekleme ve paylaşımı](guides/backup-and-sharing.md) okuyun. Paylaşım biçimi kasıtlı olarak kayıtlı kodları, NFC tanımlayıcılarını, PIN'leri ve alarm geçmişini dışarıda bırakır, bu nedenle alıcı hassas kurulumu yerel olarak tamamlamalıdır.
 
-Kısa, denetlenebilir bir özet için [ürün gerçeklerine](facts.md) bakın. Sürüm durumu için [kullanılabilirlik](availability.md) sayfasını kullanın: Bu denetim için yakalanan genel Google Play sürümü, kontrol edilen kaynak ağacında beyan edilen sürümden farklıdır. Bu nedenle daha yeni kaynak sürümü, yayınlanan mağaza sürümü olarak ileri sürülmek yerine kaynak kapasitesi olarak belgelenmiştir.
+- [BarcodeWake hakkında bilgiler](facts.md)
+- [BarcodeWake: İndirme](availability.md)
 
 ## Gizlilik ve güvenilirlik sınırları
 

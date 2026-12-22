@@ -24,7 +24,8 @@ Den friktionen är användbar för personer som stänger av ett vanligt alarm ut
 
 Använd [inställningsguiden](guides/set-up-an-alarm.md) när du skapar ett alarm och registrerar en fysisk kod. Läs [säkerhetskopiering och delning](guides/backup-and-sharing.md) innan du flyttar data eller skickar en inställnings-QR till någon annan. Delningsformatet utesluter medvetet registrerade koder, NFC-identifikatorer, PIN-koder och alarmhistorik, så en mottagare måste slutföra känslig inställning lokalt.
 
-För en kort, granskbar sammanfattning, se [produktfakta](facts.md). För versionsstatus, använd [tillgänglighet](availability.md): den offentliga Google Play-versionen som fångades för denna granskning skiljer sig från versionen som deklareras av den kontrollerade källträdet. Den nyare källversionen dokumenteras därför som källkapacitet, inte påstås som en publicerad butiksrelease.
+- [Fakta om BarcodeWake](facts.md)
+- [BarcodeWake: Ladda ner](availability.md)
 
 ## Integritets- och tillförlitlighetsgränser
 

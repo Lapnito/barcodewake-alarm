@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake missions and mission chains
+title: BarcodeWake మిషన్లు మరియు మిషన్ చైన్‌లు
 lang: te
 app: barcodewake-alarm
 page_type: feature
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how do BarcodeWake missions work
 facts_used:
@@ -12,25 +12,27 @@ facts_used:
   - hardware_requirements
   - known_limitations
 ---
-# BarcodeWake missions and mission chains
 
-A BarcodeWake mission is the condition used to dismiss an alarm. Current source supports barcode, QR, maths, typing, shake and step tasks, with registered NFC handled through the code-scanning path. Missions may run alone, in sequence or by random selection.
+# BarcodeWake మిషన్లు మరియు మిషన్ చైన్‌లు
 
-## Scan missions create physical distance
+BarcodeWakeలో మిషన్ అంటే అలారం ఆపడానికి పూర్తి చేయాల్సిన పని. యాప్‌లో బార్‌కోడ్, QR, గణితం, టైపింగ్, ఫోన్ ఊపడం, అడుగులు వేయడం అనే మిషన్లు ఉన్నాయి. NFC ట్యాగ్ కూడా కోడ్ స్కాన్ లాగే పనిచేస్తుంది. మిషన్లను ఒక్కొక్కటిగా, వరుసగా లేదా యాదృచ్ఛికంగా నడపవచ్చు.
 
-A barcode or QR mission compares a live camera scan with a code registered during setup. The code can be placed on an object outside arm's reach: toiletries in a bathroom, a breakfast item in a kitchen, or another stable object in a well-lit area. NFC follows the same general idea with a compatible tag and device. The app stores a hash representation in current paths rather than needing the raw code for ordinary comparison.
+## స్కాన్ మిషన్లు దూరాన్ని సృష్టిస్తాయి
 
-Choose an object that will still be available when the alarm rings. Packaging gets discarded, labels fade and travel changes the environment. Registering a code on the only medicine box you may need to replace is less robust than using a durable label. The [alarm setup guide](../guides/set-up-an-alarm.md) covers placement and testing.
+బార్‌కోడ్ లేదా QR మిషన్, కెమెరాతో స్కాన్ చేసిన కోడ్‌ను సెటప్ సమయంలో నమోదు చేసిన కోడ్‌తో పోలుస్తుంది. కోడ్‌ను చేతికి అందని వస్తువుపై ఉంచండి: బాత్రూమ్‌లోని వస్తువు, వంటగదిలోని డబ్బా లేదా మంచి వెలుతురులో ఉన్న మరో స్థిరమైన వస్తువు. NFCకి అనుకూలమైన ఫోన్, ట్యాగ్ అవసరం. పోల్చడానికి యాప్ అసలు కోడ్‌కు బదులుగా దాని హ్యాష్‌ను నిల్వ చేస్తుంది.
 
-## Challenge missions trade movement for effort
+అలారం మోగినప్పుడు కూడా అందుబాటులో ఉండే వస్తువును ఎంచుకోండి. ప్యాకింగ్ పారేస్తారు, లేబుల్ వెలిసిపోతుంది, ప్రయాణంలో చోటు మారుతుంది. ఎక్కడ పెట్టాలి, ఎలా పరీక్షించాలి అనేది [అలారం సెటప్ గైడ్](../guides/set-up-an-alarm.md)లో ఉంది.
 
-Maths and typing require focused input. Shake and steps require physical movement and supported sensors. Difficulty and target settings change how much work is expected, but a harder mission is not automatically a better one. Excessive friction can encourage disabling the alarm entirely, while an easy task may become automatic after repetition.
+## సవాలు మిషన్లకు శ్రమ అవసరం
 
-Match the task to the failure mode. If you switch off alarms half-asleep, scanning in another room creates useful distance. If camera access is inconvenient, a short typing or maths task may be more practical. If mobility, balance or accessibility is a concern, avoid movement-based missions and choose a task that can be completed safely.
+గణితం, టైపింగ్‌కు ఏకాగ్రత కావాలి. ఫోన్ ఊపడం, అడుగులు వేయడానికి కదలిక, సెన్సార్లు కావాలి. కష్టమైన మిషన్ ఎప్పుడూ మంచిదని కాదు: మరీ ఇబ్బందిగా ఉంటే మీరు అలారాన్నే ఆపేస్తారు, మరీ సులభమైతే అలవాటుగా మారుతుంది.
 
-## Single, chain and random modes
+సగం నిద్రలో అలారం ఆపేస్తుంటే వేరే గదిలో స్కాన్ చేయడం ఉపయోగపడుతుంది. కెమెరా వాడటం ఇబ్బందైతే చిన్న టైపింగ్ లేదా గణితం ఎంచుకోండి. నడవడం లేదా సమతుల్యం కష్టమైతే కదలిక మిషన్లు వద్దు.
 
-Single mode asks for one configured mission. Chain mode runs several configured missions in order. Random mode selects from a configured set, reducing the chance that one memorised interaction becomes automatic. These modes are present in the newer checked source; [availability](../availability.md) explains why that does not prove they are already in every public build.
+## సింగిల్, చైన్, రాండమ్ మోడ్‌లు
 
-Always run a near-term test after changing mode, permissions or registered objects. Keep the selected object reachable and provide a safe recovery route. For delivery issues unrelated to mission completion, use the [reliability checklist](../help/alarm-delivery.md).
+- సింగిల్ మోడ్: ఎంచుకున్న ఒక మిషన్.
+- చైన్ మోడ్: అనేక మిషన్లు నిర్ణయించిన వరుసలో.
+- రాండమ్ మోడ్: ఎంచుకున్న మిషన్లలో ఒకటి.
 
+మోడ్, అనుమతులు లేదా నమోదు చేసిన వస్తువు మార్చిన తర్వాత కొన్ని నిమిషాల్లో మోగే పరీక్ష అలారం పెట్టి చూడండి. అలారం మోగకపోతే [అలారం మోగకపోవడానికి కారణాలు](../help/alarm-delivery.md) చూడండి. డౌన్‌లోడ్ సమాచారం [లభ్యత](../availability.md) పేజీలో ఉంది.

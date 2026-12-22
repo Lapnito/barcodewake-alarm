@@ -24,7 +24,8 @@ BarcodeWake 是一个闹钟，它使关闭闹钟成为一种有意的行为。�
 
 创建闹钟并注册物理代码时使用[设置指南](guides/set-up-an-alarm.md)。在迁移数据或向他人发送设置二维码之前阅读[备份和分享](guides/backup-and-sharing.md)。分享格式特意排除了已注册的代码、NFC 标识符、PIN 码和闹钟历史，因此接收者必须在本地完成敏感信息的设置。
 
-要获取简短、可审计的摘要，请参阅[产品事实](facts.md)。要了解发布状态，请使用[可用性](availability.md)：公开的 Google Play 版本与本次审计所检查的源代码树声明的版本不同。因此，较新的源代码版本被记录为源代码能力，而非作为已发布的商店版本。
+- [BarcodeWake 基本信息](facts.md)
+- [BarcodeWake: 下载](availability.md)
 
 ## 隐私和可靠性边界
 

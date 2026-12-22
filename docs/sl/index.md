@@ -24,7 +24,8 @@ Takšna ovira je uporabna za ljudi, ki odložijo običajno budilko, ne da bi pos
 
 Uporabite [navodila za nastavitev](guides/set-up-an-alarm.md) pri ustvarjanju budilke in registraciji fizične kode. Pred premikanjem podatkov ali pošiljanjem nastavitvene QR kode nekomu drugemu preberite [varnostno kopiranje in deljenje](guides/backup-and-sharing.md). Format deljenja namenoma izključuje registrirane kode, NFC identifikatorje, PIN-e in zgodovino budilk, zato mora prejemnik občutljivo nastavitev opraviti lokalno.
 
-Za kratek, revidibilen povzetek glejte [dejstva izdelka](facts.md). Za status izdaje uporabite [razpoložljivost](availability.md): javna različica Google Play, zajeta za to revizijo, se razlikuje od različice, deklarirane v preverjenem drevesu virov. Novejša različica vira je zato dokumentirana kot zmožnost vira, ne kot trditev o objavljeni izdaji trgovine.
+- [Dejstva o aplikaciji BarcodeWake](facts.md)
+- [BarcodeWake: Prenos](availability.md)
 
 ## Meje zasebnosti in zanesljivosti
 

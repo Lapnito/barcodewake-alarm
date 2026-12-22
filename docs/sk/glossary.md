@@ -17,7 +17,7 @@ BarcodeWake používa „misia" pre akciu potrebnú na odmietnutie alarmu. Skeno
 
 ## Pojmy alarmu a misie
 
-- Alarm: naplánovaná udalosť пробуждения s časom, aktívnymi dňami, zvukom a konfiguráciou na odmietnutie.
+- Alarm: naplánovaná udalosť budenia s časom, aktívnymi dňami, zvukom a konfiguráciou na odmietnutie.
 - Misia: úloha, ktorá musí byť dokončená pred odmietnutím.
 - Skenovacia misia: úloha založená na čiarovom kóde, QR kóde alebo NFC, ktorá sa porovnáva s registrovanou reprezentáciou kódu.
 - Výzva misia: matematická, písacia, trasová alebo kroková úloha.

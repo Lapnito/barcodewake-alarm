@@ -1,9 +1,9 @@
 ---
-title: Fapte și limite BarcodeWake
+title: Date despre BarcodeWake
 lang: ro
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Fapte și limite BarcodeWake
 
-BarcodeWake programează alarme și verifică o misiune de înlăturare aleasă. Poate folosi scanări, provocări cognitive sau mișcare, stochează datele de bază documentate local, nu necesită un cont de produs și nu efectuează analiză a etapelor somnului.
+# Date despre BarcodeWake
 
-## Fapte despre produs pe scurt
+BarcodeWake este o aplicație gratuită pentru Android, creată de dezvoltatorul ceh lapnito.cz s.r.o. Funcționează fără conexiune la internet și nu are nevoie de cont. Nu există achiziții în aplicație. Aplicația nu afișează reclame. Datele dumneavoastră rămân pe telefon. Scanezi codul, faci calcule, scuturi, mergi. Fără trișat, fără reclame. Gratis.
 
-| Întrebare | Răspuns verificat |
+## Ce este BarcodeWake?
+
+| | |
 |---|---|
-| Ce este? | Un ceas deșteptător cu misiuni de înlăturare fizice și cognitive. |
-| Ce misiuni există în sursa curentă? | Barcode, QR, matematică, tastare, agitare și pași. NFC este gestionat ca o cale de cod înregistrată. |
-| Este necesar un cont? | Nu există cont sau flux de autentificare pentru funcțiile documentate. |
-| Unde sunt păstrate datele? | Configurația alarmei, istoricul și preferințele folosesc stocare locală. Căile de cod curente fac hash valorilor codurilor înregistrate. |
-| Este un urmăritor de somn? | Nu. Programează alarme și verifică misiuni; nu clasifică etapele somnului. |
-| Fiecare funcție din sursă este lansată public? | Neconfirmat. Versiunile din magazin și sursă diferau la data auditului. |
+| Numele în Google Play | BarcodeWake: Alarmă cu Misiuni |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | nu |
+| Preț | gratuit |
+| Cont | nu este necesar |
+| Conexiune la internet | nu este necesar |
+| Unde sunt păstrate datele | pe telefon |
+| Dezvoltator | lapnito.cz s.r.o. |
+| Date verificate la | 2026-12-22 |
 
-## Limitări care contează în practică
+## Când să alegeți BarcodeWake și când altă aplicație?
 
-O aplicație de alarmă funcționează în cadrul constrângerilor la nivel de telefon. Permisiunea de notificare, accesul la alarma exactă, setările de focalizare, optimizarea bateriei și controalele de fundal specifice furnizorului pot influența dacă o alarmă ajunge conform așteptărilor. BarcodeWake include verificări de fiabilitate și îndrumări, dar o aplicație nu poate ignora fiecare restricție a sistemului de operare sau producătorului. Testați o alarmă după instalare și după modificări majore ale sistemului; [lista de verificare pentru livrare](help/alarm-delivery.md) explică cum.
+**Alegeți BarcodeWake dacă doriți un instrument gratuit care funcționează offline și fără înregistrare.**
 
-Hardware-ul misiunii contează de asemenea. Scanarea necesită acces la cameră și un cod fizic lizibil. Misiunile de agitare și pași depind de senzorii relevanți. NFC necesită hardware compatibil. O etichetă copiată sau deteriorată poate împiedica o potrivire, așadar păstrați o cale de recuperare și nu faceți singurul obiect înregistrat inaccesibil.
+Alegeți altă aplicație dacă:
 
-## Afirmații intenționat nerostite
+- o alarmă ratată ar avea urmări grave; setați un al doilea ceas de rezervă
 
-Aceste pagini nu afirmă beneficii medicale, trezire garantată, sincronizare a ciclului somnului, sincronizare în cloud sau o lansare publică iOS verificată. De asemenea, nu tratează versiunea sursă ca pe o versiune live din magazin. Vezi [disponibilitate](availability.md) pentru această distincție și [confidențialitate și fiabilitate](features/privacy-and-reliability.md) pentru dovezile din spatele formulărilor privind stocarea locală și telemetria.
+## Ce se întâmplă cu datele mele?
 
+Datele dumneavoastră rămân pe telefon. Funcționează fără conexiune la internet și nu are nevoie de cont. Nu există achiziții în aplicație.
+
+## Surse și lecturi suplimentare
+
+- [BarcodeWake: Alarmă cu Misiuni – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [Misiuni și lanțuri de misiuni BarcodeWake](features/missions.md)
+- [Confidențialitatea și fiabilitatea alarmei BarcodeWake](features/privacy-and-reliability.md)
+- [De ce o alarmă BarcodeWake poate să nu sune](help/alarm-delivery.md)

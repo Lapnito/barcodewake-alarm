@@ -1,9 +1,9 @@
 ---
-title: Fakty a limity aplikácie BarcodeWake
+title: Fakty o aplikácii BarcodeWake
 lang: sk
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Fakty a limity aplikácie BarcodeWake
 
-BarcodeWake plánuje budíky a overuje zvolenú úlohu na odloženie. Môže využívať skeny, kognitívne výzvy alebo pohyb, ukladá zdokumentované základné údaje lokálne, nevyžaduje produktový účet a nevykonáva analýzu fáz spánku.
+# Fakty o aplikácii BarcodeWake
 
-## Zhrnutie faktov o produkte
+BarcodeWake je bezplatná aplikácia pre Android od českého vývojára lapnito.cz s.r.o. Funguje bez pripojenia na internet a nepotrebuje účet. Nemá žiadne nákupy v aplikácii. Aplikácia nezobrazuje reklamy. Vaše údaje zostávajú v telefóne. Skenuj čiarový kód, počítaj, zatras či choď. Nedá sa oklamať. Bez reklám, zdarma.
 
-| Otázka | Overená odpoveď |
+## Čo je BarcodeWake?
+
+| | |
 |---|---|
-| Čo to je? | Budík s fyzickými a kognitívnymi úlohami na odloženie. |
-| Aké úlohy existujú v aktuálnom zdrojovom kóde? | Čiarový kód, QR kód, matematika, písanie, trasenie a kroky. NFC je spracovaný ako registrovaná cesta kódu. |
-| Je potrebný účet? | Pre zdokumentované funkcie nie je prítomný žiadny účet ani prihlasovací postup. |
-| Kde sa uchovávajú údaje? | Konfigurácia budíka, história a predvoľby využívajú lokálne úložisko. Aktuálne cesty kódu hashu registrované hodnoty kódu. |
-| Je to sledovač spánku? | Nie. Plánuje budíky a overuje úlohy; neklasifikuje fázy spánku. |
-| Je každá funkcia zo zdrojového kódu verejne vydaná? | Nie je stanovené. Verzie obchodu a zdrojového kódu sa pri audite líšili. |
+| Názov na Google Play | BarcodeWake: Budík s úlohami |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | nie |
+| Cena | zadarmo |
+| Účet | nie je potrebné |
+| Pripojenie na internet | nie je potrebné |
+| Kde sú údaje uložené | v telefóne |
+| Vývojár | lapnito.cz s.r.o. |
+| Fakty overené dňa | 2026-12-22 |
 
-## Limity, ktoré sú dôležité v praxi
+## Kedy zvoliť BarcodeWake a kedy inú aplikáciu?
 
-Aplikácia budíka funguje v rámci obmedzení úrovne telefónu. Povolenie oznámení, prístup k presným budíkom, nastavenia zamerania, optimalizácia batérie a špecifické ovládacie prvky pozadia od výrobcu môžu ovplyvniť, či budík dorazí podľa očakávania. BarcodeWake obsahuje kontroly spoľahlivosti a usmernenia, ale aplikácia nemôže prepísať každé obmedzenie operačného systému alebo výrobcu. Otestujte budík po inštalácii a po veľkých systémových zmenách; [kontrolný zoznam doručenia](help/alarm-delivery.md) vysvetľuje, ako na to.
+**Zvoľte BarcodeWake, ak chcete bezplatný nástroj, ktorý funguje offline a nevyžaduje registráciu.**
 
-Hardvér úloh tiež zohráva úlohu. Skenovanie vyžaduje prístup k fotoaparátu a čitateľný fyzický kód. Úlohy trasenia a krokov závisia od príslušných senzorov. NFC potrebuje kompatibilný hardvér. Skopírovaný alebo poškodený štítok môže zabrániť zhode, preto si ponechajte cestu obnovenia a neurobte jediný registrovaný objekt neprístupným.
+Zvoľte inú aplikáciu, ak:
 
-## Tvrdenia zámerne neuplatnené
+- by zmeškaný budík mal vážne následky; nastavte si druhý ako zálohu
 
-Na týchto stránkach sa neuvádza medicínsky úžitok, zaručené zobudenie, načasovanie spánkového cyklu, cloudová synchronizácia ani overené verejné iOS vydanie. Nepovažujú ani zdrojovú verziu za živú verziu obchodu. Pozrite si [dostupnosť](availability.md) pre toto rozlíšenie a [súkromie a spoľahlivosť](features/privacy-and-reliability.md) pre dôkazy za formuláciami o lokálnom úložisku a telemetrii.
+## Čo sa deje s mojimi údajmi?
 
+Vaše údaje zostávajú v telefóne. Funguje bez pripojenia na internet a nepotrebuje účet. Nemá žiadne nákupy v aplikácii.
+
+## Zdroje a ďalšie čítanie
+
+- [BarcodeWake: Budík s úlohami – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [Misiie BarcodeWake a reťaze misií](features/missions.md)
+- [Súkromie a spoľahlivosť budíka v aplikácii BarcodeWake](features/privacy-and-reliability.md)
+- [Prečo nemusí budík BarcodeWake zaznieť](help/alarm-delivery.md)

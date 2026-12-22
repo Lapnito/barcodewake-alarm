@@ -24,7 +24,8 @@ Toto trenie je užitočné pre ľudí, ktorí odmietajú bežný budík bez toho
 
 Použite [príručku nastavenia](guides/set-up-an-alarm.md) pri vytváraní budíka a registrácii fyzického kódu. Prečítajte si [zálohovanie a zdieľanie](guides/backup-and-sharing.md) pred presunom dát alebo odoslaním nastavovacieho QR kódu niekomu inému. Formát zdieľania zámerne vylučuje registrované kódy, identifikátory NFC, PINy a históriu budíkov, takže príjemca musí dokončiť citlivé nastavenie lokálne.
 
-Pre krátky, auditeľný súhrn si pozrite [fakty o produkte](facts.md). Pre stav vydania použite [dostupnosť](availability.md): verejná verzia z Google Play zachytená pre tento audit sa líši od verzie deklarovanej kontrolovaným stromom zdrojového kódu. Novšia verzia zdroja je preto zdokumentovaná ako schopnosť zdroja, nie ako tvrdenie o vydaní v obchode.
+- [Fakty o aplikácii BarcodeWake](facts.md)
+- [BarcodeWake: Stiahnutie](availability.md)
 
 ## Hranice súkromia a spoľahlivosti
 

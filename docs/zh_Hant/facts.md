@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake 事实与限制
+title: BarcodeWake 基本資訊
 lang: zh_Hant
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# BarcodeWake 事实与限制
 
-BarcodeWake 排程鬧鐘並驗證所選的關閉任務。它可以使用掃描、認知挑戰或動作，將記錄的核心資料儲存在本機，不需要產品帳戶，且不進行睡眠階段分析。
+# BarcodeWake 基本資訊
 
-## 产品概览
+BarcodeWake 是捷克開發商 lapnito.cz s.r.o. 推出的 Android 免費應用程式。不必連上網際網路就能使用，也不需要帳號。沒有應用程式內購買。應用程式不顯示廣告。你的資料會留在手機上。掃條碼、算數學、搖手機、走幾步才能關的任務鬧鐘，起床困難戶專用。沒法作弊，無廣告，完全免費。
 
-| 问题 | 已驗證的回答 |
+## BarcodeWake 是什麼？
+
+| | |
 |---|---|
-| 這是什麼？ | 一個具有身體和認知任務關閉功能的鬧鐘。 |
-| 目前原始碼中有哪些任務？ | 條碼、QR 碼、數學、打字、搖晃和步數。NFC 被作為已註冊的程式碼路徑處理。 |
-| 需要帳戶嗎？ | 所記錄的功能沒有帳戶或登入流程。 |
-| 資料保存在哪裡？ | 鬧鐘配置、歷史記錄和偏好設定使用本機儲存。當前程式碼路徑會對已註冊的程式碼值進行雜湊處理。 |
-| 這是睡眠追蹤器嗎？ | 不是。它排程鬧鐘並驗證任務；它不會對睡眠階段進行分類。 |
-| 每個原始碼功能都已公開發布嗎？ | 未確定。在審計日期時，商店版本和原始碼版本不同。 |
+| Google Play 名稱 | BarcodeWake: 關不掉的任務鬧鐘 |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | 沒有 |
+| 價格 | 免費 |
+| 帳號 | 不需要 |
+| 網際網路連線 | 不需要 |
+| 資料儲存位置 | 在你的手機上 |
+| 開發商 | lapnito.cz s.r.o. |
+| 資訊查核日期 | 2026-12-22 |
 
-## 實務上重要的限制
+## 什麼時候選擇 BarcodeWake，什麼時候選擇其他應用程式？
 
-鬧鐘應用程式在手機層級的限制內運作。通知權限、精確鬧鐘存取、專注模式、電池優化和製造商特定的背景控制都可能影響鬧鐘是否如預期到達。BarcodeWake 包含可靠性檢查和指導，但應用程式無法覆寫每個作業系統或製造商的限制。在安裝後和主要系統變更後測試鬧鐘；[交付檢查清單](help/alarm-delivery.md) 說明了如何操作。
+**如果你想要一款可離線使用、免註冊的免費工具，請選擇 BarcodeWake。**
 
-任務硬體也很重要。掃描需要相機存取權和可讀取的實體條碼。搖晃和步數任務取決於相關感測器。NFC 需要相容的硬體。複製或損壞的標籤可能導致無法配對，因此請保持復原路徑，且不要讓唯一註冊的物件無法存取。
+以下情況請選擇其他應用程式：
 
-## 刻意不作的聲明
+- 錯過鬧鐘會造成嚴重後果；請再設一個備用鬧鐘
 
-這些頁面不聲稱有任何醫療效益、保證喚醒、睡眠週期計時、雲端同步或已驗證的公開 iOS 版本。它們也不將原始碼版本視為即時商店版本。有關此區別，請參閱[供應情況](availability.md)；有關本機儲存和遙測措辭的證據，請參閱[隱私與可靠性](features/privacy-and-reliability.md)。
+## 我的資料會怎樣？
 
+你的資料會留在手機上。 不必連上網際網路就能使用，也不需要帳號。沒有應用程式內購買。
+
+## 資料來源與延伸閱讀
+
+- [BarcodeWake: 關不掉的任務鬧鐘 – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake 任務與任務鏈](features/missions.md)
+- [BarcodeWake 隱私和鬧鐘可靠性](features/privacy-and-reliability.md)
+- [為什麼 BarcodeWake 鬧鐘可能不響](help/alarm-delivery.md)
