@@ -24,7 +24,8 @@ Die wrijving is nuttig voor mensen die een gewoon alarm uitzetten zonder volledi
 
 Gebruik de [installatiehandleiding](guides/set-up-an-alarm.md) bij het maken van een alarm en het registreren van een fysieke code. Lees [back-up en delen](guides/backup-and-sharing.md) voordat u gegevens verplaatst of een installatie-QR naar iemand anders stuurt. Het deelformaat sluit opzettelijk geregistreerde codes, NFC-identificaties, pincodes en alarmgeschiedenis uit, dus een ontvanger moet gevoelige installatie lokaal voltooien.
 
-Voor een korte, controleerbare samenvatting, zie [productfeiten](facts.md). Voor releasestatus, gebruik [beschikbaarheid](availability.md): de openbare Google Play-versie die voor deze audit is vastgelegd, verschilt van de versie die is gedeclareerd door de gecontroleerde bronboom. De nieuwere bronversie wordt daarom gedocumenteerd als broncapaciteit, niet beweerd als een gepubliceerde winkelrelease.
+- [Feiten over BarcodeWake](facts.md)
+- [BarcodeWake: Downloaden](availability.md)
 
 ## Grenzen van privacy en betrouwbaarheid
 

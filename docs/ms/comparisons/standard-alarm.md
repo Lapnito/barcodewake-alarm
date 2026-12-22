@@ -20,7 +20,7 @@ BarcodeWake menambah tugas pengesahan yang boleh disahkan kepada loceng berjadua
 
 Loceng telefon atau katil konvensional boleh dikonfigurasi dengan cepat dan senyap dengan cepat. Ketersederhanaan itu sesuai apabila bunyi itu sendiri sudah mencukupi. Ia menjadi kelemahan bagi seseorang yang melepaskan loceng tanpa membentuk ingatan jelas tentang melakukannya.
 
-BarcodeWake memindahkan keputusan kepada satu misi. Kod bar yang diletakkan jauh dari katil memerlukan伸手 dan mengimbas objek. Matematik atau menaip meminta perhatian. Goncang atau langkah meminta pergerakan. Sumber semasa juga boleh menggabungkan misi atau memilih satu daripada set. Tiada kaedah ini mengukur sama ada pengguna secara biologi terjaga; ia hanya mengesahkan bahawa interaksi yang ditentukan telah selesai.
+BarcodeWake memindahkan keputusan kepada satu misi. Kod bar yang diletakkan jauh dari katil memerlukan anda bangun, mencapai mengimbas objek. Matematik atau menaip meminta perhatian. Goncang atau langkah meminta pergerakan. Sumber semasa juga boleh menggabungkan misi atau memilih satu daripada set. Tiada kaedah ini mengukur sama ada pengguna secara biologi terjaga; ia hanya mengesahkan bahawa interaksi yang ditentukan telah selesai.
 
 | Pertimbangan | BarcodeWake | Loceng standard |
 |---|---|---|

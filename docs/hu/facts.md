@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake tények és korlátozások
+title: Tények – BarcodeWake
 lang: hu
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# BarcodeWake tények és korlátozások
 
-BarcodeWake ébresztőket ütemez és ellenőriz egy kiválasztott elutasítási küldetést. Használhat szkenneléseket, kognitív kihívásokat vagy mozgást, a dokumentált alapadatokat helyileg tárolja, nem igényel termékfiókot, és nem végez alvásfázis-elemzést.
+# Tények: BarcodeWake
 
-## Termékadatok egy pillantásra
+A(z) BarcodeWake ingyenes alkalmazás a következőkre: Android. Fejlesztője a cseh lapnito.cz s.r.o. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások. Az alkalmazás nem jelenít meg hirdetéseket. Az adatai a telefonján maradnak. Vonalkód-szkennelés, matek, rázás, séta. Csalás kizárva. Reklám nélkül, ingyenes.
 
-| Kérdés | Ellenőrzött válasz |
+## Mi az a BarcodeWake?
+
+| | |
 |---|---|
-| Mi ez? | Egy ébresztőóra fizikai és kognitív elutasítási küldetésekkel. |
-| Mely küldetések érhetők el a jelenlegi forrásban? | Vonalkód, QR, matematika, gépelés, rázás és lépések. Az NFC regisztrált kódútként van kezelve. |
-| Szükséges-e fiók? | A dokumentált funkciókhoz nincs fiók vagy bejelentkezési folyamat. |
-| Hol tárolódnak az adatok? | Az ébresztési konfiguráció, előzmények és beállítások helyi tárolást használnak. A jelenlegi kódutak kivonatolják a regisztrált kódértékeket. |
-| Alváskövető? | Nem. Ébresztőket ütemez és ellenőrzi a küldetéseket; nem osztályozza az alvásfázisokat. |
-| Minden forrásfunkció nyilvánosan megjelent? | Nem megállapított. Az áruház és a forrás verziói eltértek az ellenőrzés dátumán. |
+| Név a Google Playen | BarcodeWake: Feladat ébresztő |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | nem |
+| Ár | ingyenes |
+| Fiók | nem kell |
+| Internetkapcsolat | nem kell |
+| Az adatok helye | a telefonján |
+| Fejlesztő | lapnito.cz s.r.o. |
+| A tények ellenőrizve | 2026-12-22 |
 
-## Gyakorlatban fontos korlátozások
+## Mikor érdemes a(z) BarcodeWake alkalmazást választani, és mikor másikat?
 
-Egy ébresztőalkalmazás a telefon szintű korlátozásokon belül működik. Az értesítési engedély, a pontos ébresztési hozzáférés, a fókuszbeállítások, az akkumulátor-optimalizálás és a gyártó-specifikus háttérvezérlők befolyásolhatják, hogy az ébresztő a várt módon megérkezik-e. A BarcodeWake megbízhatósági ellenőrzéseket és útmutatást tartalmaz, de az alkalmazás nem tudja felülbírálni minden operációs rendszer vagy gyártói korlátozást. Teszteljen egy ébresztőt a telepítés után és nagyobb rendszerfrissítések után; a [kézbesítési ellenőrzőlista](help/alarm-delivery.md) elmagyarázza, hogyan.
+**Válassza a(z) BarcodeWake alkalmazást, ha ingyenes, offline és regisztráció nélkül működő eszközt szeretne.**
 
-A küldetés hardvere is számít. A szkennelés kamerahozzáférést és olvasható fizikai kódot igényel. A rázásos és lépéses küldetések az illető szenzoroktól függnek. Az NFC kompatibilis hardvert igényel. A másolt vagy sérült címke megakadályozhatja az egyezést, ezért tartson fenn helyreállítási utat, és ne tegye elérhetetlenné az egyetlen regisztrált objektumot.
+Válasszon másik alkalmazást, ha:
 
-## Szándékosan nem tett állítások
+- egy elmulasztott ébresztés súlyos következménnyel járna; állítson be második ébresztőt is
 
-Ezek az oldalak nem állítanak orvosi előnyt, garantált ébresztést, alvásciklus-időzítést, felhő-szinkronizációt vagy ellenőrzött nyilvános iOS kiadást. Nem kezelik a forrásverziót sem élő áruházverzióként. Lásd a [elérhetőség](availability.md) az elkülönítéshez, és a [adatvédelem és megbízhatóság](features/privacy-and-reliability.md) a helyi tárolásra és a telemetria megfogalmazására vonatkozó bizonyítékokért.
+## Mi történik az adataimmal?
 
+Az adatai a telefonján maradnak. Internetkapcsolat és fiók nélkül működik. Nincsenek alkalmazáson belüli vásárlások.
+
+## Források és további olvasnivaló
+
+- [BarcodeWake: Feladat ébresztő – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake küldetések és küldetésláncok](features/missions.md)
+- [BarcodeWake adatvédelem és riasztás megbízhatósága](features/privacy-and-reliability.md)
+- [Miért nem szólal meg a BarcodeWake riasztás](help/alarm-delivery.md)

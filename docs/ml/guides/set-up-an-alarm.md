@@ -1,9 +1,9 @@
 ---
-title: Cara menyediakan alarm BarcodeWake
+title: BarcodeWake അലാറം എങ്ങനെ സജ്ജീകരിക്കാം
 lang: ml
 app: barcodewake-alarm
 page_type: guide
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how to set up a BarcodeWake alarm
 facts_used:
@@ -11,29 +11,31 @@ facts_used:
   - hardware_requirements
   - accuracy_limits
 ---
-# Cara menyediakan alarm BarcodeWake
 
-Buat jadual dulu, pilih misi yang selamat dan praktikal, berikan kebenaran yang diperlukan, kemudian jalankan ujian skrin terkunci dalam jangka masa dekat. Untuk misi imbasan, daftar objek tahan lama yang akan tersedia dan boleh dibaca apabila alarm berbunyi.
+# BarcodeWake അലാറം എങ്ങനെ സജ്ജീകരിക്കാം
 
-## Pilih misi sebelum objek
+ആദ്യം സമയം നിശ്ചയിക്കുക, സുരക്ഷിതവും പ്രായോഗികവുമായ മിഷൻ തിരഞ്ഞെടുക്കുക, ആവശ്യമായ അനുമതികൾ നൽകുക, തുടർന്ന് സ്ക്രീൻ ലോക്ക് ചെയ്ത് ഒരു പരീക്ഷണ അലാറം നടത്തുക. സ്കാൻ മിഷന് അലാറം മുഴങ്ങുമ്പോൾ ലഭ്യവും വായിക്കാവുന്നതുമായ ഈടുള്ള വസ്തു രജിസ്റ്റർ ചെയ്യുക.
 
-Tentukan tindakan yang harus memisahkan terjaga daripada dismissal. Barcode di dalam bilik lain mewujudkan jarak fizikal. Matematik atau menaip menambah tumpuan tanpa memerlukan kamera. Goncang atau langkah menambah pergerakan tetapi bergantung kepada sensor dan mungkin tidak sesuai untuk setiap orang atau persekitaran. [Rujukan misi](../features/missions.md) menjelaskan trade-off antara mod tunggal, rantaian dan rawak.
+## വസ്തുവിന് മുമ്പ് മിഷൻ തിരഞ്ഞെടുക്കുക
 
-Jika menggunakan barcode, kod QR atau tag NFC, pilih sesuatu yang tahan lama. Elakkan pembungkusan sekali guna, objek yang boleh dipindahkan oleh ahli rumah lain, atau kod yang akan tidak dapat diakses semasa perjalanan. Semak bahawa kamera boleh memfokus dalam cahaya yang dijangkakan. NFC memerlukan telefon dan tag yang serasi.
+ഉണരുന്നതിനും അലാറം നിർത്തുന്നതിനും ഇടയിൽ എന്ത് ചെയ്യണമെന്ന് തീരുമാനിക്കുക. മറ്റൊരു മുറിയിലെ ബാർകോഡ് അകലം സൃഷ്ടിക്കുന്നു. കണക്കും ടൈപ്പിംഗും ക്യാമറയില്ലാതെ ശ്രദ്ധ ആവശ്യപ്പെടുന്നു. കുലുക്കലും ചുവടുകളും സെൻസറുകളെ ആശ്രയിക്കുന്നു, എല്ലാവർക്കും യോജിക്കണമെന്നില്ല. വ്യത്യാസങ്ങൾ [മിഷൻ പേജിൽ](../features/missions.md) കാണാം.
 
-## Konfigurasi jadual dan peraturan dismissal
+കളയുന്ന പായ്ക്കിംഗ്, മറ്റുള്ളവർ മാറ്റിവയ്ക്കാവുന്ന വസ്തു, യാത്രയിൽ കിട്ടാത്ത കോഡ് എന്നിവ ഒഴിവാക്കുക. ആ സമയത്തെ വെളിച്ചത്തിൽ ക്യാമറ ഫോക്കസ് ചെയ്യുന്നുണ്ടെന്ന് ഉറപ്പാക്കുക.
 
-Buka editor alarm, tetapkan masa yang dikehendaki dan hari aktif, kemudian pilih misi yang ditunjukkan oleh build yang dipasang. Konfigurasi kesukaran atau sasaran secara konservatif untuk ujian pertama. Jika versi yang dipasang menyokong rantaian, susun misi dalam urutan yang boleh disiapkan dengan selamat tanpa berlari merentasi tangga atau meninggalkan kawasan yang selamat.
+## സമയവും നിർത്തൽ രീതിയും ക്രമീകരിക്കുക
 
-Daftar kod fizikal dari aliran persediaan misi. Beri alarm label yang mengenal pasti rutin yang dimaksudkan berbanding mendedahkan maklumat sensitif. Semak volum, getaran dan mana-mana pilihan susulan bangun tidur yang visible dalam build yang dipasang. Kawalan yang tersedia boleh berbeza kerana [versi awam dan sumber](../availability.md) tidak идентичность pada tarikh audit.
+1. അലാറം എഡിറ്റർ തുറന്ന് സമയവും ദിവസങ്ങളും നൽകുക.
+2. മിഷൻ തിരഞ്ഞെടുക്കുക; ആദ്യ പരീക്ഷണത്തിന് എളുപ്പമുള്ള നില മതി.
+3. മിഷൻ സജ്ജീകരണത്തിൽ കോഡ് രജിസ്റ്റർ ചെയ്യുക.
+4. അലാറത്തിന് പേര് നൽകുക; സ്വകാര്യ വിവരങ്ങൾ അതിൽ എഴുതരുത്.
+5. ശബ്ദം, വൈബ്രേഷൻ, ഉണർന്നശേഷമുള്ള പരിശോധന എന്നിവ നോക്കുക.
 
-## Berikan kebenaran dengan tujuan
+മിഷൻ ശൃംഖല ഉപയോഗിക്കുന്നുവെങ്കിൽ പടികളിൽ തിരക്കിട്ട് ഓടേണ്ടിവരാത്ത ക്രമം തിരഞ്ഞെടുക്കുക.
 
-Benarkan pemberitahuan dan akses berkaitan alarm yang diperlukan untuk penghantaran. Berikan akses kamera hanya apabila menggunakan misi imbasan, dan akses sensor apabila misi yang dipilih memerlukannya. Di Android, semak tetapan alarm tepat dan bateri jika semakan kebolehpercayaan aplikasi menandanya. Jangan anggap bahawa menyimpan alarm membuktikan penghantaran latar belakang dibenarkan.
+## ആവശ്യമായ അനുമതികൾ നൽകുക
 
-## Uji laluan lengkap semalaman
+അറിയിപ്പുകൾക്കും അലാറത്തിനും അനുമതി നൽകുക. സ്കാൻ മിഷന് മാത്രം ക്യാമറ, ചലന മിഷന് സെൻസർ. ആപ്പിന്റെ വിശ്വാസ്യതാ പരിശോധന ചൂണ്ടിക്കാണിച്ചാൽ Android-ലെ കൃത്യ അലാറം, ബാറ്ററി ക്രമീകരണങ്ങൾ പരിശോധിക്കുക.
 
-Tetapkan ujian beberapa minit lebih awal. Kunci skrin, biarkan BarcodeWake di latar belakang dan letakkan telefon dalam keadaan bunyi dan kuasa yang sama yang dirancang untuk semalaman. Sahkan bahawa alarm muncul, audio boleh didengar dan misi yang dipilih tepat boleh disiapkan. Kemudian ulangi selepas memindahkan objek berdaftar ke lokasi sebenar.
+## രാത്രിയിലെ അതേ അവസ്ഥയിൽ പരീക്ഷിക്കുക
 
-Jika penghantaran gagal, gunakan [senarai semak penghantaran alarm](../help/alarm-delivery.md). Jika ia berjaya, pertimbangkan untuk membuat [sandaran tempatan](backup-and-sharing.md) selepas persediaan stabil.
-
+ഏതാനും മിനിറ്റ് കഴിഞ്ഞുള്ള അലാറം വയ്ക്കുക, സ്ക്രീൻ ലോക്ക് ചെയ്യുക, ആപ്പ് പശ്ചാത്തലത്തിൽ വിടുക. അലാറം വരുന്നുണ്ടോ, ശബ്ദം കേൾക്കുന്നുണ്ടോ, മിഷൻ പൂർത്തിയാക്കാനാകുന്നുണ്ടോ എന്ന് നോക്കുക. പരാജയപ്പെട്ടാൽ [അലാറം ചെക്ക്‌ലിസ്റ്റ്](../help/alarm-delivery.md) ഉപയോഗിക്കുക. വിജയിച്ചാൽ [ബാക്കപ്പ്](backup-and-sharing.md) എടുക്കുക.

@@ -1,9 +1,9 @@
 ---
-title: Činjenice i ograničenja programa BarcodeWake
+title: Činjenice o aplikaciji BarcodeWake
 lang: hr
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Činjenice i ograničenja programa BarcodeWake
 
-BarcodeWake zakazuje alarme i provjerava odabranu misiju za odgodu. Može koristiti skeniranje, kognitivne izazove ili kretanje, pohranjuje dokumentirane osnovne podatke lokalno, ne zahtijeva račun proizvoda i ne provodi analizu faza sna.
+# Činjenice o aplikaciji BarcodeWake
 
-## Osnovni činjenice o proizvodu
+BarcodeWake je besplatna aplikacija za Android češkog razvojnog tima lapnito.cz s.r.o. Radi bez internetske veze i ne treba račun. Nema kupnji unutar aplikacije. Aplikacija ne prikazuje oglase. Vaši podaci ostaju na telefonu. Skeniraj barkod, računaj, protresi ili hodaj. Bez varanja, bez oglasa. Besplatno.
 
-| Pitanje | Provjereni odgovor |
+## Što je BarcodeWake?
+
+| | |
 |---|---|
-| Što je to? | Buđenje s fizičkim i kognitivnim zadacima za odgodu. |
-| Koji zadaci postoje u trenutnom izvorišnom kodu? | Barcode, QR, matematika, tipkanje, tresti i koraci. NFC se obrađuje kao registrirana putanja koda. |
-| Je li potreban račun? | Za dokumentirane funkcije ne postoji račun ili postupak prijave. |
-| Gdje se čuvaju podaci? | Konfiguracija alarma, povijest i preferencije koriste lokalnu pohranu. Trenutne putanje koda raspršuju vrijednosti registriranog koda. |
-| Je li to pratitelj sna? | Ne. Zakazuje alarme i provjerava zadatke; ne klasificira faze sna. |
-| Jesu li sve funkcije izvorišnog koda javno objavljene? | Nije utvrđeno. Verzije trgovine i izvorišnog koda razlikovale su se na datum revizije. |
+| Naziv na Google Playu | BarcodeWake: Alarm sa zadacima |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | ne |
+| Cijena | besplatno |
+| Račun | nije potrebno |
+| Internetska veza | nije potrebno |
+| Gdje su podaci spremljeni | na telefonu |
+| Razvojni programer | lapnito.cz s.r.o. |
+| Činjenice provjerene dana | 2026-12-22 |
 
-## Ograničenja koja su važna u praksi
+## Kada odabrati BarcodeWake, a kada drugu aplikaciju?
 
-Aplikacija za alarmiranje djeluje unutar ograničenja na razini telefona. Dozvola za obavijesti, pristup točnim alarmima, postavke fokusa, optimizacija baterije i kontrole pozadinskih procesa specifične za proizvođača mogu utjecati na to stiže li alarm kako je očekivano. BarcodeWake uključuje provjere pouzdanosti i smjernice, ali aplikacija ne može zaobići svako ograničenje operacijskog sustava ili proizvođača. Testirajte alarm nakon instalacije i nakon velikih promjena sustava; [kontrolni popis za dostavu](help/alarm-delivery.md) objašnjava kako.
+**Odaberite BarcodeWake ako želite besplatan alat koji radi izvan mreže i bez registracije.**
 
-Hardver misije također je važan. Skeniranje zahtijeva pristup kameri i čitljiv fizički kod. Misije trese i koraka ovise o relevantnim senzorima. NFC treba kompatibilan hardver. Kopirana ili oštećena oznaka može spriječiti podudaranje, stoga održavajte put za oporavak i ne činite jedini registrirani objekt nedostupnim.
+Odaberite drugu aplikaciju ako:
 
-## Tvrdnje koje namjerno nisu dano
+- bi propušteni alarm imao ozbiljne posljedice; postavite drugu budilicu kao rezervu
 
-Ove stranice ne tvrde medicinsku korist, zajamčeno buđenje, tempiranje ciklusa sna, sinkronizaciju u oblaku ili potvrđeno javno izdanje za iOS. Također ne tretiraju verziju izvorišnog koda kao verziju trgovine uživo. Pogledajte [dostupnost](availability.md) za tu razliku i [privatnost i pouzdanost](features/privacy-and-reliability.md) za dokaze iza formulacija o lokalnoj pohrani i telemetriji.
+## Što se događa s mojim podacima?
 
+Vaši podaci ostaju na telefonu. Radi bez internetske veze i ne treba račun. Nema kupnji unutar aplikacije.
+
+## Izvori i dodatno čitanje
+
+- [BarcodeWake: Alarm sa zadacima – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake misije i lanci misija](features/missions.md)
+- [BarcodeWake privatnost i pouzdanost alarma](features/privacy-and-reliability.md)
+- [Zašto se alarm BarcodeWake možda ne oglašava](help/alarm-delivery.md)

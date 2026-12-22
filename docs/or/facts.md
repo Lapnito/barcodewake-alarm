@@ -1,9 +1,9 @@
 ---
-title: Fapte și limitări BarcodeWake
+title: BarcodeWake ବିଷୟରେ ତଥ୍ୟ
 lang: or
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Fapte și limitări BarcodeWake
 
-BarcodeWake programează alarme și verifică o misiune aleasă de respingere. Poate folosi scanări, provocări cognitive sau mișcare, stochează datele de bază documentate local, nu necesită un cont de produs și nu efectuează analiză a etapelor somnului.
+# BarcodeWake ବିଷୟରେ ତଥ୍ୟ
 
-## Fapte despre produs la o privire
+BarcodeWake ହେଉଛି ଚେକ୍ ଡେଭେଲପର lapnito.cz s.r.o. ର Android ପାଇଁ ଏକ ମାଗଣା ଆପ୍। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ। ଆପ୍ ବିଜ୍ଞାପନ ଦେଖାଏ ନାହିଁ। ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ।
 
-| Întrebare | Răspuns verificat |
+## BarcodeWake କ’ଣ?
+
+| | |
 |---|---|
-| Ce este? | Un ceas deșteptător cu misiuni de respingere fizice și cognitive. |
-| Ce misiuni există în sursa curentă? | Barcode, QR, matematică, tastare, agitare și pași. NFC este gestionat ca o cale de cod înregistrată. |
-| Este necesar un cont? | Nu există cont sau flux de autentificare pentru funcțiile documentate. |
-| Unde sunt păstrate datele? | Configurația alarmei, istoricul și preferințele folosesc stocarea locală. Căile de cod curente fac hash valorilor codului înregistrat. |
-| Este un tracker de somn? | Nu. Programează alarme și verifică misiuni; nu clasifică etapele somnului. |
-| Este fiecare funcție din sursă lansată public? | Neconfirmat. Versiunile din magazin și din sursă diferlau la data auditului. |
+| Google Play ରେ ନାମ | BarcodeWake: Mission Alarm |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | ନା |
+| ମୂଲ୍ୟ | ମାଗଣା |
+| ଆକାଉଣ୍ଟ | ଦରକାର ନାହିଁ |
+| ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ | ଦରକାର ନାହିଁ |
+| ଡାଟା କେଉଁଠି ରହେ | ଆପଣଙ୍କ ଫୋନରେ |
+| ଡେଭେଲପର | lapnito.cz s.r.o. |
+| ତଥ୍ୟ ଯାଞ୍ଚର ତାରିଖ | 2026-12-22 |
 
-## Limitări care contează în practică
+## BarcodeWake କେବେ ବାଛିବେ ଏବଂ ଅନ୍ୟ ଆପ୍ କେବେ?
 
-O aplicație de alarmă operează în cadrul constrângerilor de nivel telefon. Permisiunea de notificare, accesul la alarme exacte, setările de focalizare, optimizarea bateriei și controalele de fundal specifice vendorului pot afecta dacă o alarmă ajunge conform așteptărilor. BarcodeWake include verificări de fiabilitate și îndrumări, dar o aplicație nu poate ignora fiecare restricție a sistemului de operare sau producătorului. Testați o alarmă după instalare și după modificări majore ale sistemului; [lista de verificare pentru livrare](help/alarm-delivery.md) explică cum.
+**ଅଫଲାଇନ ଓ ପଞ୍ଜୀକରଣ ବିନା ଚାଲୁଥିବା ମାଗଣା ଟୁଲ୍ ଚାହୁଁଥିଲେ BarcodeWake ବାଛନ୍ତୁ।**
 
-Hardware-ul misiunii contează de asemenea. Scanarea necesită acces la cameră și un cod fizic lizibil. Misiunile de agitare și pași depind de senzorii relevanți. NFC necesită hardware compatibil. O etichetă copiată sau deteriorată poate împiedica o potrivire, deci păstrați o cale de recovery și nu faceți singurul obiect înregistrat inaccesibil.
+ଅନ୍ୟ ଆପ୍ ବାଛନ୍ତୁ ଯଦି:
 
-## Afirmații intenționat neridicate
+- ଆଲାର୍ମ ଛାଡ଼ିଗଲେ ଗୁରୁତର ଫଳ ହେବ; ଦ୍ୱିତୀୟ ଆଲାର୍ମ ମଧ୍ୟ ରଖନ୍ତୁ
 
-Aceste pagini nu afirmă beneficiu medical, trezire garantată, sincronizare a ciclului de somn, sincronizare în cloud sau o lansare publică iOS verificată. De asemenea, nu tratează versiunea sursă ca pe o versiune live din magazin. Vedeți [disponibilitatea](availability.md) pentru această distincție și [confidențialitate și fiabilitate](features/privacy-and-reliability.md) pentru dovezile din spatele stocării locale și formulării telemetriei.
+## ମୋ ଡାଟାର କ’ଣ ହୁଏ?
 
+ଆପଣଙ୍କ ଡାଟା ଆପଣଙ୍କ ଫୋନରେ ରହେ। ଏହା ଇଣ୍ଟରନେଟ୍ ସଂଯୋଗ ବିନା ଚାଲେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ଆପ୍ ଭିତରେ କୌଣସି କିଣାକିଣି ନାହିଁ।
+
+## ସୂତ୍ର ଓ ଅଧିକ ପଠନ
+
+- [BarcodeWake: Mission Alarm – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake ମିଶନ ଏବଂ ମିଶନ ଶୃଙ୍ଖଳା](features/missions.md)
+- [BarcodeWake ଗୋପନୀୟତା ଏବଂ ଆଲାର୍ମ ନିର୍ଭରଯୋଗ୍ୟତା](features/privacy-and-reliability.md)
+- [BarcodeWake ଆଲାର୍ମ କାହିଁକି ବାଜି ନପାରେ](help/alarm-delivery.md)

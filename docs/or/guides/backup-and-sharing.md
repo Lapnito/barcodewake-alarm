@@ -1,9 +1,9 @@
 ---
-title: Faceți backup și partajați alarmele BarcodeWake în siguranță
+title: BarcodeWake ଆଲାର୍ମର ବ୍ୟାକଅପ ଏବଂ ସୁରକ୍ଷିତ ସେୟାରିଂ
 lang: or
 app: barcodewake-alarm
 page_type: guide
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how to back up or share BarcodeWake alarms
 facts_used:
@@ -11,27 +11,25 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Faceți backup și partajați alarmele BarcodeWake în siguranță
 
-Folosiți o exportare JSON când păstrați sau mutați propriile date din aplicație, un cod de bare PDF imprimabil pentru backup pentru recuperare și partajare QR de configurare când altă persoană are nevoie doar de structura alarmei. Partajarea omite în mod intenționat secretele înregistrate și istoricul.
+# BarcodeWake ଆଲାର୍ମର ବ୍ୟାକଅପ ଏବଂ ସୁରକ୍ଷିତ ସେୟାରିଂ
 
-## Alegeți formatul potrivit pentru sarcină
+ନିଜ ତଥ୍ୟ ରଖିବା କିମ୍ବା ସ୍ଥାନାନ୍ତର କରିବା ପାଇଁ JSON, ପୁନରୁଦ୍ଧାର ପାଇଁ ଛପାଯୋଗ୍ୟ PDF ବ୍ୟାକଅପ, ଏବଂ ଅନ୍ୟ ବ୍ୟକ୍ତିଙ୍କୁ କେବଳ ଆଲାର୍ମ ସେଟିଂ ଦେବା ପାଇଁ ସେଟଅପ QR ବ୍ୟବହାର କରନ୍ତୁ। ସେୟାରିଂରେ ପଞ୍ଜୀକୃତ କୋଡ ଏବଂ ଇତିହାସ ଯାଏ ନାହିଁ।
 
-Sursa curentă oferă căi de schimb diferite deoarece backup-ul și partajarea nu sunt aceeași operațiune. Un backup JSON este destinat transferului structurat de date și restaurării. Un backup PDF transformă materialul de recuperare într-un document cu cod de bare imprimabil. Un QR de configurare este deliberat mai îngust: poate transmite o configurație limitată de alarmă fără a purta valori de cod de bare înregistrate, identificatori NFC, PIN-uri sau istoric.
+## କାମ ଅନୁସାରେ ଫର୍ମାଟ ବାଛନ୍ତୁ
 
-Nu tratați un QR de configurare ca pe un backup complet al dispozitivului. Destinatarul trebuie să-și înregistreze propriile coduri fizice și să revizuiască permisiunile local. Partajarea curentă a configurării limitează și câte alarme transportă, așa că verificați rezultatul importat în loc să presupuneți că fiecare program s-a mutat. [Faptele despre produs](../facts.md) înregistrează aceste limite.
+- JSON: ତଥ୍ୟ ସ୍ଥାନାନ୍ତର ଏବଂ ପୁନରୁଦ୍ଧାର ପାଇଁ।
+- PDF: ଛପାଯୋଗ୍ୟ ବାରକୋଡ ବ୍ୟାକଅପ।
+- ସେଟଅପ QR: ସୀମିତ ଆଲାର୍ମ ସେଟିଂ; ଏଥିରେ ବାରକୋଡ ମୂଲ୍ୟ, NFC ପରିଚୟ, PIN କିମ୍ବା ଇତିହାସ ନଥାଏ।
 
-## Creați și protejați un backup personal
+ସେଟଅପ QR ସମ୍ପୂର୍ଣ୍ଣ ବ୍ୟାକଅପ ନୁହେଁ ଏବଂ ଏଥିରେ ଆଲାର୍ମ ସଂଖ୍ୟା ସୀମିତ। ଆମଦାନୀ ପରେ ଫଳାଫଳ ଯାଞ୍ଚ କରନ୍ତୁ।
 
-Folosiți acțiunea de exportare disponibilă în build-ul instalat, alegeți JSON sau backup-ul imprimabil conform planului de recuperare și salvați rezultatul undeva sub controlul dumneavoastră. Un backup poate dezvălui numele alarmelor, programele și alte configurații chiar dacă valorile brute de cod înregistrate sunt protejate sau omise. Gestionați-l ca pe date personale de rutină: evitați linkurile publice, imprimantele partajate și canalele de mesagerie neverificate.
+## ନିଜ ବ୍ୟାକଅପ ତିଆରି ଏବଂ ସୁରକ୍ଷା
 
-După exportare, confirmați că fișierul poate fi găsit și că timestamp-ul său corespunde backup-ului prevăzut. Nu ștergeți datele originale ale aplicației doar pentru că o comandă de exportare a raportat succes. Testarea restaurării este singura verificare de încredere, dar efectuați-o pe un dispozitiv sigur sau după ce faceți o a doua copie, astfel încât testul însuși să nu devină un eveniment de pierdere.
+ଆପରୁ JSON କିମ୍ବା PDF ଏକ୍ସପୋର୍ଟ କରି ନିଜ ନିୟନ୍ତ୍ରଣରେ ଥିବା ସ୍ଥାନରେ ରଖନ୍ତୁ। ବ୍ୟାକଅପରେ ଆଲାର୍ମର ନାମ ଓ ସମୟ ଦେଖାଯାଇପାରେ, ତେଣୁ ସାର୍ବଜନୀନ ଲିଙ୍କ କିମ୍ବା ଅବିଶ୍ୱସ୍ତ ମେସେଜିଂରେ ପଠାନ୍ତୁ ନାହିଁ।
 
-## Partajați configurarea fără a partaja secrete
+ଏକ୍ସପୋର୍ଟ ପରେ ଫାଇଲ ଅଛି କି ନାହିଁ ଏବଂ ତାରିଖ ଠିକ କି ନାହିଁ ଦେଖନ୍ତୁ। ପୁନରୁଦ୍ଧାର ପରୀକ୍ଷା ନକରି ମୂଳ ତଥ୍ୟ ଡିଲିଟ କରନ୍ତୁ ନାହିଁ।
 
-Generați un QR de configurare doar pentru alarmele pe care destinatarul ar trebui să le primească. Destinatarul îl scanează, verifică programul importat și furnizează propriul cod, etichetă NFC sau detalii de recuperare. Acest design previne transferarea în tăcere a cheii fizice care respinge alarma altcuiva printr-o configurație partajată.
+## ଗୁପ୍ତ ତଥ୍ୟ ବିନା ସେଟଅପ ସେୟାର କରନ୍ତୁ
 
-După import, fiecare persoană ar trebui să ruleze [testul complet de configurare a alarmei](set-up-an-alarm.md). Permisiunile, senzorii și restricțiile sistemului de operare nu se transferă în QR. Dacă o alarmă importată nu apare în timp ce este blocată, urmați [depanarea livrării alarmelor](../help/alarm-delivery.md).
-
-Versiunile sursă și magazin au diferit în timpul acestui audit, deci un build public instalat poate să nu expună fiecare opțiune de schimb descrisă aici. [Disponibilitatea](../availability.md) explică cum să interpretați capabilitățile disponibile doar în sursă.
-
+କେବଳ ଦରକାରୀ ଆଲାର୍ମ ପାଇଁ ସେଟଅପ QR ତିଆରି କରନ୍ତୁ। ଗ୍ରହୀତା ଏହାକୁ ସ୍କାନ କରି ନିଜ କୋଡ, NFC ଟ୍ୟାଗ କିମ୍ବା PIN ଦିଅନ୍ତି। ଏହାପରେ [ଆଲାର୍ମ ସେଟଅପ ପରୀକ୍ଷା](set-up-an-alarm.md) କରନ୍ତୁ, କାରଣ ଅନୁମତି QR ସହ ଯାଏ ନାହିଁ। ଆଲାର୍ମ ନ ଆସିଲେ [ସମସ୍ୟା ସମାଧାନ](../help/alarm-delivery.md) ଦେଖନ୍ତୁ।

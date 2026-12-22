@@ -1,34 +1,41 @@
 ---
-title: BarcodeWake elérhetőség és verziók
+title: BarcodeWake – Letöltés
 lang: hu
 app: barcodewake-alarm
 page_type: availability
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - where is BarcodeWake available
 facts_used:
   - known_limitations
   - hardware_requirements
 ---
-# BarcodeWake elérhetőség és verziók
 
-A BarcodeWake rendelkezik ellenőrzött nyilvános Google Play-listázással Androidra. A naplózás dátumán a Google Play a 1.0.0-s verziót mutatta, míg a ellenőrzött forrásprojekt a 2.0.0+2 verziót deklarálta. Nyilvános App Store-listázás nem lett ellenőrizve.
+# BarcodeWake: Letöltés
 
-## Ellenőrzött nyilvános terjesztés
+A(z) BarcodeWake ingyenes alkalmazás a következőkre: Android. Fejlesztője a cseh lapnito.cz s.r.o.
 
-Az Android-csomag nyilvánosan listázva van mint [BarcodeWake: No Cheat Alarm a Google Playen](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm&hl=en&gl=us). Az ehhez a dokumentációhoz rögzített áruház-pillanatfelvétel a 1.0.0-s verziót és egy 2026 márciusi utolsó frissítési dátumot jelentett. Ez a pillanatfelvétel egy adott időpontbeli listázás bizonyítéka, nem pedig ígéret arra, hogy minden régió ugyanazt a bevezetést látja, vagy hogy a listázás változatlan marad.
+[**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
 
-A forrásfa Android és iOS platformprojekteket tartalmaz. A platformforrás nem bizonyítja az áruházban való megjelenést. Mivel az App Store-oldal nem lett ellenőrizve, ezek a dokumentumok az iOS-hez kapcsolódó elemeket csak forrásként említik, és nem közlik az olvasókkal, hogy a BarcodeWake jelenleg letölthető az Apple-től.
+## Milyen telefonokon működik a(z) BarcodeWake?
 
-## Miért jelenik meg két verziószám
+Android telefonok a Google Playen keresztül
 
-A `pubspec.yaml` fájl a forrás verzióját 2.0.0+2-ként deklarálja, és a változásnapló egy szélesebb küldetésrendszert ír le, mint a rögzített nyilvános listázás. Az áruházbeli bevezetés elmaradhat egy fejlesztési ágtól, régiónként eltérő ütemezéssel történhet, vagy egyszerűen nem került publikálásra. Egyező áruház rekord hiányában a biztonságos állítás szűk: a képesség létezik az ellenőrzött forrásban, míg a nyilvános elérhetőség csak a rögzített áruházverzióra bizonyított.
+| | |
+|---|---|
+| Név a Google Playen | BarcodeWake: Feladat ébresztő |
+| Google Play | 2.0.3 (2026-10-15) |
+| iPhone (App Store) | nem |
+| A tények ellenőrizve | 2026-12-22 |
 
-Amikor egy funkcióoldal azt mondja, hogy "aktuális forrás", ez a megfogalmazás szándékos. Mielőtt küldetésláncokra, beállításmegosztásra vagy más újabb képességre támaszkodna, ellenőrizze a telepített alkalmazás verzióját és látható vezérlőit. Kezdje a [küldetés viselkedésével](features/missions.md), majd csak azokat a beállításokat használja a [beállítási útmutatóból](guides/set-up-an-alarm.md), amelyek a telepített verzióban valóban megjelennek.
+## Ingyenes a(z) BarcodeWake?
 
-## Eszközkövetelmények és telepítési ellenőrzések
+Igen. A letöltés ingyenes, alkalmazáson belüli vásárlások és előfizetés nélkül.
 
-A szkennelés kamerahasználati engedélyt igényel. Az NFC, mozgás és lépés küldetésekhez megfelelő eszközhardware szükséges. Az Android ébresztéskézbesítés értesítési és pontos ébresztési hozzáférést igényelhet, további akkumulátorbeállításokkal egyes gyártóknál. Telepítse a ellenőrzött áruházlistából, hozzon létre egy közeljövőbeli tesztriasztást, zárolja a képernyőt és erősítse meg mind a hangot, mind a kiválasztott küldetést, mielőtt fontos ébresztésre hagyatkozna.
+## Működik a(z) BarcodeWake offline?
 
-A tömör határlistáért olvassa el a [terméktényeket](facts.md). Ha a tesztriasztás sikertelen, kövesse az [ébresztéskézbesítési hibaelhárítást](help/alarm-delivery.md) ahelyett, hogy ismétlődően újra létrehozná a riasztást.
+Igen. A fő funkciók internetkapcsolat nélkül működnek.
 
+- [Hogyan állítsunk be BarcodeWake riasztást](guides/set-up-an-alarm.md)
+- [Miért nem szólal meg a BarcodeWake riasztás](help/alarm-delivery.md)
+- [Tények: BarcodeWake](facts.md)

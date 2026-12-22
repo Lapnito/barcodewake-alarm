@@ -1,34 +1,41 @@
 ---
-title: Ketersediaan dan versi BarcodeWake
+title: BarcodeWake – ഡൗൺലോഡ്
 lang: ml
 app: barcodewake-alarm
 page_type: availability
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - where is BarcodeWake available
 facts_used:
   - known_limitations
   - hardware_requirements
 ---
-# Ketersediaan dan versi BarcodeWake
 
-BarcodeWake mempunyai senarai awam Google Play yang disahkan untuk Android. Pada tarikh audit, Google Play menunjukkan versi 1.0.0, manakala projek sumber yang disemak mengisytiharkan versi 2.0.0+2. Tiada senarai App Store awam yang disahkan.
+# BarcodeWake: ഡൗൺലോഡ്
 
-## Distribusi awam yang disahkan
+ചെക്ക് ഡെവലപ്പറായ lapnito.cz s.r.o. നിർമ്മിച്ച, Android എന്നിവയ്ക്കുള്ള സൗജന്യ ആപ്പാണ് BarcodeWake.
 
-Pakej Android disenaraikan secara awam sebagai [BarcodeWake: Alarm Tanpa Penipuan di Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm&hl=en&gl=us). Gambar广域网 stor yang ditangkap untuk dokumentasi ini melaporkan versi 1.0.0 dan tarikh kemas kini terakhir pada Mac 2026. Gambar广域网 itu adalah bukti senarai pada satu masa, bukan janji bahawa setiap wilayah melihat pelancaran yang sama atau bahawa senarai akan kekal tidak berubah.
+[**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
 
-Pepohon sumber mengandungi projek platform Android dan iOS. Sumber platform tidak membuktikan penerbitan stor. Oleh kerana tiada halaman App Store yang disahkan, dokumen ini menghuraikan item berkaitan iOS sebagai sokongan sumber sahaja dan tidak memberitahu pembaca bahawa BarcodeWake kini boleh dimuat turun dari Apple.
+## ഏതൊക്കെ ഫോണുകളിൽ BarcodeWake പ്രവർത്തിക്കും?
 
-## Mengapa dua nombor versi muncul
+Google Play വഴി Android ഫോണുകൾ
 
-Repositori `pubspec.yaml` mengisytiharkan versi sumber 2.0.0+2 dan changelognya menghuraikan sistem misi yang lebih luas daripada senarai awam yang ditangkap. Pelancaran stor mungkin tertinggal di belakang cawangan pembangunan, dil刀子广域网 mengikut wilayah, atau mungkin tidak diterbitkan. Tanpa rekod stor yang sepadan, kenyataan yang selamat adalah sempit: keupayaan wujud dalam sumber yang disemak, manakala ketersediaan awam dibuktikan hanya untuk versi stor yang ditangkap.
+| | |
+|---|---|
+| Google Play-ലെ പേര് | BarcodeWake: മിഷൻ അലാറം |
+| Google Play | 2.0.3 (2026-10-15) |
+| iPhone (App Store) | ഇല്ല |
+| വസ്തുതകൾ പരിശോധിച്ച തീയതി | 2026-12-22 |
 
-Apabila halaman ciri berkata "sumber semasa", perkataan itu adalah disengajakan. Sebelum bergantung pada rantai misi, perkongsian persediaan atau keupayaan baru yang lain, semak versi apl yang dipasang dan kawalan yang kelihatan. Mulakan dengan [tingkah laku misi](features/missions.md), kemudian gunakan [panduan persediaan](guides/set-up-an-alarm.md) hanya untuk pilihan yang ditunjukkan oleh bangunan dipasang anda.
+## BarcodeWake സൗജന്യമാണോ?
 
-## Keperluan peranti dan semakan pemasangan
+അതെ. ഡൗൺലോഡ് സൗജന്യമാണ്; ആപ്പിനുള്ളിൽ വാങ്ങലോ സബ്സ്ക്രിപ്ഷനോ ഇല്ല.
 
-Pengimbasan memerlukan kebenaran kamera. Misi NFC, gerakan dan langkah memerlukan perkakasan peranti yang sepadan. Pengantaran penggera Android boleh memerlukan akses pemberitahuan dan penggera tepat, dengan tetapan bateri tambahan pada sesetengah pengeluar. Pasang dari senarai stor yang disahkan, buat penggera ujian jangka dekat, kunci skrin dan sahkan kedua-dua bunyi dan misi yang dipilih sebelum bergantung padanya untuk bangun tidur yang penting.
+## BarcodeWake ഓഫ്‌ലൈനായി പ്രവർത്തിക്കുമോ?
 
-Untuk senarai sempadan ringkas, baca [fakta produk](facts.md). Jika penggera ujian gagal, ikut [penyelesaian masalah pengantaran penggera](help/alarm-delivery.md) daripada membuat semula penggera secara berulang.
+അതെ. പ്രധാന സവിശേഷതകൾ ഇന്റർനെറ്റ് കണക്ഷനില്ലാതെ പ്രവർത്തിക്കും.
 
+- [BarcodeWake അലാറം എങ്ങനെ സജ്ജീകരിക്കാം](guides/set-up-an-alarm.md)
+- [BarcodeWake അലാർം എന്തുകൊണ്ട് മുഴങ്ങുന്നില്ല](help/alarm-delivery.md)
+- [BarcodeWake സംബന്ധിച്ച വസ്തുതകൾ](facts.md)

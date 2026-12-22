@@ -1,9 +1,9 @@
 ---
-title: Faits et limites de BarcodeWake
+title: Informations clés sur BarcodeWake
 lang: fr
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Faits et limites de BarcodeWake
 
-BarcodeWake planifie des alarmes et vérifie une mission de désactivation choisie. Il peut utiliser des scans, des défis cognitifs ou des mouvements, stocke les données principales documentées localement, ne nécessite pas de compte produit et n'effectue pas d'analyse des phases de sommeil.
+# Informations clés sur BarcodeWake
 
-## Faits produit en un coup d'œil
+BarcodeWake est une application gratuite pour Android, créée par le développeur tchèque lapnito.cz s.r.o. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré. L'application n'affiche aucune publicité. Vos données restent sur votre téléphone. Scanne un code-barres, calcule, secoue ou marche. Zéro triche, zéro pub. Gratuit.
 
-| Question | Réponse vérifiée |
+## Qu'est-ce que BarcodeWake ?
+
+| | |
 |---|---|
-| Qu'est-ce que c'est ? | Une alarme avec des missions de désactivation physiques et cognitives. |
-| Quelles missions existent dans le code source actuel ? | Code-barres, QR, maths, saisie, secousse et pas. Le NFC est traité comme un chemin de code enregistré. |
-| Un compte est-il nécessaire ? | Aucun compte ou processus de connexion n'est présent pour les fonctionnalités documentées. |
-| Où les données sont-elles conservées ? | La configuration des alarmes, l'historique et les préférences utilisent le stockage local. Les chemins de code actuels hachent les valeurs de code enregistrées. |
-| Est-ce un traqueur de sommeil ? | Non. Il planifie des alarmes et vérifie les missions ; il ne classe pas les phases de sommeil. |
-| Chaque fonctionnalité du code source est-elle publiée publiquement ? | Non établi. Les versions du store et du code source différaient à la date de l'audit. |
+| Nom sur Google Play | BarcodeWake: Réveil à missions |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | non |
+| Prix | gratuit |
+| Compte | pas nécessaire |
+| Connexion Internet | pas nécessaire |
+| Lieu de stockage des données | sur votre téléphone |
+| Développeur | lapnito.cz s.r.o. |
+| Informations vérifiées le | 2026-12-22 |
 
-## Limites qui comptent en pratique
+## Quand choisir BarcodeWake, et quand choisir une autre application ?
 
-Une application d'alarme fonctionne dans les contraintes au niveau du téléphone. L'autorisation de notification, l'accès aux alarmes exactes, les paramètres de concentration, l'optimisation de la batterie et les contrôles d'arrière-plan spécifiques au fournisseur peuvent affecter si une alarme arrive comme prévu. BarcodeWake inclut des vérifications de fiabilité et des conseils, mais une application ne peut pas contourner chaque restriction du système d'exploitation ou du fabricant. Testez une alarme après l'installation et après les changements majeurs du système ; la [liste de contrôle de livraison](help/alarm-delivery.md) explique comment.
+**Choisissez BarcodeWake si vous voulez un outil gratuit qui fonctionne hors ligne et sans inscription.**
 
-Le matériel des missions compte aussi. Le scan nécessite un accès à la caméra et un code physique lisible. Les missions de secousse et de pas dépendent des capteurs appropriés. Le NFC nécessite un matériel compatible. Une étiquette copiée ou endommagée peut empêcher une correspondance, alors gardez un chemin de récupération et ne rendez pas le seul objet enregistré inaccessible.
+Choisissez une autre application si :
 
-## Revendications intentionnellement non formulées
+- une alarme manquée aurait des conséquences graves ; prévoyez un second réveil
 
-Ces pages ne revendiquent pas de bénéfice médical, de réveil garanti, de synchronisation du cycle de sommeil, de synchronisation cloud ou une publication publique vérifiée sur iOS. Elles ne considèrent pas non plus la version source comme une version du store en direct. Voir [disponibilité](availability.md) pour cette distinction et [confidentialité et fiabilité](features/privacy-and-reliability.md) pour les preuves derrière le stockage local et la formulation de la télémétrie.
+## Que deviennent mes données ?
 
+Vos données restent sur votre téléphone. Elle fonctionne sans connexion Internet et sans compte. Il n'y a aucun achat intégré.
+
+## Sources et lectures complémentaires
+
+- [BarcodeWake: Réveil à missions – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [Missions et chaînes de missions BarcodeWake](features/missions.md)
+- [BarcodeWake : vie privée et fiabilité des alarmes](features/privacy-and-reliability.md)
+- [Pourquoi une alarme BarcodeWake peut ne pas sonner](help/alarm-delivery.md)

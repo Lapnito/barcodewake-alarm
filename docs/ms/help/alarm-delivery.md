@@ -25,9 +25,9 @@ Sahkan penggera diaktifkan, hari yang dijadualkan adalah betul dan zon waktu tel
 
 Benarkan pemberitahuan dan sebarang akses penggera tepat atau penggera skrin penuh yang diminta oleh bangunan yang dipasang. Alih keluar BarcodeWake daripada senarai pengoptimalan bateri agresif atau tidur automatik apabila pembekal peranti menawarkan kawalan tersebut. Buka diagnostik kebolehpercayaan dalam apl dan ikut tetasan khusus peranti yang dikenal pasti. Halaman [privasi dan kebolehpercayaan](../features/privacy-and-reliability.md) menjelaskan mengapa kebergantungan sistem ini kekal walaupun data apl adalah setempat.
 
-Selepas menukar satu tetapan, ulang ujian skrin terkunci. Menukar beberapa kawalan pada satu masa menjadikan punca lebih sukar dikenal pasti. Kemas kini sistem boleh menetapkan semula atau mentafsir semula kebenaran, поэтому ulang ujian selepas kemas kini utama atau pasang semula apl.
+Selepas menukar satu tetapan, ulang ujian skrin terkunci. Menukar beberapa kawalan pada satu masa menjadikan punca lebih sukar dikenal pasti. Kemas kini sistem boleh menetapkan semula atau mentafsir semula kebenaran, oleh itu ulang ujian selepas kemas kini utama atau pasang semula apl.
 
-## Diagnos完 misi secara berasingan
+## Diagnosis penyelesaian misi secara berasingan
 
 Untuk misi barcode dan QR, bersihkan kanta kamera, tingkatkan pencahayaan dan sahkan objek berdaftar tidak berubah. Berikan kebenaran kamera. Untuk NFC, sahkan sokongan peranti dan pegang tag berhampiran kedudukan antena yang betul. Misi gegar dan langkah bergantung kepada sensor gerakan atau langkah dan mungkin berkelakuan berbeza apabila mod penjimatan kuasa mengehadkan penghantaran sensor.
 

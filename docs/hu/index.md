@@ -24,7 +24,8 @@ Ez a súrlódás hasznos azok számára, akik egy hétköznapi ébresztőt eluta
 
 Használja a [beállítási útmutatót](guides/set-up-an-alarm.md) riasztás létrehozásához és fizikai kód regisztrálásához. Olvassa el a [biztonsági mentés és megosztás](guides/backup-and-sharing.md) részt, mielőtt adatokat mozgatna vagy beállítási QR-t küldene másnak. A megosztási formátum szándékosan kizárja a regisztrált kódokat, NFC azonosítókat, PIN-kódokat és riasztási előzményeket, így a címzettnek helyileg kell befejeznie az érzékeny beállítást.
 
-Rövid, ellenőrizhető összefoglalásért lásd a [termék tényeket](facts.md). A kiadási állapothoz használja az [elérhetőséget](availability.md): az ellenőrzött nyilvános Google Play verzió eltér a ellenőrzött forrásfától deklarált verziótól. Az újabb forrás verzió ezért forrás képességként van dokumentálva, nem pedig közzétett áruház kiadásként.
+- [Tények: BarcodeWake](facts.md)
+- [BarcodeWake: Letöltés](availability.md)
 
 ## Adatvédelmi és megbízhatósági határok
 

@@ -1,9 +1,9 @@
 ---
-title: Misi dan rantai misi BarcodeWake
+title: BarcodeWake മിഷനുകളും മിഷൻ ശൃംഖലകളും
 lang: ml
 app: barcodewake-alarm
 page_type: feature
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how do BarcodeWake missions work
 facts_used:
@@ -12,25 +12,27 @@ facts_used:
   - hardware_requirements
   - known_limitations
 ---
-# Misi dan rantai misi BarcodeWake
 
-Misi BarcodeWake ialah syarat yang digunakan untuk mengabaikan penggera. Sumber semasa menyokong tugas kod bar, QR, matematik, menaip, goncang dan langkah, dengan NFC berdaftar dikendalikan melalui laluan imbasan kod. Misi boleh berjalan sendiri, secara berjujukan atau melalui pemilihan rawak.
+# BarcodeWake മിഷനുകളും മിഷൻ ശൃംഖലകളും
 
-## Misi imbasan mewujudkan jarak fizikal
+BarcodeWake-ൽ മിഷൻ എന്നാൽ അലാറം നിർത്താൻ പൂർത്തിയാക്കേണ്ട ജോലിയാണ്. ബാർകോഡ്, QR, കണക്ക്, ടൈപ്പിംഗ്, ഫോൺ കുലുക്കൽ, ചുവടുകൾ എന്നീ മിഷനുകൾ ആപ്പിലുണ്ട്. NFC ടാഗും കോഡ് സ്കാൻ പോലെ പ്രവർത്തിക്കുന്നു. മിഷനുകൾ ഒറ്റയ്ക്കോ ക്രമത്തിലോ ക്രമരഹിതമായോ ഉപയോഗിക്കാം.
 
-Misi kod bar atau QR membandingkan imbasan kamera langsung dengan kod yang berdaftar semasa persediaan. Kod boleh diletakkan pada objek di luar jangkauan tangan: alatsolek di bilik mandi, item sarapan pagi di dapur, atau objek stabil lain di kawasan yang terang. NFC mengikuti idea umum yang sama dengan tag dan peranti yang serasi. Apl menyimpan reprezentasi hash dalam laluan semasa berbanding memerlukan kod mentah untuk perbandingan biasa.
+## സ്കാൻ മിഷനുകൾ അകലം സൃഷ്ടിക്കുന്നു
 
-Pilih objek yang masih tersedia apabila penggera berbunyi. Pembungkusan dibuang, label pudar dan perjalanan mengubah persekitaran. Mendaftarkan kod pada kotak ubat唯一 yang mungkin anda perlukan untuk menggantikan adalah kurang teguh berbanding menggunakan label yang tahan lama. [Panduan persediaan penggera](../guides/set-up-an-alarm.md) merangkumi penempatan dan pengujian.
+ക്യാമറ സ്കാൻ ചെയ്യുന്ന കോഡിനെ സജ്ജീകരണ സമയത്ത് രജിസ്റ്റർ ചെയ്ത കോഡുമായി മിഷൻ താരതമ്യം ചെയ്യുന്നു. കൈയെത്തും ദൂരത്തല്ലാത്ത വസ്തുവിൽ കോഡ് വയ്ക്കുക: കുളിമുറിയിലെ സാധനം, അടുക്കളയിലെ പാത്രം, അല്ലെങ്കിൽ നല്ല വെളിച്ചമുള്ളിടത്തെ മറ്റൊരു സ്ഥിരം വസ്തു. NFC-ക്ക് അനുയോജ്യമായ ഫോണും ടാഗും വേണം. താരതമ്യത്തിനായി ആപ്പ് യഥാർത്ഥ കോഡിന് പകരം അതിന്റെ ഹാഷ് സൂക്ഷിക്കുന്നു.
 
-## Misi cabaran menukar gerakan untuk usaha
+അലാറം മുഴങ്ങുമ്പോഴും ലഭ്യമായിരിക്കുന്ന വസ്തു തിരഞ്ഞെടുക്കുക. പായ്ക്കിംഗ് കളഞ്ഞുപോകും, ലേബൽ മങ്ങും, യാത്രയിൽ സ്ഥലം മാറും. എവിടെ വയ്ക്കണം, എങ്ങനെ പരിശോധിക്കണം എന്നത് [അലാറം സജ്ജീകരണ ഗൈഡിൽ](../guides/set-up-an-alarm.md) ഉണ്ട്.
 
-Matematik dan menaip memerlukan input yang fokus. Goncang dan langkah memerlukan pergerakan fizikal dan sensor yang disokong. Tetapan kesukaran dan sasaran mengubah berapa banyak kerja yang dijangkakan, tetapi misi yang lebih sukar bukan automaticamente lebih baik. Geseran yang keterlaluan boleh menggalakkan melumpuhkan penggera sepenuhnya, manakala tugas yang mudah boleh menjadi automatik selepas ulangan.
+## വെല്ലുവിളി മിഷനുകൾക്ക് പരിശ്രമം വേണം
 
-Sesuaikan tugas dengan mod kegagalan. Jika anda matikan penggera separuh tidur, mengimbas di bilik lain mewujudkan jarak yang berguna. Jika akses kamera tidak mudah, tugas menaip atau matematik yang pendek mungkin lebih praktikal. Jika mobiliti, keseimbangan atau kebolehcapaian menjadi kebimbangan, elakkan misi berdasarkan gerakan dan pilih tugas yang boleh disempurnakan dengan selamat.
+കണക്കിനും ടൈപ്പിംഗിനും ശ്രദ്ധ വേണം. ഫോൺ കുലുക്കലിനും ചുവടുകൾക്കും ചലനവും സെൻസറുകളും വേണം. കഠിനമായ മിഷൻ എപ്പോഴും നല്ലതല്ല: അമിത ബുദ്ധിമുട്ട് അലാറം തന്നെ ഒഴിവാക്കാൻ പ്രേരിപ്പിക്കും, വളരെ എളുപ്പമായത് ശീലമായി മാറും.
 
-## Mod tunggal, rantai dan rawak
+പാതിയുറക്കത്തിൽ അലാറം ഓഫാക്കുന്നവർക്ക് മറ്റൊരു മുറിയിലെ സ്കാൻ ഉപകരിക്കും. ക്യാമറ സൗകര്യപ്രദമല്ലെങ്കിൽ ചെറിയ ടൈപ്പിംഗോ കണക്കോ തിരഞ്ഞെടുക്കുക. നടക്കാനോ ബാലൻസ് നിലനിർത്താനോ പ്രയാസമുണ്ടെങ്കിൽ ചലന മിഷനുകൾ ഒഴിവാക്കുക.
 
-Mod tunggal meminta satu misi yang dikonfigurasi. Mod rantai menjalankan beberapa misi yang dikonfigurasi secara berurutan. Mod rawak memilih dari set yang dikonfigurasi, mengurangkan kemungkinan satu interaksi yang dihafal menjadi automatik. Mod ini terdapat dalam sumber yang diperiksa yang lebih baharu; [ketersediaan](../availability.md) menjelaskan mengapa itu tidak membuktikan ia sudah berada dalam setiap versi awam.
+## സിംഗിൾ, ചെയിൻ, റാൻഡം മോഡുകൾ
 
-Sentiasa jalankan ujian jangka pendek selepas menukar mod, kebenaran atau objek berdaftar. Pastikan objek yang dipilih mudah dicapai dan berikan laluan pemulihan yang selamat. Untuk masalah penghidraran yang tidak berkaitan dengan penyempurnaan misi, gunakan [senarai semak kebolehpercayaan](../help/alarm-delivery.md).
+- സിംഗിൾ മോഡ്: തിരഞ്ഞെടുത്ത ഒരു മിഷൻ.
+- ചെയിൻ മോഡ്: പല മിഷനുകൾ നിശ്ചിത ക്രമത്തിൽ.
+- റാൻഡം മോഡ്: തിരഞ്ഞെടുത്തവയിൽ ഒന്ന്.
 
+മോഡോ അനുമതികളോ രജിസ്റ്റർ ചെയ്ത വസ്തുവോ മാറ്റിയാൽ ഏതാനും മിനിറ്റിനകം മുഴങ്ങുന്ന പരീക്ഷണ അലാറം വച്ചുനോക്കുക. അലാറം മുഴങ്ങുന്നില്ലെങ്കിൽ [അലാറം മുഴങ്ങാത്തതിന്റെ കാരണങ്ങൾ](../help/alarm-delivery.md) കാണുക. ഡൗൺലോഡ് വിവരങ്ങൾ [ലഭ്യത](../availability.md) പേജിലുണ്ട്.

@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake मिशन आणि मिशन साखळ्या
+title: BarcodeWake मिशन आणि मिशन साखळी
 lang: mr
 app: barcodewake-alarm
 page_type: feature
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how do BarcodeWake missions work
 facts_used:
@@ -12,25 +12,27 @@ facts_used:
   - hardware_requirements
   - known_limitations
 ---
-# BarcodeWake मिशन आणि मिशन साखळ्या
 
-A BarcodeWake mission is the condition used to dismiss an alarm. Current source supports barcode, QR, maths, typing, shake and step tasks, with registered NFC handled through the code-scanning path. Missions may run alone, in sequence or by random selection.
+# BarcodeWake मिशन आणि मिशन साखळी
 
-## Scan missions create physical distance
+BarcodeWake मधील मिशन म्हणजे अलार्म बंद करण्यासाठी पूर्ण करावी लागणारी अट. ॲपमध्ये बारकोड, QR, गणित, टायपिंग, फोन हलवणे आणि पावले चालणे अशी मिशन आहेत. NFC टॅग कोड स्कॅनप्रमाणेच वापरला जातो. मिशन एकटे, क्रमाने किंवा यादृच्छिक निवडीने चालवता येते.
 
-A barcode or QR mission compares a live camera scan with a code registered during setup. The code can be placed on an object outside arm's reach: toiletries in a bathroom, a breakfast item in a kitchen, or another stable object in a well-lit area. NFC follows the same general idea with a compatible tag and device. The app stores a hash representation in current paths rather than needing the raw code for ordinary comparison.
+## स्कॅन मिशनमुळे अंतर निर्माण होते
 
-Choose an object that will still be available when the alarm rings. Packaging gets discarded, labels fade and travel changes the environment. Registering a code on the only medicine box you may need to replace is less robust than using a durable label. The [alarm setup guide](../guides/set-up-an-alarm.md) covers placement and testing.
+बारकोड किंवा QR मिशन कॅमेऱ्याने स्कॅन केलेल्या कोडची तुलना सेटअपवेळी नोंदवलेल्या कोडशी करते. कोड हाताच्या अंतराबाहेरच्या वस्तूवर ठेवा: बाथरूममधील वस्तू, स्वयंपाकघरातील डबा किंवा चांगल्या प्रकाशातील दुसरी स्थिर वस्तू. NFC साठी सुसंगत फोन आणि टॅग लागतो. तुलना करण्यासाठी ॲप मूळ कोडऐवजी त्याचा हॅश साठवते.
 
-## Challenge missions trade movement for effort
+अलार्म वाजेल तेव्हाही उपलब्ध असेल अशी वस्तू निवडा. पॅकिंग फेकले जाते, लेबल फिकट होते आणि प्रवासात जागा बदलते. जागा आणि चाचणीबद्दल [अलार्म सेटअप मार्गदर्शक](../guides/set-up-an-alarm.md) पाहा.
 
-Maths and typing require focused input. Shake and steps require physical movement and supported sensors. Difficulty and target settings change how much work is expected, but a harder mission is not automatically a better one. Excessive friction can encourage disabling the alarm entirely, while an easy task may become automatic after repetition.
+## आव्हान मिशनमध्ये प्रयत्न लागतो
 
-Match the task to the failure mode. If you switch off alarms half-asleep, scanning in another room creates useful distance. If camera access is inconvenient, a short typing or maths task may be more practical. If mobility, balance or accessibility is a concern, avoid movement-based missions and choose a task that can be completed safely.
+गणित आणि टायपिंगसाठी लक्ष द्यावे लागते. फोन हलवणे आणि पावले यासाठी हालचाल आणि सेन्सर लागतात. अवघड मिशन नेहमीच चांगले असते असे नाही: फार त्रासदायक मिशनमुळे तुम्ही अलार्मच बंद ठेवाल, तर सोपे मिशन सवयीने पूर्ण होऊ लागते.
 
-## Single, chain and random modes
+अर्धवट झोपेत अलार्म बंद करत असाल तर दुसऱ्या खोलीतील स्कॅन उपयोगी आहे. कॅमेरा सोयीचा नसेल तर लहान टायपिंग किंवा गणित निवडा. चालणे किंवा तोल सांभाळणे अवघड असेल तर हालचालीची मिशन टाळा.
 
-Single mode asks for one configured mission. Chain mode runs several configured missions in order. Random mode selects from a configured set, reducing the chance that one memorised interaction becomes automatic. These modes are present in the newer checked source; [availability](../availability.md) explains why that does not prove they are already in every public build.
+## एकल, साखळी आणि यादृच्छिक मोड
 
-Always run a near-term test after changing mode, permissions or registered objects. Keep the selected object reachable and provide a safe recovery route. For delivery issues unrelated to mission completion, use the [reliability checklist](../help/alarm-delivery.md).
+- एकल मोड: एक निवडलेले मिशन.
+- साखळी मोड: अनेक मिशन ठरवलेल्या क्रमाने.
+- यादृच्छिक मोड: निवडलेल्या मिशनपैकी एक.
 
+मोड, परवानग्या किंवा नोंदवलेली वस्तू बदलल्यानंतर नेहमी काही मिनिटांनंतरचा चाचणी अलार्म लावून पाहा. अलार्म वाजत नसेल तर [अलार्म न वाजण्याची कारणे](../help/alarm-delivery.md) पाहा. डाउनलोडची माहिती [उपलब्धता](../availability.md) पानावर आहे.

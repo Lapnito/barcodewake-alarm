@@ -24,7 +24,8 @@ Taj napor je koristan za ljude koji isključe obični alarm bez potpunog buđenj
 
 Koristite [vodič za postavljanje](guides/set-up-an-alarm.md) prilikom stvaranja alarma i registracije fizičkog koda. Pročitajte [sigurnosnu kopiju i dijeljenje](guides/backup-and-sharing.md) prije premještanja podataka ili slanja QR koda za postavljanje nekome drugom. Format dijeljenja namjerno isključuje registrirane kodove, NFC identifikatore, PIN-ove i povijest alarma, tako da primatelj mora lokalno dovršiti osjetljivo postavljanje.
 
-Za kratak sažetak koji se može provjeriti, pogledajte [činjenice o proizvodu](facts.md). Za status izdanja, koristite [dostupnost](availability.md): javna verzija s Google Playa uhvaćena za ovu reviziju razlikuje se od verzije deklarirane u provjerenom izvorničkom stablu. Nova verzija izvornog koda stoga je dokumentirana kao mogućnost izvora, a ne kao objavljeno izdanje u trgovini.
+- [Činjenice o aplikaciji BarcodeWake](facts.md)
+- [BarcodeWake: Preuzimanje](availability.md)
 
 ## Granice privatnosti i pouzdanosti
 

@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake missions and mission chains
+title: BarcodeWake ମିଶନ ଏବଂ ମିଶନ ଶୃଙ୍ଖଳା
 lang: or
 app: barcodewake-alarm
 page_type: feature
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how do BarcodeWake missions work
 facts_used:
@@ -12,25 +12,27 @@ facts_used:
   - hardware_requirements
   - known_limitations
 ---
-# BarcodeWake missions and mission chains
 
-A BarcodeWake mission is the condition used to dismiss an alarm. Current source supports barcode, QR, maths, typing, shake and step tasks, with registered NFC handled through the code-scanning path. Missions may run alone, in sequence or by random selection.
+# BarcodeWake ମିଶନ ଏବଂ ମିଶନ ଶୃଙ୍ଖଳା
 
-## Scan missions create physical distance
+BarcodeWake ରେ ମିଶନର ଅର୍ଥ ହେଉଛି ଆଲାର୍ମ ବନ୍ଦ କରିବା ପାଇଁ ପୂରଣ କରିବାକୁ ଥିବା କାମ। ଆପରେ ବାରକୋଡ, QR, ଗଣିତ, ଟାଇପିଂ, ଫୋନ ହଲାଇବା ଏବଂ ପାଦ ଚାଲିବା ମିଶନ ଅଛି। NFC ଟ୍ୟାଗ ମଧ୍ୟ କୋଡ ସ୍କାନ ପରି କାମ କରେ। ମିଶନ ଏକା, କ୍ରମରେ କିମ୍ବା ଯାଦୃଚ୍ଛିକ ଭାବେ ଚାଲିପାରେ।
 
-A barcode or QR mission compares a live camera scan with a code registered during setup. The code can be placed on an object outside arm's reach: toiletries in a bathroom, a breakfast item in a kitchen, or another stable object in a well-lit area. NFC follows the same general idea with a compatible tag and device. The app stores a hash representation in current paths rather than needing the raw code for ordinary comparison.
+## ସ୍କାନ ମିଶନ ଦୂରତା ସୃଷ୍ଟି କରେ
 
-Choose an object that will still be available when the alarm rings. Packaging gets discarded, labels fade and travel changes the environment. Registering a code on the only medicine box you may need to replace is less robust than using a durable label. The [alarm setup guide](../guides/set-up-an-alarm.md) covers placement and testing.
+ବାରକୋଡ କିମ୍ବା QR ମିଶନ କ୍ୟାମେରାରେ ସ୍କାନ ହୋଇଥିବା କୋଡକୁ ସେଟଅପ ସମୟରେ ପଞ୍ଜୀକୃତ କୋଡ ସହ ତୁଳନା କରେ। ହାତ ପାଆନ୍ତାରେ ନଥିବା ଜିନିଷ ଉପରେ କୋଡ ରଖନ୍ତୁ: ବାଥରୁମର ଜିନିଷ, ରୋଷେଇ ଘରର ଡବା କିମ୍ବା ଭଲ ଆଲୁଅରେ ଥିବା ଅନ୍ୟ ସ୍ଥିର ଜିନିଷ। NFC ପାଇଁ ଉପଯୁକ୍ତ ଫୋନ ଏବଂ ଟ୍ୟାଗ ଦରକାର। ତୁଳନା ପାଇଁ ଆପ ମୂଳ କୋଡ ବଦଳରେ ତାହାର ହ୍ୟାସ ସଂରକ୍ଷଣ କରେ।
 
-## Challenge missions trade movement for effort
+ଆଲାର୍ମ ବାଜିବା ବେଳେ ମଧ୍ୟ ମିଳୁଥିବା ଜିନିଷ ବାଛନ୍ତୁ। ପ୍ୟାକେଟ ଫିଙ୍ଗା ହୋଇଯାଏ, ଲେବଲ ଫିକା ପଡ଼େ ଏବଂ ଯାତ୍ରା ସମୟରେ ଜାଗା ବଦଳେ। କେଉଁଠି ରଖିବେ ଓ କିପରି ପରୀକ୍ଷା କରିବେ, ତାହା [ଆଲାର୍ମ ସେଟଅପ ଗାଇଡ](../guides/set-up-an-alarm.md)ରେ ଅଛି।
 
-Maths and typing require focused input. Shake and steps require physical movement and supported sensors. Difficulty and target settings change how much work is expected, but a harder mission is not automatically a better one. Excessive friction can encourage disabling the alarm entirely, while an easy task may become automatic after repetition.
+## ଚ୍ୟାଲେଞ୍ଜ ମିଶନ ପାଇଁ ପରିଶ୍ରମ ଦରକାର
 
-Match the task to the failure mode. If you switch off alarms half-asleep, scanning in another room creates useful distance. If camera access is inconvenient, a short typing or maths task may be more practical. If mobility, balance or accessibility is a concern, avoid movement-based missions and choose a task that can be completed safely.
+ଗଣିତ ଏବଂ ଟାଇପିଂ ପାଇଁ ଧ୍ୟାନ ଦରକାର। ଫୋନ ହଲାଇବା ଏବଂ ପାଦ ଚାଲିବା ପାଇଁ ଗତି ଓ ସେନ୍ସର ଦରକାର। କଠିନ ମିଶନ ସବୁବେଳେ ଭଲ ନୁହେଁ: ଅତ୍ୟଧିକ ଅସୁବିଧା ହେଲେ ଆପଣ ଆଲାର୍ମ ହିଁ ବନ୍ଦ ରଖିବେ, ଆଉ ସହଜ ମିଶନ ଅଭ୍ୟାସ ହୋଇଯାଏ।
 
-## Single, chain and random modes
+ଅଧାନିଦରେ ଆଲାର୍ମ ବନ୍ଦ କରୁଥିଲେ ଅନ୍ୟ କୋଠରୀରେ ସ୍କାନ ଉପଯୋଗୀ। କ୍ୟାମେରା ସୁବିଧାଜନକ ନହେଲେ ଛୋଟ ଟାଇପିଂ କିମ୍ବା ଗଣିତ ବାଛନ୍ତୁ। ଚାଲିବା କିମ୍ବା ସନ୍ତୁଳନ ରଖିବା କଷ୍ଟକର ହେଲେ ଗତି ମିଶନ ବାଛନ୍ତୁ ନାହିଁ।
 
-Single mode asks for one configured mission. Chain mode runs several configured missions in order. Random mode selects from a configured set, reducing the chance that one memorised interaction becomes automatic. These modes are present in the newer checked source; [availability](../availability.md) explains why that does not prove they are already in every public build.
+## ସିଙ୍ଗଲ, ଚେନ ଏବଂ ରାଣ୍ଡମ ମୋଡ
 
-Always run a near-term test after changing mode, permissions or registered objects. Keep the selected object reachable and provide a safe recovery route. For delivery issues unrelated to mission completion, use the [reliability checklist](../help/alarm-delivery.md).
+- ସିଙ୍ଗଲ ମୋଡ: ବଛା ହୋଇଥିବା ଗୋଟିଏ ମିଶନ।
+- ଚେନ ମୋଡ: ଏକାଧିକ ମିଶନ ନିର୍ଦ୍ଦିଷ୍ଟ କ୍ରମରେ।
+- ରାଣ୍ଡମ ମୋଡ: ବଛା ମିଶନ ମଧ୍ୟରୁ ଗୋଟିଏ।
 
+ମୋଡ, ଅନୁମତି କିମ୍ବା ପଞ୍ଜୀକୃତ ଜିନିଷ ବଦଳାଇବା ପରେ କିଛି ମିନିଟ ପରର ପରୀକ୍ଷା ଆଲାର୍ମ ଲଗାଇ ଦେଖନ୍ତୁ। ଆଲାର୍ମ ନ ବାଜିଲେ [ଆଲାର୍ମ ନ ବାଜିବାର କାରଣ](../help/alarm-delivery.md) ଦେଖନ୍ତୁ। ଡାଉନଲୋଡ ସୂଚନା [ଉପଲବ୍ଧତା](../availability.md) ପୃଷ୍ଠାରେ ଅଛି।

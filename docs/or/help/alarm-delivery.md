@@ -1,9 +1,9 @@
 ---
-title: Por que um alarme BarcodeWake pode não tocar
+title: BarcodeWake ଆଲାର୍ମ କାହିଁକି ବାଜି ନପାରେ
 lang: or
 app: barcodewake-alarm
 page_type: help
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - why did my BarcodeWake alarm not ring
 facts_used:
@@ -11,29 +11,27 @@ facts_used:
   - hardware_requirements
   - known_limitations
 ---
-# Por que um alarme BarcodeWake pode não tocar
 
-Um alarme salvo ainda pode ser bloqueado por configurações de notificação, acesso a alarme exato, modos de foco ou silencioso, volume baixo, restrições de bateria, suspensão do aplicativo ou controles de segundo plano do fabricante. Verifique a entrega separadamente da verificação da missão, então execute um teste na tela de bloqueio.
+# BarcodeWake ଆଲାର୍ମ କାହିଁକି ବାଜି ନପାରେ
 
-## Primeiro isole a entrega do descarte
+ବିଜ୍ଞପ୍ତି ସେଟିଂ, ସଠିକ ଆଲାର୍ମ ଅନୁମତି, ଫୋକସ କିମ୍ବା ସାଇଲେଣ୍ଟ ମୋଡ, କମ ଭଲ୍ୟୁମ, ବ୍ୟାଟେରୀ ସୀମା କିମ୍ବା ନିର୍ମାତାଙ୍କ ନିୟନ୍ତ୍ରଣ ଯୋଗୁଁ ସେଭ ହୋଇଥିବା ଆଲାର୍ମ ମଧ୍ୟ ଅଟକିପାରେ। ଆଲାର୍ମ ବାଜିବା ଏବଂ ମିଶନ ସ୍କାନକୁ ଅଲଗା ଅଲଗା ଯାଞ୍ଚ କରନ୍ତୁ।
 
-Crie um alarme de teste com prazo próximo com uma missão simples e deixe o aplicativo em segundo plano. Bloqueie a tela. Se nenhuma tela ou som de alarme aparecer, o problema é a entrega; alterar o código de barras registrado não resolverá. Se o alarme aparecer, mas a missão não puder ser concluída, a entrega funciona e o problema é a câmera, sensor, correspondência de código ou configuração da missão.
+## ସମସ୍ୟା କେଉଁଠି ଅଛି ଜାଣନ୍ତୁ
 
-Confirme que o alarme está ativado, o dia agendado está correto e o fuso horário do telefone corresponde ao agendamento pretendido. Verifique o volume de mídia e de alarme em vez de confiar apenas no estado do botão lateral. Revise as regras de não perturbe ou foco, dispositivos de áudio conectados e se o telefone foi reiniciado após a criação do alarme.
+ସହଜ ମିଶନ ସହ କିଛି ମିନିଟ ପରର ଆଲାର୍ମ ଲଗାନ୍ତୁ ଏବଂ ସ୍କ୍ରିନ ଲକ କରନ୍ତୁ। କିଛି ନ ଆସିଲେ ସମସ୍ୟା ଆଲାର୍ମ ପହଞ୍ଚିବାରେ; ବାରକୋଡ ବଦଳାଇଲେ ଠିକ ହେବ ନାହିଁ। ଆଲାର୍ମ ଆସିଲା କିନ୍ତୁ ମିଶନ ପୂରଣ ହେଲା ନାହିଁ, ତେବେ ସମସ୍ୟା କ୍ୟାମେରା, ସେନ୍ସର କିମ୍ବା କୋଡରେ।
 
-## Revise as permissões do sistema operacional
+ଆଲାର୍ମ ଚାଲୁ ଅଛି, ଦିନ ଠିକ ଅଛି ଏବଂ ସମୟ ମଣ୍ଡଳ ଠିକ ଅଛି କି ନାହିଁ ଦେଖନ୍ତୁ। ଆଲାର୍ମ ଭଲ୍ୟୁମ, ବ୍ୟାଘାତ ନକରିବା ମୋଡ ଏବଂ ସଂଯୁକ୍ତ ଅଡିଓ ଉପକରଣ ଯାଞ୍ଚ କରନ୍ତୁ।
 
-Permita notificações e qualquer acesso a alarme exato ou alarme de tela cheia solicitado pela versão instalada. Remova o BarcodeWake de otimizações agressivas de bateria ou listas de suspensão automática quando o fabricante do dispositivo oferecer esses controles. Abra o diagnóstico de confiabilidade no aplicativo e siga as configurações específicas do dispositivo que ele identificar. A [página de privacidade e confiabilidade](../features/privacy-and-reliability.md) explica por que essas dependências do sistema permanecem mesmo quando os dados do aplicativo são locais.
+## ସିଷ୍ଟମ ଅନୁମତି ଯାଞ୍ଚ କରନ୍ତୁ
 
-Após alterar uma configuração, repita o teste na tela de bloqueio. Alterar vários controles de uma vez torna a causa mais difícil de identificar. Atualizações do sistema podem redefinir ou reinterpretar permissões, então teste novamente após uma atualização importante ou reinstalação do aplicativo.
+ବିଜ୍ଞପ୍ତି, ସଠିକ ଆଲାର୍ମ ଏବଂ ପୂର୍ଣ୍ଣ ସ୍କ୍ରିନ ଆଲାର୍ମ ଅନୁମତି ଦିଅନ୍ତୁ। BarcodeWake କୁ ବ୍ୟାଟେରୀ ଅପ୍ଟିମାଇଜେସନ ଏବଂ ସ୍ୱୟଂଚାଳିତ ସ୍ଲିପ ତାଲିକାରୁ ବାହାର କରନ୍ତୁ। ଆପର ଯାଞ୍ଚ ଖୋଲି ଆପଣଙ୍କ ଫୋନର ନିର୍ଦ୍ଦେଶ ମାନନ୍ତୁ। କାରଣ [ଗୋପନୀୟତା ଏବଂ ନିର୍ଭରଯୋଗ୍ୟତା](../features/privacy-and-reliability.md) ପୃଷ୍ଠାରେ ଅଛି।
 
-## Diagnosticar a conclusão da missão separadamente
+ଥରକେ ଗୋଟିଏ ସେଟିଂ ବଦଳାନ୍ତୁ ଏବଂ ପୁଣି ପରୀକ୍ଷା କରନ୍ତୁ। ସିଷ୍ଟମ ଅପଡେଟ ଅନୁମତି ବଦଳାଇ ଦେଇପାରେ।
 
-Para missões de código de barras e QR, limpe a lente da câmera, melhore a iluminação e confirme que o objeto registrado não mudou. Conceda permissão de câmera. Para NFC, verifique o suporte do dispositivo e segure a etiqueta perto da posição correta da antena. Missões de sacudir e caminhar dependem de sensores de movimento ou passos e podem se comportar de forma diferente quando modos de economia de energia restringem a entrega do sensor.
+## ମିଶନ ଅଲଗା ଯାଞ୍ଚ କରନ୍ତୁ
 
-Se uma missão foi configurada como parte de uma cadeia, cada etapa necessária deve ser concluída. Revise o [comportamento das missões](../features/missions.md) e, se necessário, crie um novo teste usando o [procedimento de configuração](../guides/set-up-an-alarm.md).
+ସ୍କାନ ପାଇଁ ଲେନ୍ସ ସଫା କରନ୍ତୁ, ଆଲୁଅ ବଢ଼ାନ୍ତୁ, ଜିନିଷ ବଦଳି ନାହିଁ କି ଦେଖନ୍ତୁ ଏବଂ କ୍ୟାମେରା ଅନୁମତି ଦିଅନ୍ତୁ। NFC ପାଇଁ ଟ୍ୟାଗକୁ ଫୋନର ଆଣ୍ଟେନା ପାଖରେ ରଖନ୍ତୁ। ଶୃଙ୍ଖଳାରେ ସମସ୍ତ ପଦକ୍ଷେପ ପୂରଣ କରିବାକୁ ହେବ। [ମିଶନ](../features/missions.md) ଏବଂ [ସେଟଅପ](../guides/set-up-an-alarm.md) ଦେଖନ୍ତୁ।
 
-## Saiba quando o telefone é o limite
+## ଆପର ସୀମା
 
-O BarcodeWake não pode substituir um dispositivo desligado, bateria esgotada, hardware de áudio quebrado ou todos os eliminadores de tarefas do fabricante. Não é um serviço de notificação de emergência. Mantenha outro método de alarme para situações de alta consequência e relate falhas reproduzíveis com modelo do dispositivo, versão do sistema, versão do aplicativo e as condições exatas do teste.
-
+ବନ୍ଦ ଫୋନ, ଶେଷ ବ୍ୟାଟେରୀ କିମ୍ବା ଖରାପ ସ୍ପିକର ଥିଲେ BarcodeWake ଆଲାର୍ମ ବଜାଇ ପାରିବ ନାହିଁ। ଏହା ଜରୁରୀକାଳୀନ ସେବା ନୁହେଁ। ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସମୟ ପାଇଁ ଅନ୍ୟ ଏକ ଆଲାର୍ମ ରଖନ୍ତୁ। ତ୍ରୁଟି ଜଣାଇବା ବେଳେ ଫୋନ ମଡେଲ, ସିଷ୍ଟମ ଭର୍ସନ ଏବଂ ଆପ ଭର୍ସନ ଲେଖନ୍ତୁ।

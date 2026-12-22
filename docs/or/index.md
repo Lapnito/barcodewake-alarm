@@ -1,34 +1,36 @@
 ---
-title: BarcodeWake documentation
+title: BarcodeWake ଡକ୍ୟୁମେଣ୍ଟେସନ
 lang: or
 app: barcodewake-alarm
 page_type: index
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - what is BarcodeWake
 facts_used:
   - what_it_is
   - known_limitations
 ---
-# BarcodeWake documentation
 
-BarcodeWake is an alarm clock that makes dismissal a deliberate act. An alarm can require a saved barcode or QR code, a short cognitive task, a shake sequence, or a step target instead of relying only on an easy on-screen button.
+# BarcodeWake ଡକ୍ୟୁମେଣ୍ଟେସନ
 
-## What makes BarcodeWake different
+BarcodeWake ଏକ ଆଲାର୍ମ ଘଣ୍ଟା, ଯାହାକୁ ବନ୍ଦ କରିବା ପାଇଁ ଜାଣିଶୁଣି କାମ କରିବାକୁ ପଡ଼େ। ପରଦାରେ ସହଜ ବଟନ ବଦଳରେ ଏହା ସେଭ ହୋଇଥିବା ବାରକୋଡ କିମ୍ବା QR କୋଡ, ଛୋଟ ଚିନ୍ତା କାମ, ଫୋନ ହଲାଇବା କିମ୍ବା ପାଦ ଚାଲିବା ମାଗିପାରେ।
 
-The central idea is distance plus intent. If the registered code is attached to an object away from bed, silencing the alarm means getting up, reaching that object and scanning it. The same alarm model can also use maths, typing, shake or step missions. Current source code supports a single mission, an ordered chain, or random selection from configured missions.
+## BarcodeWake କାହିଁକି ଅଲଗା
 
-That friction is useful for people who dismiss an ordinary alarm without becoming fully alert. It is not sleep-stage analysis, medical guidance or a guarantee that someone will wake. Hardware support, permissions and vendor battery controls still affect delivery. The [mission reference](features/missions.md) explains the choices, while [alarm delivery troubleshooting](help/alarm-delivery.md) covers system settings that can interfere.
+ମୁଖ୍ୟ ଧାରଣା ହେଉଛି ଦୂରତା ଏବଂ ଇଚ୍ଛା। କୋଡ ବିଛଣାଠାରୁ ଦୂରରେ ଥିଲେ ଆଲାର୍ମ ବନ୍ଦ କରିବାକୁ ଉଠି ସେଠାକୁ ଯାଇ ସ୍କାନ କରିବାକୁ ପଡ଼େ। ଗୋଟିଏ ମିଶନ, କ୍ରମାନୁସାରେ ଶୃଙ୍ଖଳା କିମ୍ବା ଯାଦୃଚ୍ଛିକ ମିଶନ ବାଛିପାରିବେ।
 
-## Start with the right document
+ଏହା ନିଦ୍ରା ବିଶ୍ଳେଷଣ କିମ୍ବା ଚିକିତ୍ସା ପରାମର୍ଶ ନୁହେଁ, ଏବଂ ଉଠିବାର ଗ୍ୟାରେଣ୍ଟି ନୁହେଁ। ଅନୁମତି ଓ ବ୍ୟାଟେରୀ ସେଟିଂ ଆଲାର୍ମକୁ ପ୍ରଭାବିତ କରିପାରେ।
 
-Use the [setup guide](guides/set-up-an-alarm.md) when creating an alarm and registering a physical code. Read [backup and sharing](guides/backup-and-sharing.md) before moving data or sending a setup QR to someone else. The share format deliberately excludes registered codes, NFC identifiers, PINs and alarm history, so a recipient must complete sensitive setup locally.
+## ଠିକ ପୃଷ୍ଠା ବାଛନ୍ତୁ
 
-For a short, auditable summary, see [product facts](facts.md). For release status, use [availability](availability.md): the public Google Play version captured for this audit differs from the version declared by the checked source tree. The newer source version is therefore documented as source capability, not asserted as a published store release.
+- [ମିଶନ](features/missions.md): କେଉଁ ମିଶନ ଅଛି ଏବଂ କିପରି ବାଛିବେ।
+- [ଆଲାର୍ମ ସେଟ କରିବା](guides/set-up-an-alarm.md): ପଦକ୍ଷେପ ଅନୁସାରେ।
+- [ବ୍ୟାକଅପ ଏବଂ ସେୟାରିଂ](guides/backup-and-sharing.md): JSON, PDF ଏବଂ ସେଟଅପ QR।
+- [ଆଲାର୍ମ ନ ବାଜିଲେ](help/alarm-delivery.md): ସମସ୍ୟା ସମାଧାନ।
+- [ଗୋପନୀୟତା ଏବଂ ନିର୍ଭରଯୋଗ୍ୟତା](features/privacy-and-reliability.md): ତଥ୍ୟ କେଉଁଠି ରହେ।
+- [ସାଧାରଣ ଆଲାର୍ମ ସହ ତୁଳନା](comparisons/standard-alarm.md): କେତେବେଳେ କେଉଁଟି ଭଲ।
+- [ଶବ୍ଦକୋଷ](glossary.md), [ତଥ୍ୟ](facts.md), [ଉପଲବ୍ଧତା](availability.md), [ପରିବର୍ତ୍ତନ](changelog.md)।
 
-## Privacy and reliability boundaries
+## ଗୋପନୀୟତା
 
-Core configuration and mission data are stored on the device, and no BarcodeWake account is required. Current code paths represent registered code values with SHA-256 hashes. Optional telemetry is described by the privacy policy as disabled by default. Those statements do not mean every phone will deliver alarms identically; Android vendors and operating-system permissions can still restrict background behaviour.
-
-Read [privacy and reliability](features/privacy-and-reliability.md) for the distinction between local data handling and operating-system delivery. The [standard alarm comparison](comparisons/standard-alarm.md) helps decide whether mission-based dismissal matches the way you wake up.
-
+ଆଲାର୍ମ ଏବଂ ମିଶନ ତଥ୍ୟ ଫୋନରେ ରହେ ଏବଂ ଆକାଉଣ୍ଟ ଦରକାର ନାହିଁ। ପଞ୍ଜୀକୃତ କୋଡ SHA-256 ହ୍ୟାସ ଭାବେ ରଖାଯାଏ।

@@ -1,9 +1,9 @@
 ---
-title: Cum să configurați o alarmă BarcodeWake
+title: BarcodeWake ଆଲାର୍ମ କିପରି ସେଟ କରିବେ
 lang: or
 app: barcodewake-alarm
 page_type: guide
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how to set up a BarcodeWake alarm
 facts_used:
@@ -11,29 +11,31 @@ facts_used:
   - hardware_requirements
   - accuracy_limits
 ---
-# Cum să configurați o alarmă BarcodeWake
 
-Creează mai întâi programul, alege o misiune care este sigură și practică, acordă permisiunile necesare, apoi efectuează un test pe termen scurt cu ecranul blocat. Pentru misiunile de scanare, înregistrează un obiect durabil care va fi disponibil și lizibil când alarma sună.
+# BarcodeWake ଆଲାର୍ମ କିପରି ସେଟ କରିବେ
 
-## Alege misiunea înainte de obiect
+ପ୍ରଥମେ ସମୟ ସ୍ଥିର କରନ୍ତୁ, ସୁରକ୍ଷିତ ଓ ସୁବିଧାଜନକ ମିଶନ ବାଛନ୍ତୁ, ଦରକାରୀ ଅନୁମତି ଦିଅନ୍ତୁ, ତାପରେ ସ୍କ୍ରିନ ଲକ କରି ପରୀକ୍ଷା ଆଲାର୍ମ ଚଲାନ୍ତୁ। ସ୍କାନ ମିଶନ ପାଇଁ ଆଲାର୍ମ ବାଜିବା ବେଳେ ମିଳୁଥିବା ଟାଣ ଜିନିଷ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।
 
-Decide ce acțiune ar trebui să separe trezirea de respingere. Un cod de bare din altă cameră creează distanță fizică. Matematica sau tastarea adaugă concentrare fără a necesita o cameră. Agitarea sau pașii adaugă mișcare, dar depind de senzori și pot să nu se potrivească pentru fiecare persoană sau mediu. [Referința misiunii](../features/missions.md) explică compromisurile dintre modurile single, chain și random.
+## ଜିନିଷ ପୂର୍ବରୁ ମିଶନ ବାଛନ୍ତୁ
 
-Dacă folosești un cod de bare, cod QR sau etichetă NFC, alege ceva durabil. Evită ambalajele de unică folosință, un obiect pe care alt membru al gospodăriei l-ar putea muta sau un cod care va fi inaccesibil în timpul călătoriei. Verifică că camera poate focaliza în lumina așteptată. NFC necesită un telefon și o etichetă compatibile.
+ଅନ୍ୟ କୋଠରୀର ବାରକୋଡ ଦୂରତା ସୃଷ୍ଟି କରେ। ଗଣିତ ଓ ଟାଇପିଂ କ୍ୟାମେରା ବିନା ଧ୍ୟାନ ମାଗେ। ହଲାଇବା ଓ ପାଦ ଚାଲିବା ସେନ୍ସର ଉପରେ ନିର୍ଭର କରେ ଏବଂ ସମସ୍ତଙ୍କ ପାଇଁ ଉପଯୁକ୍ତ ନୁହେଁ। ପାର୍ଥକ୍ୟ [ମିଶନ ପୃଷ୍ଠା](../features/missions.md)ରେ ଅଛି।
 
-## Configurează programul și regula de respingere
+ଫିଙ୍ଗା ହେଉଥିବା ପ୍ୟାକେଟ, ଅନ୍ୟ ଲୋକ ଘୁଞ୍ଚାଇ ପାରୁଥିବା ଜିନିଷ କିମ୍ବା ଯାତ୍ରାରେ ନମିଳୁଥିବା କୋଡ ବାଛନ୍ତୁ ନାହିଁ। ସେହି ଆଲୁଅରେ କ୍ୟାମେରା ଠିକ ପଢ଼ୁଛି କି ନାହିଁ ଦେଖନ୍ତୁ।
 
-Deschide editorul de alarme, setează ora dorită și zilele active, apoi selectează misiunea afișată de build-ul instalat. Configurează-i dificultatea sau ținta conservator pentru primul test. Dacă versiunea instalată acceptă lanțuri, aranjează misiunile într-o ordine care poate fi completată în siguranță fără a te grăbi pe scări sau a părăsi o zonă sigură.
+## ସମୟ ଏବଂ ବନ୍ଦ କରିବା ନିୟମ
 
-Înregistrează codul fizic din fluxul de configurare a misiunii. Dă alarmei o etichetă care identifică rutina dorită în loc să expui informații sensibile. Verifică volumul, vibrațiile și orice opțiuni de urmărire a trezirii vizibile în build-ul instalat. Controalele disponibile pot diferi deoarece [versiunea publică și cea sursă](../availability.md) nu erau identice la data auditului.
+1. ଆଲାର୍ମ ଏଡିଟର ଖୋଲି ସମୟ ଓ ଦିନ ଦିଅନ୍ତୁ।
+2. ମିଶନ ବାଛନ୍ତୁ; ପ୍ରଥମ ପରୀକ୍ଷା ପାଇଁ ସହଜ ସ୍ତର ରଖନ୍ତୁ।
+3. ମିଶନ ସେଟଅପରେ କୋଡ ପଞ୍ଜୀକରଣ କରନ୍ତୁ।
+4. ଆଲାର୍ମକୁ ନାମ ଦିଅନ୍ତୁ; ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ଲେଖନ୍ତୁ ନାହିଁ।
+5. ଭଲ୍ୟୁମ, କମ୍ପନ ଏବଂ ଉଠିବା ପରର ଯାଞ୍ଚ ଦେଖନ୍ତୁ।
 
-## Acordă permisiunile cu un scop
+ମିଶନ ଶୃଙ୍ଖଳା ବ୍ୟବହାର କଲେ ଏପରି କ୍ରମ ରଖନ୍ତୁ ଯାହା ପାଇଁ ସିଡ଼ିରେ ତରତର ହେବାକୁ ନ ପଡ଼େ।
 
-Permite notificările și accesul legat de alarme necesare pentru livrare. Acordă accesul la cameră doar când folosești o misiune de scanare și accesul la senzori când misiunea aleasă are nevoie de aceasta. Pe Android, verifică setările de alarmă exactă și baterie dacă verificarea fiabilității aplicației le semnalează. Nu presupune că salvarea unei alarme dovedește că livrare în fundal este permisă.
+## ଦରକାରୀ ଅନୁମତି
 
-## Testează întreaga cale overnight
+ବିଜ୍ଞପ୍ତି ଏବଂ ଆଲାର୍ମ ଅନୁମତି ଦିଅନ୍ତୁ। କ୍ୟାମେରା କେବଳ ସ୍କାନ ମିଶନ ପାଇଁ ଏବଂ ସେନ୍ସର କେବଳ ଗତି ମିଶନ ପାଇଁ ଦରକାର। ଆପର ଯାଞ୍ଚ ଚେତାବନୀ ଦେଲେ Android ର ସଠିକ ଆଲାର୍ମ ଓ ବ୍ୟାଟେରୀ ସେଟିଂ ଦେଖନ୍ତୁ।
 
-Programează un test cu câteva minute înainte. Blochează ecranul, lasă BarcodeWake în fundal și pune telefonul în același stare de sunet și alimentare planificată pentru overnight. Confirmă că alarma apare, audio este audibil și misiunea selectată poate fi completată. Apoi repetă după mutarea obiectului înregistrat în locația sa reală.
+## ରାତି ପରି ଅବସ୍ଥାରେ ପରୀକ୍ଷା କରନ୍ତୁ
 
-Dacă livrarea eșuează, folosește [lista de verificare pentru livrare alarme](../help/alarm-delivery.md). Dacă reușește, ia în considerare crearea unei [copii de siguranță locale](backup-and-sharing.md) după ce configurația este stabilă.
-
+କିଛି ମିନିଟ ପରର ଆଲାର୍ମ ଲଗାନ୍ତୁ, ସ୍କ୍ରିନ ଲକ କରନ୍ତୁ ଏବଂ ଆପକୁ ପୃଷ୍ଠଭୂମିରେ ଛାଡ଼ନ୍ତୁ। ଆଲାର୍ମ ଆସୁଛି, ଶବ୍ଦ ଶୁଭୁଛି ଏବଂ ମିଶନ ପୂରଣ ହେଉଛି କି ନାହିଁ ଦେଖନ୍ତୁ। ବିଫଳ ହେଲେ [ଯାଞ୍ଚ ତାଲିକା](../help/alarm-delivery.md) ବ୍ୟବହାର କରନ୍ତୁ। ସଫଳ ହେଲେ [ବ୍ୟାକଅପ](backup-and-sharing.md) ନିଅନ୍ତୁ।

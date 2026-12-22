@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake versus un ceas de alarmă standard
+title: BarcodeWake ଏବଂ ସାଧାରଣ ଆଲାର୍ମ ଘଣ୍ଟା
 lang: or
 app: barcodewake-alarm
 page_type: comparison
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake versus a standard alarm clock
 facts_used:
@@ -12,34 +12,28 @@ facts_used:
   - accuracy_limits
   - hardware_requirements
 ---
-# BarcodeWake versus un ceas de alarmă standard
 
-BarcodeWake adaugă o sarcină verificabilă de întrerupere la o alarmă programată, în timp ce o alarmă standard se oprește de obicei cu o singură comandă din apropiere. Acea frecare suplimentară poate întrerupe somnul automat, dar adaugă și considerații privind configurarea, hardware-ul și accesibilitatea.
+# BarcodeWake ଏବଂ ସାଧାରଣ ଆଲାର୍ମ ଘଣ୍ଟା
 
-## Diferența practică este întreruperea
+BarcodeWake ରେ ଆଲାର୍ମ ବନ୍ଦ କରିବାକୁ ଗୋଟିଏ କାମ ପୂରଣ କରିବାକୁ ପଡ଼େ, ଯେତେବେଳେ ସାଧାରଣ ଆଲାର୍ମ ଗୋଟିଏ ବଟନରେ ବନ୍ଦ ହୁଏ। ଏହି ଅତିରିକ୍ତ ପରିଶ୍ରମ ଅଭ୍ୟାସବଶତଃ ସ୍ନୁଜ କରିବାକୁ ରୋକେ, କିନ୍ତୁ ସେଟଅପ, ଉପକରଣ ଏବଂ ସୁବିଧା ବିଷୟରେ ମଧ୍ୟ ଭାବିବାକୁ ପଡ଼େ।
 
-Un alarmă convențională de telefon sau de noptieră se configurează rapid și se dezactivează rapid. Acea simplitate este potrivită când sunetul în sine este suficient. Devine o slăbiciune pentru cineva care dezactivează alarmele fără a forma o amintire clară în acest sens.
+## ମୁଖ୍ୟ ପାର୍ଥକ୍ୟ ବନ୍ଦ କରିବାର ଉପାୟରେ
 
-BarcodeWake mută decizia într-o misiune. Un cod de bare plasat departe de pat necesită întindere și scanarea unui obiect. Matematica sau tastarea solicită atenție. Scuturarea sau pașii solicită mișcare. Sursa curentă poate combina și misiuni sau alege una dintr-un set. Niciuna dintre aceste metode nu măsoară dacă utilizatorul este treaz din punct de vedere biologic; ele doar verifică că o interacțiune definită a fost finalizată.
+ସାଧାରଣ ଆଲାର୍ମ ଶୀଘ୍ର ଲାଗେ ଓ ଶୀଘ୍ର ବନ୍ଦ ହୁଏ। କେବଳ ଶବ୍ଦ ଯଥେଷ୍ଟ ହେଲେ ତାହା ଭଲ। ମନେ ନରଖି ଆଲାର୍ମ ବନ୍ଦ କରୁଥିବା ଲୋକଙ୍କ ପାଇଁ ଏହା ଦୁର୍ବଳତା। BarcodeWake ଦୂରରେ ଥିବା କୋଡ ସ୍କାନ, ଗଣିତ, ଟାଇପିଂ କିମ୍ବା ଗତି ମାଗେ। ଆପଣ ପ୍ରକୃତରେ ଉଠିଛନ୍ତି କି ନାହିଁ ତାହା ଏଗୁଡ଼ିକ ମାପେ ନାହିଁ; କେବଳ କାମ ପୂରଣ ହେଲା କି ନାହିଁ ଦେଖେ।
 
-| Considerație | BarcodeWake | Alarmă standard |
+| ବିଷୟ | BarcodeWake | ସାଧାରଣ ଆଲାର୍ମ |
 |---|---|---|
-| Întrerupere | Scanare, sarcină cognitivă sau mișcare | De obicei un buton sau gest |
-| Efort de configurare | Misiune, permisiuni și testare | Timp, zile și sunet |
-| Dependență de hardware | Cameră sau senzori pentru unele misiuni | Difuzor sau vibrație |
-| Rezistență la somnul automat | Poate necesita distanță sau efort | De obicei limitată |
-| Accesibilitate | Misiunea trebuie aleasă cu atenție | Interacțiune mai simplă |
-| Limită de fiabilitate | Sistem de operare și controale ale producătorului | Alimentare dispozitiv și implementare alarmă |
+| ବନ୍ଦ କରିବା | ସ୍କାନ, ଚିନ୍ତା କାମ କିମ୍ବା ଗତି | ସାଧାରଣତଃ ଗୋଟିଏ ବଟନ |
+| ସେଟଅପ | ମିଶନ, ଅନୁମତି ଏବଂ ପରୀକ୍ଷା | ସମୟ, ଦିନ ଏବଂ ଶବ୍ଦ |
+| ଉପକରଣ | କିଛି ମିଶନ ପାଇଁ କ୍ୟାମେରା କିମ୍ବା ସେନ୍ସର | ସ୍ପିକର କିମ୍ବା କମ୍ପନ |
+| ଅଭ୍ୟାସଗତ ସ୍ନୁଜକୁ ବାଧା | ଦୂରତା କିମ୍ବା ପରିଶ୍ରମ ମାଗିପାରେ | ସାଧାରଣତଃ କମ |
+| ବ୍ୟବହାର ସୁବିଧା | ମିଶନ ସାବଧାନତାର ସହ ବାଛନ୍ତୁ | ସରଳ |
+| ନିର୍ଭରଯୋଗ୍ୟତାର ସୀମା | ଅପରେଟିଂ ସିଷ୍ଟମ ଏବଂ ନିର୍ମାତାଙ୍କ ନିୟନ୍ତ୍ରଣ | ବିଦ୍ୟୁତ ଏବଂ ଘଣ୍ଟା ନିଜେ |
 
-## Alegeți BarcodeWake pentru un mod de eșec specific
+## କେତେବେଳେ BarcodeWake ବାଛିବେ
 
-Este o potrivire mai bună când problema nu este auzul alarmei, ci dezactivarea ei automat. Un cod stabil într-o altă cameră creează o schimbare de context pe care un puzzle de pe ecran nu o poate oferi. O misiune cognitivă poate fi potrivită pentru călătorii, unde un cod fizic permanent nu este disponibil. Sarcinile aleatorii sau înlănțuite pot reduce obișnuința, dacă versiunea instalată le suportă.
+ସମସ୍ୟା ଆଲାର୍ମ ଶୁଣିବା ନୁହେଁ, ବରଂ ଅଭ୍ୟାସରେ ବନ୍ଦ କରିବା ହେଲେ ଏହା ଉପଯୁକ୍ତ। ଅନ୍ୟ କୋଠରୀରେ ଥିବା କୋଡ ଆପଣଙ୍କୁ ଉଠି ଚାଲିବାକୁ ବାଧ୍ୟ କରେ। ଯାତ୍ରା ସମୟରେ ଗଣିତ କିମ୍ବା ଟାଇପିଂ ସୁବିଧାଜନକ। ପଡ଼ିଯିବାର ଆଶଙ୍କା ଥିଲେ ଗତି ମିଶନ ବାଛନ୍ତୁ ନାହିଁ। [ମିଶନ ଗାଇଡ](../features/missions.md) ଦେଖନ୍ତୁ।
 
-Folosiți [ghidul pentru misiuni](../features/missions.md) pentru a potrivi sarcina cu mediul. Evitați misiunile de mișcare când acestea creează risc de cădere, deranjează pe alții sau intră în conflict cu nevoile de mobilitate. O sarcină solicitantă care duce la dezactivarea aplicației este mai rea decât o sarcină modestă care rămâne sustenabilă.
+## ଗୁରୁତ୍ୱପୂର୍ଣ୍ଣ ସକାଳ ପାଇଁ ଦ୍ୱିତୀୟ ଆଲାର୍ମ ରଖନ୍ତୁ
 
-## Păstrați o alternativă standard pentru diminețile cu consecințe mari
-
-Întreruperea bazată pe misiuni nu elimină modurile de eșec la nivel de telefon. Permisiunile, optimizarea bateriei, volumul și restricțiile producătorului încă contează. Pentru zboruri, programări medicale sau alte evenimente cu consecințe mari, folosiți o a doua alarmă independentă până când configurarea a fost testată în condiții reale overnight.
-
-Urmați [procedura de configurare și testare](../guides/set-up-an-alarm.md), apoi păstrați [lista de verificare pentru livrare](../help/alarm-delivery.md). Dacă o alarmă simplă de noptieră funcționează deja în mod fiabil și dezactivarea accidentală nu este problema, frecarea suplimentară a BarcodeWake poate oferi puțin beneficiu.
-
+ଅନୁମତି, ବ୍ୟାଟେରୀ ଅପ୍ଟିମାଇଜେସନ, ଭଲ୍ୟୁମ ଏବଂ ନିର୍ମାତାଙ୍କ ସୀମା ତଥାପି ପ୍ରଭାବ ପକାଏ। ବିମାନ କିମ୍ବା ଡାକ୍ତରଙ୍କ ସାକ୍ଷାତ ପରି କାମ ପାଇଁ ଅଲଗା ଦ୍ୱିତୀୟ ଆଲାର୍ମ ଲଗାନ୍ତୁ। [ସେଟଅପ ଏବଂ ପରୀକ୍ଷା](../guides/set-up-an-alarm.md) ଅନୁସରଣ କରନ୍ତୁ ଏବଂ [ଆଲାର୍ମ ଯାଞ୍ଚ ତାଲିକା](../help/alarm-delivery.md) ପାଖରେ ରଖନ୍ତୁ। ସାଧାରଣ ଆଲାର୍ମ ଭଲ କାମ କରୁଥିଲେ BarcodeWake ରୁ ଲାଭ କମ ହୋଇପାରେ।

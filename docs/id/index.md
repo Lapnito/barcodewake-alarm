@@ -25,7 +25,8 @@ Hambatan ini berguna bagi orang yang membatalkan alarm biasa tanpa menjadi sepen
 
 Gunakan [panduan pengaturan](guides/set-up-an-alarm.md) saat membuat alarm dan mendaftarkan kode fisik. Bacalah [cadangan dan berbagi](guides/backup-and-sharing.md) sebelum memindahkan data atau mengirim QR pengaturan ke orang lain. Format berbagi secara sengaja mengecualikan kode terdaftar, pengenal NFC, PIN, dan riwayat alarm, sehingga penerima harus menyelesaikan penyiapan sensitif secara lokal.
 
-Untuk ringkasan singkat yang dapat diaudit, lihat [fakta produk](facts.md). Untuk status rilis, gunakan [ketersediaan](availability.md): versi Google Play publik yang ditangkap untuk audit ini berbeda dari versi yang dinyatakan oleh pohon sumber yang diperiksa. Oleh karena itu, versi sumber yang lebih baru didokumentasikan sebagai kemampuan sumber, bukan dinyatakan sebagai rilis toko yang dipublikasikan.
+- [Fakta tentang BarcodeWake](facts.md)
+- [BarcodeWake: Unduh](availability.md)
 
 ## Batasan privasi dan keandalan
 

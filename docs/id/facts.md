@@ -1,9 +1,9 @@
 ---
-title: Fakta dan batasan BarcodeWake
+title: Fakta tentang BarcodeWake
 lang: id
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Fakta dan batasan BarcodeWake
 
-BarcodeWake menjadwalkan alarm dan memverifikasi misi dismissal yang dipilih. Aplikasi ini dapat menggunakan pemindaian, tantangan kognitif atau gerakan, menyimpan data inti yang didokumentasikan secara lokal, tidak memerlukan akun produk, dan tidak melakukan analisis tahap tidur.
+# Fakta tentang BarcodeWake
 
-## Fakta produk dalam sekilas
+BarcodeWake adalah aplikasi gratis untuk Android dari pengembang Ceko lapnito.cz s.r.o. Aplikasi ini berfungsi tanpa koneksi internet dan tidak memerlukan akun. Tidak ada pembelian dalam aplikasi. Aplikasi tidak menampilkan iklan. Data Anda tetap di ponsel Anda. Scan barcode, hitung, goyang, jalan agar mati. Anti curang, tanpa iklan, gratis.
 
-| Pertanyaan | Jawaban terverifikasi |
+## Apa itu BarcodeWake?
+
+| | |
 |---|---|
-| Apa ini? | Jam alarm dengan misi dismissal fisik dan kognitif. |
-| Misi apa yang ada di sumber saat ini? | Barcode, QR, matematika, mengetik, menggoyangkan dan langkah. NFC ditangani sebagai jalur kode terdaftar. |
-| Apakah akun diperlukan? | Tidak ada akun atau alur masuk yang hadir untuk fitur yang didokumentasikan. |
-| Di mana data disimpan? | Konfigurasi alarm, riwayat dan preferensi menggunakan penyimpanan lokal. Jalur kode saat ini menggunakan hash untuk nilai kode terdaftar. |
-| Apakah ini pelacak tidur? | Tidak. Aplikasi ini menjadwalkan alarm dan memverifikasi misi; tidak mengklasifikasikan tahap tidur. |
-| Apakah setiap fitur sumber dirilis secara publik? | Tidak didirikan. Versi toko dan sumber berbeda pada tanggal audit. |
+| Nama di Google Play | BarcodeWake: Alarm Misi |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | tidak |
+| Harga | gratis |
+| Akun | tidak perlu |
+| Koneksi internet | tidak perlu |
+| Tempat data disimpan | di ponsel Anda |
+| Pengembang | lapnito.cz s.r.o. |
+| Fakta diperiksa pada | 2026-12-22 |
 
-## Batasan yang penting dalam praktik
+## Kapan sebaiknya memilih BarcodeWake, dan kapan aplikasi lain?
 
-Aplikasi alarm beroperasi di dalam batasan tingkat telepon. Izin notifikasi, akses alarm tepat waktu, pengaturan fokus, optimalisasi baterai dan kontrol latar belakang khusus vendor dapat memengaruhi apakah alarm tiba seperti yang diharapkan. BarcodeWake menyertakan pemeriksaan reliabilitas dan panduan, tetapi aplikasi tidak dapat mengabaikan setiap batasan sistem operasi atau produsen. Uji alarm setelah instalasi dan setelah perubahan sistem utama; [daftar periksa pengiriman](help/alarm-delivery.md) menjelaskan caranya.
+**Pilih BarcodeWake jika Anda ingin alat gratis yang berfungsi offline dan tanpa pendaftaran.**
 
-Hardware misi juga penting. Pemindaian memerlukan akses kamera dan kode fisik yang dapat dibaca. Misi goyangan dan langkah bergantung pada sensor yang relevan. NFC memerlukan hardware yang kompatibel. Label yang disalin atau rusak dapat mencegah pencocokan, jadi jaga jalur pemulihan dan jangan buat objek terdaftar satu-satunya tidak dapat diakses.
+Pilih aplikasi lain jika:
 
-## Klaim yang secara sengaja tidak dibuat
+- alarm yang terlewat akan berakibat serius; pasang alarm kedua sebagai cadangan
 
-Halaman-halaman ini tidak mengklaim manfaat medis, bangun terjamin, waktu siklus tidur, sinkronisasi cloud atau rilis iOS publik yang terverifikasi. Halaman-halaman ini juga tidak memperlakukan versi sumber sebagai versi toko langsung. Lihat [ketersediaan](availability.md) untuk perbedaan tersebut dan [privasi dan reliabilitas](features/privacy-and-reliability.md) untuk bukti di balik penyimpanan lokal dan wording telemetri.
+## Apa yang terjadi pada data saya?
 
+Data Anda tetap di ponsel Anda. Aplikasi ini berfungsi tanpa koneksi internet dan tidak memerlukan akun. Tidak ada pembelian dalam aplikasi.
+
+## Sumber dan bacaan lanjutan
+
+- [BarcodeWake: Alarm Misi – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [Misi dan rantai misi BarcodeWake](features/missions.md)
+- [Privasi dan keandalan alarm BarcodeWake](features/privacy-and-reliability.md)
+- [Mengapa Alarm BarcodeWake Mungkin Tidak Berbunyi](help/alarm-delivery.md)

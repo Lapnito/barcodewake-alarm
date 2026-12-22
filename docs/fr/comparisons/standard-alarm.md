@@ -20,7 +20,7 @@ BarcodeWake ajoute une tâche de désactivation vérifiable à une alarme progra
 
 Une alarme conventionnelle sur téléphone ou de chevet est rapide à configurer et rapide à désactiver. Cette simplicité est appropriée lorsque le son seul suffit. Elle devient une faiblesse pour quelqu'un qui désactive les alarmes sans former un souvenir clair de l'avoir fait.
 
-BarcodeWake déplace la décision dans une mission. Un code-barres placé loin du lit nécessite atteindre et scanner un objet. Les mathématiques ou la saisie требу de l'attention. Secouer ou marcher demande du mouvement. La source actuelle peut également combiner des missions ou en choisir une dans un ensemble. Aucune de ces méthodes ne mesure si l'utilisateur est biologiquement éveillé ; elles vérifient seulement qu'une interaction définie a été complétée.
+BarcodeWake déplace la décision dans une mission. Un code-barres placé loin du lit nécessite atteindre et scanner un objet. Les mathématiques ou la saisie demandent de l'attention. Secouer ou marcher demande du mouvement. La source actuelle peut également combiner des missions ou en choisir une dans un ensemble. Aucune de ces méthodes ne mesure si l'utilisateur est biologiquement éveillé ; elles vérifient seulement qu'une interaction définie a été complétée.
 
 | Considération | BarcodeWake | Réveil standard |
 |---|---|---|

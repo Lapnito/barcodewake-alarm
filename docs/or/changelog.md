@@ -1,29 +1,32 @@
 ---
-title: BarcodeWake documentation changelog
+title: BarcodeWake ଡକ୍ୟୁମେଣ୍ଟେସନ ପରିବର୍ତ୍ତନ
 lang: or
 app: barcodewake-alarm
 page_type: changelog
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake version history
 facts_used:
   - known_limitations
   - export_formats
 ---
-# BarcodeWake documentation changelog
 
-This changelog records documentation evidence, not a promise that each source capability has reached every app store. Public store versions and the checked source version remain separate until a matching release is independently verified.
+# BarcodeWake ଡକ୍ୟୁମେଣ୍ଟେସନ ପରିବର୍ତ୍ତନ
 
-## September 2026 documentation baseline
+ଏହି ପୃଷ୍ଠାରେ ଡକ୍ୟୁମେଣ୍ଟେସନର ପରିବର୍ତ୍ତନ ଲେଖାଯାଇଛି।
 
-- Created an English documentation set from the checked Flutter source, privacy policy and public Google Play snapshot.
-- Recorded Google Play version 1.0.0 separately from source version 2.0.0+2.
-- Documented barcode, QR, maths, typing, shake and step missions found in current source.
-- Documented single, chain and random mission modes as source capabilities.
-- Added local storage, code hashing, optional telemetry and no-account boundaries.
-- Added JSON backup, printable PDF backup barcode and limited setup QR distinctions.
-- Added permission, battery and vendor-control troubleshooting without promising guaranteed delivery.
-- Withheld a public iOS availability claim because no verified App Store listing was available.
+## ଡିସେମ୍ବର 2026
 
-Use [availability](availability.md) for the latest verified distribution statement and [product facts](facts.md) for the stable evidence boundary. Feature-specific changes should update their source facts and audit record before this page is revised.
+- Google Play ରେ ବର୍ତ୍ତମାନର ଭର୍ସନ 2.0.3 ବୋଲି ଲେଖାଗଲା।
+- ତଥ୍ୟ ଏବଂ ଉପଲବ୍ଧତା ପୃଷ୍ଠା ଅପଡେଟ ହେଲା।
 
+## ସେପ୍ଟେମ୍ବର 2026
+
+- ବାରକୋଡ, QR, ଗଣିତ, ଟାଇପିଂ, ହଲାଇବା ଏବଂ ପାଦ ଚାଲିବା ମିଶନ ବର୍ଣ୍ଣନା କରାଗଲା।
+- ସିଙ୍ଗଲ, ଚେନ ଏବଂ ରାଣ୍ଡମ ମୋଡ ବର୍ଣ୍ଣନା କରାଗଲା।
+- ଫୋନରେ ସଂରକ୍ଷଣ, କୋଡ ହ୍ୟାସ, ଐଚ୍ଛିକ ଟେଲିମେଟ୍ରି ଏବଂ ବିନା ଆକାଉଣ୍ଟ ବ୍ୟବହାର ଯୋଡ଼ାଗଲା।
+- JSON ବ୍ୟାକଅପ, PDF ବ୍ୟାକଅପ ଏବଂ ସେଟଅପ QR ର ପାର୍ଥକ୍ୟ ଯୋଡ଼ାଗଲା।
+- ଅନୁମତି, ବ୍ୟାଟେରୀ ଏବଂ ନିର୍ମାତାଙ୍କ ନିୟନ୍ତ୍ରଣ ପାଇଁ ସମସ୍ୟା ସମାଧାନ ଯୋଡ଼ାଗଲା।
+- App Store ରେ iPhone ଭର୍ସନ ନିଶ୍ଚିତ ହୋଇନଥିବାରୁ ତାହା ଉପଲବ୍ଧ ବୋଲି କୁହାଯାଇ ନାହିଁ।
+
+ଏହା ମଧ୍ୟ ଦେଖନ୍ତୁ: [ଉପଲବ୍ଧତା](availability.md), [ତଥ୍ୟ](facts.md)।

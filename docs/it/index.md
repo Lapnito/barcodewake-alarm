@@ -25,7 +25,8 @@ Questa frizione è utile per le persone che disattivano una sveglia normale senz
 
 Usa la [guida alla configurazione](guides/set-up-an-alarm.md) quando crei un allarme e registri un codice fisico. Leggi [backup e condivisione](guides/backup-and-sharing.md) prima di spostare i dati o inviare un QR di configurazione a qualcun altro. Il formato di condivisione esclude deliberatamente i codici registrati, gli identificatori NFC, i PIN e la cronologia degli allarmi, quindi il destinatario deve completare la configurazione sensibile localmente.
 
-Per un breve riepilogo verificabile, consulta [fatti del prodotto](facts.md). Per lo stato di rilascio, consulta [disponibilità](availability.md): la versione pubblica su Google Play catturata per questo audit differisce dalla versione dichiarata dall'albero dei sorgenti esaminato. La versione più recente del codice sorgente è quindi documentata come capacità del codice sorgente, non affermata come rilascio nel negozio.
+- [Dati su BarcodeWake](facts.md)
+- [BarcodeWake: Download](availability.md)
 
 ## Limiti di privacy e affidabilità
 

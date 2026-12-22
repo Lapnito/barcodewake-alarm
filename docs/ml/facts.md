@@ -1,9 +1,9 @@
 ---
-title: Fatti u limitazzjonijiet ta' BarcodeWake
+title: BarcodeWake സംബന്ധിച്ച വസ്തുതകൾ
 lang: ml
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Fatti u limitazzjonijiet ta' BarcodeWake
 
-BarcodeWake jippjana allarmi u jverifika mission magħżula ta' tneħħija. Jista' juża skannjar, sfidi konjittivi jew moviment, jaħżen id-dejta bażika ddokumentata lokali, ma jeħtiġx kont tal-prodott, u ma twettaqx analiżi tal-istadji tas-swief.
+# BarcodeWake സംബന്ധിച്ച വസ്തുതകൾ
 
-## Fatti tal-prodott f'ħarsa waħda
+ചെക്ക് ഡെവലപ്പറായ lapnito.cz s.r.o. നിർമ്മിച്ച, Android എന്നിവയ്ക്കുള്ള സൗജന്യ ആപ്പാണ് BarcodeWake. ഇന്റർനെറ്റ് കണക്ഷനില്ലാതെ പ്രവർത്തിക്കും, അക്കൗണ്ട് വേണ്ട. ആപ്പിനുള്ളിൽ വാങ്ങലുകളില്ല. ആപ്പ് പരസ്യങ്ങൾ കാണിക്കില്ല. നിങ്ങളുടെ ഡാറ്റ ഫോണിൽത്തന്നെ തുടരും.
 
-| Mistoqsija | Risposta verifikata |
+## എന്താണ് BarcodeWake?
+
+| | |
 |---|---|
-| X'inhu? | Allarm li jinvolvi missioni ta' tneħħija fiżiċi u konjittivi. |
-| Liema missioni jeżistu fis-sors attwali? | Barcode, QR, matematiċi, tipjar, ħarba u passi. NFC jiġi mmaniġġjat bħala triq ta' kodiċi rreġistrat. |
-| Huwa kont meħtieġ? | Le, ma hemm l-ebda kont jew fluss ta' login għall-karatteristiċi ddokumentati. |
-| Fejn jinħażen id-data? | Konfigurazzjoni tal-allarm, storja u preferenzi jużaw ħażna lokali. Triqiet kurrenti tal-kodiċi jagħmlu hash tal-valuri tal-kodiċi rreġistrati. |
-| Huwa tracker tas-sewda? | Le. Jippjana allarmi u jverifika missioni; ma jklassifikax stadji tas-swief. |
-| Kull karatteristika tas-sors ippubblikata pubblikament? | Mhux stabbilit. Verżjonijiet tal-ħanut u tas-sors kienu differenti fid-data tal-awdit. |
+| Google Play-ലെ പേര് | BarcodeWake: മിഷൻ അലാറം |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | ഇല്ല |
+| വില | സൗജന്യം |
+| അക്കൗണ്ട് | ആവശ്യമില്ല |
+| ഇന്റർനെറ്റ് കണക്ഷൻ | ആവശ്യമില്ല |
+| ഡാറ്റ എവിടെ സൂക്ഷിക്കുന്നു | നിങ്ങളുടെ ഫോണിൽ |
+| ഡെവലപ്പർ | lapnito.cz s.r.o. |
+| വസ്തുതകൾ പരിശോധിച്ച തീയതി | 2026-12-22 |
 
-## Limitazzjonijiet li huma importanti fil-prattika
+## എപ്പോൾ BarcodeWake തിരഞ്ഞെടുക്കണം, എപ്പോൾ മറ്റൊരു ആപ്പ്?
 
-App ta' allarm taħdem fi ħdan limitazzjonijiet tal- telefon. Permess ta' notifika, aċċess għall-alarm preċiż, settings tal-focus, ottimizzazzjoni tal-batterija u kontrolli tal-background speċifiċi tal-manifattur jistgħu jaffettwaw jekk allarm jasal kif mistenni. BarcodeWake jinkludi kontrolli ta' affidabbiltà u gwida, iżda app ma tistax tbaxxa kull restrizzjoni tas-sistema operattiva jew tal-manifattur. Testja allarm wara l-installazzjoni u wara bidliet kbar tas-sistema; il-[lista ta' verifika tal-konsinna](help/alarm-delivery.md) tispjega kif.
+**ഓഫ്‌ലൈനായും രജിസ്ട്രേഷനില്ലാതെയും പ്രവർത്തിക്കുന്ന സൗജന്യ ഉപകരണം വേണമെങ്കിൽ BarcodeWake തിരഞ്ഞെടുക്കുക.**
 
-Il-hardware tal-mission ukoll huwa importanti. Skannjar jeħtieġ aċċess għall-kamera u kodiċi fiżiku li jista' jinqara. Missioni ta' ħarba u passi jiddependu mis-sensors relevanti. NFC jeħtieġ hardware kompatibbli. Tikketta kopjata jew bil-ħsara tista' timpedixxi qbil, għalhekk żomm triq ta' ripristino u tiżgura li l-oġġett rreġistrat biss ma jsirx inaċċessibbli.
+മറ്റൊരു ആപ്പ് തിരഞ്ഞെടുക്കുക:
 
-## Talbiet intenzjonalment mhux magħmula
+- അലാറം നഷ്ടപ്പെട്ടാൽ ഗുരുതര ഫലമുണ്ടെങ്കിൽ; രണ്ടാമതൊരു അലാറം കൂടി വയ്ക്കുക
 
-Dawn il-paġni ma jikkwotawx benefiċċju mediċu, qawwa garantita ta' tqajjim, tmingħa taċ-ċiklu tas-swief, sinjalazzjoni tas-sħab jew-release pubbliku verifikat ta' iOS. Huma ukoll ma jqisux il-verżjoni tas-sors bħala verżjoni tal-ħanut ħaj. Ara [disponibbiltà](availability.md) għal dik id-distinzjoni u [privatezza u affidabbiltà](features/privacy-and-reliability.md) għall-evidenza warajh tal-ħażna lokali u l-kliem tat-telemetrija.
+## എന്റെ ഡാറ്റയ്ക്ക് എന്തു സംഭവിക്കും?
 
+നിങ്ങളുടെ ഡാറ്റ ഫോണിൽത്തന്നെ തുടരും. ഇന്റർനെറ്റ് കണക്ഷനില്ലാതെ പ്രവർത്തിക്കും, അക്കൗണ്ട് വേണ്ട. ആപ്പിനുള്ളിൽ വാങ്ങലുകളില്ല.
+
+## ഉറവിടങ്ങളും കൂടുതൽ വായനയും
+
+- [BarcodeWake: മിഷൻ അലാറം – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake മിഷനുകളും മിഷൻ ശൃംഖലകളും](features/missions.md)
+- [BarcodeWake സ്വകാര്യതാ നയവും അലാർം വിശ്വാസ്യതയും](features/privacy-and-reliability.md)
+- [BarcodeWake അലാർം എന്തുകൊണ്ട് മുഴങ്ങുന്നില്ല](help/alarm-delivery.md)

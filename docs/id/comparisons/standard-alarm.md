@@ -39,7 +39,7 @@ Gunakan [panduan misi](../features/missions.md) untuk mencocokkan tugas dengan l
 
 ## Pertahankan cadangan standar untuk pagi dengan konsekuensi tinggi
 
-Penolakan berbasis misi tidak menghilangkan mode kegagalan tingkat telepon. Izin, optimalisasi baterai, volume dan限制an vendor masih penting. Untuk penerbangan, janji medis atau acara lain dengan konsekuensi tinggi, gunakan alarm independen kedua sampai penyiapan telah diuji dalam kondisi semalam nyata.
+Penolakan berbasis misi tidak menghilangkan mode kegagalan tingkat telepon. Izin, optimalisasi baterai, volume dan pembatasan vendor masih penting. Untuk penerbangan, janji medis atau acara lain dengan konsekuensi tinggi, gunakan alarm independen kedua sampai penyiapan telah diuji dalam kondisi semalam nyata.
 
 Ikuti [prosedur penyiapan dan pengujian](../guides/set-up-an-alarm.md), lalu pertahankan [daftar periksa pengiriman](../help/alarm-delivery.md). Jika jam alarm meja samping yang sederhana sudah berfungsi andal dan penolakan tidak sengaja bukan masalahnya, gesekan ekstra BarcodeWake mungkin memberikan sedikit manfaat.
 

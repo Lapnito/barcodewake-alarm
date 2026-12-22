@@ -1,29 +1,32 @@
 ---
-title: BarcodeWake dokumentasi log perubahan
+title: BarcodeWake ഡോക്യുമെന്റേഷൻ മാറ്റങ്ങളുടെ രേഖ
 lang: ml
 app: barcodewake-alarm
 page_type: changelog
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake version history
 facts_used:
   - known_limitations
   - export_formats
 ---
-# BarcodeWake dokumentasi log perubahan
 
-Changelog ini merekodkan bukti dokumentasi, bukan janji bahawa setiap keupayaan sumber telah sampai ke setiap kedai aplikasi. Versi kedai awam dan versi sumber yang diperiksa kekal berasingan sehingga sesuatu keluaran sepadan disahkan secara bebas.
+# BarcodeWake ഡോക്യുമെന്റേഷൻ മാറ്റങ്ങളുടെ രേഖ
 
-## September 2026 dokumentasi asas
+ഈ പേജ് ഡോക്യുമെന്റേഷനിലെ മാറ്റങ്ങൾ രേഖപ്പെടുത്തുന്നു.
 
-- Mewujudkan satu set dokumentasi bahasa Inggeris dari sumber Flutter yang diperiksa, dasar privasi dan snapshot Google Play awam.
-- Merakam versi Google Play 1.0.0 secara berasingan daripada versi sumber 2.0.0+2.
-- Mendokumenkan misi barcode, QR, matematik, taip, goncang dan langkah yang terdapat dalam sumber semasa.
-- Mendokumenkan mod misi tunggal, rantaian dan rawak sebagai keupayaan sumber.
-- Menambah storan tempatan, hashing kod, telemetry pilihan dan sempadan tanpa akaun.
-- Menambah sandaran JSON, barcode sandaran PDF yang boleh dicetak dan pembezaan QR setup terhad.
-- Menambah penyelesaian masalah kebenaran, bateri dan kawalan vendor tanpa menjanjikan penghantaran terjamin.
-- Menahan klaim ketersediaan iOS awam kerana tiada senarai App Store yang disahkan tersedia.
+## 2026 ഡിസംബർ
 
-Gunakan [ketersediaan](availability.md) untuk kenyataan agihan terkini yang disahkan dan [fakta produk](facts.md) untuk sempadan bukti stabil. Perubahan khusus ciri harus mengemas kini fakta sumber dan rekod audit sebelum halaman ini disemak.
+- Google Play-യിലെ നിലവിലെ പതിപ്പ് 2.0.3 ആണെന്ന് രേഖപ്പെടുത്തി.
+- വസ്തുതകളും ലഭ്യതയും എന്ന പേജുകൾ പുതുക്കി.
 
+## 2026 സെപ്റ്റംബർ
+
+- ബാർകോഡ്, QR, കണക്ക്, ടൈപ്പിംഗ്, കുലുക്കൽ, ചുവടുകൾ എന്നീ മിഷനുകൾ വിവരിച്ചു.
+- സിംഗിൾ, ചെയിൻ, റാൻഡം മോഡുകൾ വിവരിച്ചു.
+- ഫോണിലെ സംഭരണം, കോഡ് ഹാഷ്, ഐച്ഛിക ടെലിമെട്രി, അക്കൗണ്ട് വേണ്ടാത്ത ഉപയോഗം എന്നിവ ചേർത്തു.
+- JSON ബാക്കപ്പ്, അച്ചടിക്കാവുന്ന PDF ബാക്കപ്പ്, സെറ്റപ്പ് QR എന്നിവ തമ്മിലുള്ള വ്യത്യാസം ചേർത്തു.
+- അനുമതികൾ, ബാറ്ററി, നിർമ്മാതാവിന്റെ നിയന്ത്രണങ്ങൾ എന്നിവയ്ക്കുള്ള പ്രശ്നപരിഹാരം ചേർത്തു.
+- iPhone പതിപ്പ് App Store-ൽ സ്ഥിരീകരിച്ചിട്ടില്ലാത്തതിനാൽ അത് ലഭ്യമാണെന്ന് പറയുന്നില്ല.
+
+ഇതും കാണുക: [ലഭ്യത](availability.md), [വസ്തുതകൾ](facts.md).
