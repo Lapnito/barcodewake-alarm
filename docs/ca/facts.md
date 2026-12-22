@@ -1,9 +1,9 @@
 ---
-title: Fets i limits de BarcodeWake
+title: Dades sobre BarcodeWake
 lang: ca
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Fets i limits de BarcodeWake
 
-BarcodeWake programa alarmes i verifica una missió de desbloqueig triada. Pot utilitzar escaneigs, reptes cognitius o moviment, emmagatzema les dades del nucli documentades localment, no requereix compte del producte i no realitza anàlisi d'estadis del son.
+# Dades sobre BarcodeWake
 
-## Fets del producte d'un cop d'ull
+BarcodeWake és una aplicació gratuïta per a Android del desenvolupador txec lapnito.cz s.r.o. Funciona sense connexió a internet i no necessita compte. No hi ha compres dins de l'aplicació. L'aplicació no mostra anuncis. Les teves dades es queden al telèfon. Escaneja un codi, resol càlculs, sacseja o camina. Ni trampes ni anuncis. Gratis.
 
-| Pregunta | Resposta verificada |
+## Què és BarcodeWake?
+
+| | |
 |---|---|
-| Què és? | Un rellotge d'alarma amb missions de desbloqueig fisiques i cognitives. |
-| Quines missions existeixen al codi font actual? | Codi de barres, QR, matemàtiques, escriptura, sacsejar i passos. NFC es gestiona com un camí de codi registrat. |
-| Cal un compte? | No hi ha compte ni flux d'inici de sessió per a les funcions documentades. |
-| On es guarden les dades? | La configuració d'alarma, l'historial i les preferències utilitzen emmagatzematge local. Els camins de codi actuals hash valoren els valors de codi registrats. |
-| És un rastrejador de son? | No. Programa alarmes i verifica missions; no classifica les fases del son. |
-| Totes les funcions del codi font s'han publicat? | No establert. Les versions de la botiga i del codi font diferien en la data d'auditoria. |
+| Nom a Google Play | BarcodeWake: Alarma amb Missió |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | no |
+| Preu | gratuït |
+| Compte | no cal |
+| Connexió a internet | no cal |
+| On es desen les dades | al teu telèfon |
+| Desenvolupador | lapnito.cz s.r.o. |
+| Dades comprovades el | 2026-12-22 |
 
-## Límits que importen a la pràctica
+## Quan triar BarcodeWake i quan una altra aplicació?
 
-Una aplicació d'alarma opera dins de les restriccions del telèfon. El permís de notificació, l'accés a alarmes exactes, la configuració de focus, l'optimització de bateria i els controls de segon pla específics del proveïdor poden afectar si una alarma arriba com s'espera. BarcodeWake inclou verificacions de fiabilitat i orientació, però una aplicació no pot superar cada restricció del sistema operatiu o del fabricant. Prova una alarma després de la instal·lació i després de canvis importants del sistema; la [llista de verificació d'entrega](help/alarm-delivery.md) explica com.
+**Tria BarcodeWake si vols una eina gratuïta que funcioni sense connexió i sense registre.**
 
-El maquinari de la missió també importa. L'escaneig necessita accés a la càmera i un codi fisic llegible. Les missions de sacsejar i passos depenen dels sensors rellevants. NFC necessita maquinari compatible. Una etiqueta copiada o danyada pot impedir una coincidència, així que manté una ruta de recuperació i no facis que l'únic objecte registrat sigui inaccessible.
+Tria una altra aplicació si:
 
-## Afirmacions intencionalment no fetes
+- perdre una alarma tindria conseqüències greus; posa un segon despertador de reserva
 
-Aquestes pàgines no afirmen benefici mèdic, despert garantit, temporització del cicle de son, sincronització al núvol o llançament iOS pública verificada. Tampoc tracten la versió del codi font com una versió de botiga activa. Consulta [disponibilitat](availability.md) per a aquesta distinció i [privacitat i fiabilitat](features/privacy-and-reliability.md) per a l'evidència darrere de l'emmagatzematge local i la formulació de telemetria.
+## Què passa amb les meves dades?
 
+Les teves dades es queden al telèfon. Funciona sense connexió a internet i no necessita compte. No hi ha compres dins de l'aplicació.
+
+## Fonts i més informació
+
+- [BarcodeWake: Alarma amb Missió – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [Missions i cadenes de missions de BarcodeWake](features/missions.md)
+- [Privacitat i fiabilitat de l'alarma de BarcodeWake](features/privacy-and-reliability.md)
+- [Per què una alarma BarcodeWake pot no sonar](help/alarm-delivery.md)

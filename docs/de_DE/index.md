@@ -24,7 +24,8 @@ Diese Reibung ist nützlich für Menschen, die einen gewöhnlichen Wecker aussch
 
 Verwenden Sie das [Einrichtungsleitfaden](guides/set-up-an-alarm.md), wenn Sie einen Alarm erstellen und einen physischen Code registrieren. Lesen Sie [Sicherung und Freigabe](guides/backup-and-sharing.md), bevor Sie Daten verschieben oder einen Einrichtungs-QR an jemand anderen senden. Das Freigabeformat schließt bewusst registrierte Codes, NFC-Kennungen, PINs und Alarmverlauf aus, sodass ein Empfänger die sensible Einrichtung lokal durchführen muss.
 
-Für eine kurze, prüfbare Zusammenfassung sehen Sie [Produktinformationen](facts.md). Für den Veröffentlichungsstatus verwenden Sie [Verfügbarkeit](availability.md): Die in diesem Audit erfasste öffentliche Google Play-Version unterscheidet sich von der Version, die der geprüfte Quellbaum angibt. Die neuere Quellversion wird daher als Quellkapazität dokumentiert und nicht als veröffentlichte Store-Version behauptet.
+- [Fakten zu BarcodeWake](facts.md)
+- [BarcodeWake: Download](availability.md)
 
 ## Grenzen von Datenschutz und Zuverlässigkeit
 

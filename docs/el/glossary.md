@@ -14,7 +14,7 @@ facts_used:
 
 # Ορολογία BarcodeWake
 
-BarcodeWake uses “mission” for the action required to dismiss an alarm. Scan missions verify a registered physical code; challenge missions verify an answer or movement; sharing and backup refer to different exchange formats.
+Στο BarcodeWake, «αποστολή» είναι η ενέργεια που πρέπει να ολοκληρώσετε για να σταματήσει το ξυπνητήρι. Οι αποστολές σάρωσης ελέγχουν έναν καταχωρισμένο κωδικό· οι αποστολές πρόκλησης ελέγχουν μια απάντηση ή μια κίνηση· η κοινή χρήση και το αντίγραφο ασφαλείας είναι διαφορετικές μορφές ανταλλαγής.
 
 ## Όροι συναγερμού και αποστολών
 

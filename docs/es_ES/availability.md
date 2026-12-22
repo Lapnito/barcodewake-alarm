@@ -1,34 +1,41 @@
 ---
-title: Disponibilidad y versiones de BarcodeWake
+title: BarcodeWake – Descarga
 lang: es_ES
 app: barcodewake-alarm
 page_type: availability
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - where is BarcodeWake available
 facts_used:
   - known_limitations
   - hardware_requirements
 ---
-# Disponibilidad y versiones de BarcodeWake
 
-BarcodeWake tiene un listado público verificado en Google Play para Android. En la fecha de auditoría, Google Play mostraba la versión 1.0.0, mientras que el proyecto fuente verificado declaraba la versión 2.0.0+2. No se verificó ningún listado público en App Store.
+# BarcodeWake: Descarga
 
-## Distribución pública verificada
+BarcodeWake es una aplicación gratuita para Android del desarrollador checo lapnito.cz s.r.o.
 
-El paquete Android aparece públicamente como [BarcodeWake: No Cheat Alarm en Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm&hl=en&gl=us). La instantánea de la tienda capturada para esta documentación informaba de la versión 1.0.0 y una fecha de última actualización en marzo de 2026. Esa instantánea es evidencia del listado en un momento determinado, no una promesa de que cada región vea el mismo despliegue o de que el listado permanecerá sin cambios.
+[**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
 
-El árbol de fuentes contiene proyectos de plataforma Android e iOS. El código fuente de la plataforma no demuestra la publicación en la tienda. Como no se verificó ninguna página de App Store, estos documentos describen los elementos relacionados con iOS únicamente como soporte de código fuente y no informan a los lectores de que BarcodeWake es actualmente descargable desde Apple.
+## ¿En qué teléfonos funciona BarcodeWake?
 
-## Por qué aparecen dos números de versión
+Teléfonos Android desde Google Play
 
-El repositorio `pubspec.yaml` declara la versión fuente 2.0.0+2 y su registro de cambios describe un sistema de misiones más amplio que el listado público capturado. Un despliegue en tienda puede ir por detrás de una rama de desarrollo, estar staged por región, o simplemente no haber sido publicado. Sin un registro coincidente en la tienda, la afirmación segura es estrecha: la capacidad existe en el código fuente verificado, mientras que la disponibilidad pública está probada solo para la versión de tienda capturada.
+| | |
+|---|---|
+| Nombre en Google Play | BarcodeWake: Alarma con Misión |
+| Google Play | 2.0.3 (2026-10-15) |
+| iPhone (App Store) | no |
+| Datos comprobados el | 2026-12-22 |
 
-Cuando una página de características dice "código fuente actual", esa elección de palabras es deliberada. Antes de depender de cadenas de misiones, compartir configuración u otra capacidad más nueva, verifica la versión de la aplicación instalada y los controles visibles. Comienza con [comportamiento de misiones](features/missions.md), luego usa la [guía de configuración](guides/set-up-an-alarm.md) solo para las opciones que tu compilación instalada realmente muestra.
+## ¿Es gratis BarcodeWake?
 
-## Requisitos del dispositivo y verificaciones de instalación
+Sí. La descarga es gratuita, sin compras dentro de la app y sin suscripción.
 
-El escaneo requiere permiso de cámara. Las misiones NFC, de movimiento y de pasos necesitan hardware de dispositivo correspondiente. La entrega de alarmas en Android puede requerir acceso a notificaciones y alarmas exactas, con configuraciones de batería adicionales en algunos fabricantes. Instala desde el listado de tienda verificado, crea una alarma de prueba a corto plazo, bloquea la pantalla y confirma tanto el sonido como la misión seleccionada antes de depender de ella para un despertar importante.
+## ¿Funciona BarcodeWake sin conexión?
 
-Para una lista concisa de límites, lee [hechos del producto](facts.md). Si una alarma de prueba falla, sigue la [solución de problemas de entrega de alarmas](help/alarm-delivery.md) en lugar de recrear repetidamente la alarma.
+Sí. Las funciones principales funcionan sin conexión a internet.
 
+- [Cómo configurar una alarma BarcodeWake](guides/set-up-an-alarm.md)
+- [¿Por qué una alarma BarcodeWake puede no sonar](help/alarm-delivery.md)
+- [Datos sobre BarcodeWake](facts.md)

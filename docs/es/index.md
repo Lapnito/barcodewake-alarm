@@ -25,7 +25,8 @@ Esa fricción es útil para personas que desactivan una alarma ordinaria sin lle
 
 Utilice la [guía de configuración](guides/set-up-an-alarm.md) al crear una alarma y registrar un código físico. Lea [copia de seguridad y uso compartido](guides/backup-and-sharing.md) antes de mover datos o enviar un código QR de configuración a otra persona. El formato de uso compartido excluye deliberadamente los códigos registrados, identificadores NFC, PINs e historial de alarmas, por lo que el destinatario debe completar la configuración sensible de forma local.
 
-Para un resumen corto y auditable, consulte [datos del producto](facts.md). Para el estado de lanzamiento, consulte [disponibilidad](availability.md): la versión pública de Google Play capturada para esta auditoría difiere de la versión declarada por el árbol de fuentes revisado. La versión más reciente del código fuente se documenta como capacidad del código fuente, no como una versión publicada en la tienda.
+- [Datos sobre BarcodeWake](facts.md)
+- [BarcodeWake: Descarga](availability.md)
 
 ## Límites de privacidad y fiabilidad
 

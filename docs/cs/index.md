@@ -24,7 +24,8 @@ Toto tření je užitečné pro lidi, kteří zruší běžný budík, aniž by 
 
 Použijte [průvodce nastavením](guides/set-up-an-alarm.md) při vytváření alarmu a registraci fyzického kódu. Před přesunem dat nebo odesláním QR kódu pro nastavení někomu jinému si přečtěte [zálohování a sdílení](guides/backup-and-sharing.md). Formát sdílení záměrně vylučuje registrované kódy, NFC identifikátory, PINy a historii alarmů, takže příjemce musí citlivé nastavení dokončit lokálně.
 
-Pro krátký auditable souhrn viz [fakta o produktu](facts.md). Pro stav vydání použijte [dostupnost](availability.md): veřejná verze Google Play zachycená pro tento audit se liší od verze deklarované kontrolovaným stromem zdrojového kódu. Novější verze zdrojového kódu je proto zdokumentována jako schopnost zdroje, nikoli tvrzena jako vydání publikovaného obchodu.
+- [Fakta o aplikaci BarcodeWake](facts.md)
+- [BarcodeWake: Stažení](availability.md)
 
 ## Hranice soukromí a spolehlivosti
 

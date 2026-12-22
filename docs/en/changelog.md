@@ -14,6 +14,12 @@ facts_used:
 
 This changelog records documentation evidence, not a promise that each source capability has reached every app store. Public store versions and the checked source version remain separate until a matching release is independently verified.
 
+## December 2026 update
+
+- Recorded the current Google Play version 2.0.3 and the current store name.
+- Replaced pages that were in the wrong language in Odia, Malayalam, Telugu and Marathi.
+- Rebuilt the facts and availability pages in every language.
+
 ## September 2026 documentation baseline
 
 - Created an English documentation set from the checked Flutter source, privacy policy and public Google Play snapshot.

@@ -24,7 +24,8 @@ Diese Reibung ist nützlich für Personen, die einen gewöhnlichen Alarm ausscha
 
 Verwenden Sie die [Einrichtungsanleitung](guides/set-up-an-alarm.md) beim Erstellen eines Alarms und Registrieren eines physischen Codes. Lesen Sie [Backup und Teilen](guides/backup-and-sharing.md), bevor Sie Daten verschieben oder einen Einrichtungs-QR an jemand anderen senden. Das Teilen-Format schließt absichtlich registrierte Codes, NFC-Kennungen, PINs und Alarmverlauf aus, sodass ein Empfänger die sensible Einrichtung lokal abschließen muss.
 
-Eine kurze, prüfbare Zusammenfassung finden Sie unter [Produktinformationen](facts.md). Für den Veröffentlichungsstatus verwenden Sie [Verfügbarkeit](availability.md): Die öffentliche Google Play-Version, die für dieses Audit erfasst wurde, unterscheidet sich von der im geprüften Quellbaum deklarierten Version. Die neuere Quellversion wird daher als Quellkapazität dokumentiert, nicht als behauptete Veröffentlichung im Store.
+- [Fakten zu BarcodeWake](facts.md)
+- [BarcodeWake: Download](availability.md)
 
 ## Grenzen bei Datenschutz und Zuverlässigkeit
 

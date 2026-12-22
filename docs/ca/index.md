@@ -24,7 +24,8 @@ Aquesta fricció és útil per a persones que interrompen un despertador ordinar
 
 Feu servir la [guia de configuració](guides/set-up-an-alarm.md) en crear una alarma i registrar un codi física. Llegiu la [còpia de seguretat i compartició](guides/backup-and-sharing.md) abans de moure dades o enviar un QR de configuració a algú altre. El format de compartició deliberadament exclou els codis registrats, identificadors NFC, PINs i historial d'alarmes, de manera que un receptor ha de completar la configuració sensible localment.
 
-Per a un resum curt i auditable, consulteu els [fets del producte](facts.md). Per a l'estat de llançament, feu servir la [disponibilitat](availability.md): la versió pública de Google Play capturada per a aquesta auditoria difereix de la versió declarada per l'arbre de codi font verificat. Per tant, la versió més recent del codi font es documenta com a capacitat del codi font, no s'afirma com a llançament de botiga publicat.
+- [Dades sobre BarcodeWake](facts.md)
+- [BarcodeWake: Descàrrega](availability.md)
 
 ## Límits de privacitat i fiabilitat
 

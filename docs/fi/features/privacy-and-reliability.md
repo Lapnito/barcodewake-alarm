@@ -19,7 +19,7 @@ BarcodeWake säilyttää dokumentoidut hälytysasetukset ja tehtävä tiedot lai
 
 ## Paikallinen data ei poista järjestelmäriippuvuuksia
 
-Paikallinen tallennus tarkoittaa, että tavallinen hälytysasetus ei vaadi BarcodeWaken pilvitiliä. Hälytystietueet, historia ja asetukset käsitellään sovelluksen paikallisen datakerroksen kautta. Rekisteröidyt viivakoodi-, QR- ja NFC-arvot esitetään SHA-256 hash-arvoina nykyisissä tallennus- ja tuontireiteissä, mikä välttää tavallisen raak值 säilyttämisen yhteensovittamista varten.
+Paikallinen tallennus tarkoittaa, että tavallinen hälytysasetus ei vaadi BarcodeWaken pilvitiliä. Hälytystietueet, historia ja asetukset käsitellään sovelluksen paikallisen datakerroksen kautta. Rekisteröidyt viivakoodi-, QR- ja NFC-arvot esitetään SHA-256 hash-arvoina nykyisissä tallennus- ja tuontireiteissä, mikä välttää tavallisen raaka-arvon säilyttämisen yhteensovittamista varten.
 
 Hash-merkintä ei ole sama kuin jokaisen sovellustietueen salaus, eikä paikallinen tallennus ole varmuuskopio. Joku, jolla on pääsy lukitsemattomaan laitteeseen, voi silti nähdä hälytysten nimet, aikataulut tai historian sovelluksen kautta. Kadonnut tai nollattu puhelin voi myös menettää paikalliset tiedot, ellei käyttäjä ole tehnyt vientiä. Katso [varmuuskopiointi ja jakaminen](../guides/backup-and-sharing.md) muotojen ja niiden eri tarkoitusten osalta.
 

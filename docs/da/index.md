@@ -24,7 +24,8 @@ Denne friktion er nyttig for personer, der afviser en almindelig alarm uden at b
 
 Brug [opsætningsguiden](guides/set-up-an-alarm.md) ved oprettelse af en alarm og registrering af en fysisk kode. Læs [sikkerhedskopiering og deling](guides/backup-and-sharing.md) før flytning af data eller afsendelse af en opsætnings-QR til en anden. Delingsformatet udelader bevidst registrerede koder, NFC-identifikatorer, PIN-koder og alarmhistorik, så en modtager skal fuldføre følsom opsætning lokalt.
 
-For et kort, reviderbart resumé, se [produktfakta](facts.md). For udgivelsesstatus, brug [tilgængelighed](availability.md): den offentlige Google Play-version, der er indfanget til denne revision, afviger fra den version, der er erklæret af den kontrollerede kilde-træ. Den nyere kildeversion er derfor dokumenteret som kildekapacitet, ikke hævdet som en udgivet butiksudgivelse.
+- [Fakta om BarcodeWake](facts.md)
+- [BarcodeWake: Hent appen](availability.md)
 
 ## Grænser for privatlivets fred og pålidelighed
 

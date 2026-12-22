@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake-faktat ja rajoitukset
+title: Tietoja – BarcodeWake
 lang: fi
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# BarcodeWake-faktat ja rajoitukset
 
-BarcodeWake aikatauluttaa hälytyksiä ja varmistaa valitun hylkäisytehtävän suorituksen. Se voi käyttää skannauksia, kognitiivisia haasteita tai liikettä, tallentaa dokumentoidun ydindatan paikallisesti, ei vaadi tuotetiliä eikä suorita univaiheanalyysiä.
+# Tietoja: BarcodeWake
 
-## Tuotefaktat yhdellä silmäyksellä
+BarcodeWake on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: Android. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi. Skannaa viivakoodi, laske, ravista, kävele. Ei huijausta, ei mainoksia. Ilmainen.
 
-| Kysymys | Vahvistettu vastaus |
+## Mikä on BarcodeWake?
+
+| | |
 |---|---|
-| Mitä se on? | Herätyskello fyysisillä ja kognitiivisilla hylkäisytehtävillä. |
-| Mitkä tehtävät ovat nykyisessä lähdekoodissa? | Viivakoodi, QR-koodi, matematiikka, kirjoitus, ravistus ja askeleet. NFC käsitellään rekisteröitynä koodipoluna. |
-| Onko tiliä vaadittu? | Ei. Dokumentoituja ominaisuuksia varten ei ole liittymistä tai sisäänkirjautumista. |
-| Missä tietoja säilytetään? | Hälytyskonfiguraatio, historia ja asetukset käyttävät paikallista tallennusta. Nykyiset koodipolut hash-arvoavat rekisteröidyt koodiarvot. |
-| Onko se uniseurantalaite? | Ei. Se aikatauluttaa hälytyksiä ja varmistaa tehtävien suorituksen; se ei luokittele univaiheita. |
-| Onko jokainen lähdekoodin ominaisuus julkaistu? | Ei vahvistettu. Kaupan ja lähdekoodin versiot erosivat auditointipäivänä. |
+| Nimi Google Playssa | BarcodeWake: Tehtäväherätys |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | ei |
+| Hinta | ilmainen |
+| Tili | ei tarvita |
+| Internetyhteys | ei tarvita |
+| Tietojen tallennuspaikka | puhelimessasi |
+| Kehittäjä | lapnito.cz s.r.o. |
+| Tiedot tarkistettu | 2026-12-22 |
 
-## Käytännössä merkitykselliset rajoitukset
+## Milloin kannattaa valita BarcodeWake ja milloin jokin muu sovellus?
 
-Hälytyssovellus toimii puhelintason rajoitusten sisällä. Ilmoituslupa, tarkkojen hälytysten käyttö, keskitysasetukset, akun optimointi ja valmistajakohtaiset taustasäätimet voivat vaikuttaa siihen, saapuuko hälytys odotetulla tavalla. BarcodeWake sisältää luotettavuustarkistuksia ja ohjeistusta, mutta sovellus ei voi ohittaa jokaista käyttöjärjestelmän tai valmistajan rajoitusta. Testaa hälytys asennuksen jälkeen ja suurten järjestelmämuutosten jälkeen; [toimituslista](help/alarm-delivery.md) selittää, miten se tehdään.
+**Valitse BarcodeWake, jos haluat ilmaisen työkalun, joka toimii offline-tilassa ja ilman rekisteröitymistä.**
 
-Tehtävien laitteisto on myös merkityksellistä. Skannaaminen vaatii kamerayhteyden ja luettavan fyysisen koodin. Ravistus- ja askeltehtävät riippuvat asianmukaisista sensoreista. NFC vaatii yhteensopivan laitteiston. Kopioitu tai vaurioitunut tarra voi estää yhteensopivuuden, joten pidä ylläpalautuspolku äläkä tee ainoasta rekisteröidystä objektista saavuttamatonta.
+Valitse toinen sovellus, jos:
 
-## Tahallisesti tekemättömät väitteet
+- ohi mennyt herätys aiheuttaisi vakavia seurauksia; aseta toinen herätys varalle
 
-Nämä sivut eivät väitä lääketieteellistä hyötyä, taattua heräämistä, unisyklien ajoitusta, pilvisynkronointia tai vahvistettua julkista iOS-julkaisua. Ne eivät myöskään kohtele lähdeversiota live-kauppaversiona. Katso [saatavuus](availability.md) kyseiselle erolle ja [tietosuoja ja luotettavuus](features/privacy-and-reliability.md) paikallisen tallennuksen ja telemetriaterminologian todisteista.
+## Mitä tiedoilleni tapahtuu?
 
+Tietosi pysyvät puhelimessasi. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole.
+
+## Lähteet ja lisälukemista
+
+- [BarcodeWake: Tehtäväherätys – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake-tehtävät ja tehtäväketjut](features/missions.md)
+- [BarcodeWaken tietosuoja ja hälytyksen luotettavuus](features/privacy-and-reliability.md)
+- [Miksi BarcodeWake-herätys ei välttämättä soi](help/alarm-delivery.md)

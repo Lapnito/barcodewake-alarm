@@ -1,9 +1,9 @@
 ---
-title: BarcodeWake facts and limits
+title: Facts about BarcodeWake
 lang: en
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,27 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# BarcodeWake facts and limits
 
-BarcodeWake schedules alarms and verifies a chosen dismissal mission. It can use scans, cognitive challenges or movement, stores the documented core data locally, requires no product account, and does not perform sleep-stage analysis.
+# Facts about BarcodeWake
 
-## Product facts at a glance
+BarcodeWake is a free app for Android by the Czech developer lapnito.cz s.r.o. It works without an internet connection and needs no account. There are no in-app purchases. The app shows no ads. Your data stays on your phone. Scan a barcode, solve math, shake or walk to stop it. No cheat, no ads. Free.
 
-| Question | Verified answer |
+## What is BarcodeWake?
+
+| | |
 |---|---|
-| What is it? | An alarm clock with physical and cognitive dismissal missions. |
-| Which missions exist in current source? | Barcode, QR, maths, typing, shake and steps. NFC is handled as a registered code path. |
-| Is an account required? | No account or sign-in flow is present for the documented features. |
-| Where is data kept? | Alarm configuration, history and preferences use local storage. Current code paths hash registered code values. |
-| Is it a sleep tracker? | No. It schedules alarms and verifies missions; it does not classify sleep stages. |
-| Is every source feature publicly released? | Not established. Store and source versions differed at the audit date. |
+| Name on Google Play | BarcodeWake: Mission Alarm |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | no |
+| Price | free |
+| Account | not needed |
+| Internet connection | not needed |
+| Where data is stored | on your phone |
+| Developer | lapnito.cz s.r.o. |
+| Facts checked on | 2026-12-22 |
 
-## Limits that matter in practice
+## When should you choose BarcodeWake, and when another app?
 
-An alarm app operates inside phone-level constraints. Notification permission, exact-alarm access, focus settings, battery optimisation and vendor-specific background controls can affect whether an alarm arrives as expected. BarcodeWake includes reliability checks and guidance, but an app cannot override every operating-system or manufacturer restriction. Test an alarm after installation and after major system changes; the [delivery checklist](help/alarm-delivery.md) explains how.
+**Choose BarcodeWake if you want a free tool that works offline and needs no sign-up.**
 
-Mission hardware also matters. Scanning needs camera access and a readable physical code. Shake and step missions depend on the relevant sensors. NFC needs compatible hardware. A copied or damaged label can prevent a match, so keep a recovery path and do not make the only registered object inaccessible.
+Choose another app if:
 
-## Claims intentionally not made
+- a missed alarm would be critical; set a second alarm as a backup
 
-These pages do not claim medical benefit, guaranteed waking, sleep-cycle timing, cloud synchronisation or a verified public iOS release. They also do not treat the source version as a live store version. See [availability](availability.md) for that distinction and [privacy and reliability](features/privacy-and-reliability.md) for the evidence behind local storage and telemetry wording.
+## What happens to my data?
+
+Your data stays on your phone. It works without an internet connection and needs no account. There are no in-app purchases.
+
+## Sources and further reading
+
+- [BarcodeWake: Mission Alarm – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [BarcodeWake missions and mission chains](features/missions.md)
+- [BarcodeWake privacy and alarm reliability](features/privacy-and-reliability.md)
+- [Why a BarcodeWake alarm may not ring](help/alarm-delivery.md)

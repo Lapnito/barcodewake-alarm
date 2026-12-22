@@ -24,7 +24,8 @@ Tämä kitka on hyödyllinen ihmisille, jotka keskeyttävät tavallisen herätyk
 
 Käytä [asennusopasta](guides/set-up-an-alarm.md) luodessasi herätystä ja rekisteröidessäsi fyysistä koodia. Lue [varmuuskopiointi ja jakaminen](guides/backup-and-sharing.md) ennen tietojen siirtämistä tai asennus-QR:n lähettämistä toiselle. Jakomuoto sulkee tarkoituksella pois rekisteröidyt koodit, NFC-tunnukset, PIN-koodit ja herätyshistorian, joten vastaanottajan on suoritettava arkaluonteinen asennus paikallisesti.
 
-Lyhyt, tarkastettavissa oleva yhteenveto löytyy kohdasta [tuotetiedot](facts.md). Julkaisutilaa varten käytä [saatavuutta](availability.md): tämän auditoinnin kaappaama julkinen Google Play -versio eroaa tarkistetun lähdepuun ilmoitetusta versiosta. Siksi uudempi lähdeversio dokumentoidaan lähdeominaisuutena, eikä sitä väitetä julkaistuksi kauppaversioksi.
+- [Tietoja: BarcodeWake](facts.md)
+- [BarcodeWake: Lataa](availability.md)
 
 ## Yksityisyyden ja luotettavuuden rajat
 

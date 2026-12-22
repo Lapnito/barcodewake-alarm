@@ -1,9 +1,9 @@
 ---
-title: How to set up a BarcodeWake alarm
+title: BarcodeWake-herätyksen asettaminen
 lang: fi
 app: barcodewake-alarm
 page_type: guide
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - how to set up a BarcodeWake alarm
 facts_used:
@@ -11,29 +11,33 @@ facts_used:
   - hardware_requirements
   - accuracy_limits
 ---
-# How to set up a BarcodeWake alarm
 
-Create the schedule first, choose a mission that is safe and practical, grant the required permissions, then run a near-term locked-screen test. For scan missions, register a durable object that will be available and readable when the alarm rings.
+# BarcodeWake-herätyksen asettaminen
 
-## Choose the mission before the object
+Aseta ensin aika, valitse turvallinen ja käytännöllinen tehtävä, anna tarvittavat käyttöoikeudet ja tee sitten koeherätys näyttö lukittuna. Rekisteröi skannaustehtävää varten kestävä esine, joka on saatavilla ja luettavissa, kun herätys soi.
 
-Decide what action should separate waking from dismissal. A barcode in another room creates physical distance. Maths or typing adds concentration without requiring a camera. Shake or steps adds movement but depends on sensors and may not suit every person or environment. The [mission reference](../features/missions.md) explains the trade-offs among single, chain and random modes.
+## Valitse tehtävä ennen esinettä
 
-If using a barcode, QR code or NFC tag, choose something durable. Avoid disposable packaging, an object another household member may move, or a code that will be inaccessible while travelling. Check that the camera can focus in the expected light. NFC needs a compatible phone and tag.
+Päätä, mitä sinun pitää tehdä ennen kuin herätys sammuu. Toisessa huoneessa oleva viivakoodi luo etäisyyttä. Laskutehtävä tai kirjoittaminen vaatii keskittymistä ilman kameraa. Ravistelu ja askeleet vaativat liikettä ja antureita, eivätkä ne sovi kaikille. Erot on selitetty [tehtäväsivulla](../features/missions.md).
 
-## Configure the schedule and dismissal rule
+Valitse viivakoodille, QR-koodille tai NFC-tunnisteelle kestävä paikka. Vältä pois heitettäviä pakkauksia, esineitä, joita joku muu voi siirtää, ja koodeja, joihin et pääse matkoilla. Varmista, että kamera tarkentaa aamun valaistuksessa. NFC vaatii yhteensopivan puhelimen ja tunnisteen.
 
-Open the alarm editor, set the desired time and active days, then select the mission shown by the installed build. Configure its difficulty or target conservatively for the first test. If the installed version supports chains, arrange missions in an order that can be completed safely without rushing across stairs or leaving a secure area.
+## Määritä aikataulu ja sammutustapa
 
-Register the physical code from the mission setup flow. Give the alarm a label that identifies the intended routine rather than exposing sensitive information. Review volume, vibration and any wake-up follow-up options visible in the installed build. Available controls can differ because the [public and source versions](../availability.md) were not identical at the audit date.
+1. Avaa herätyksen muokkaus ja aseta aika ja viikonpäivät.
+2. Valitse tehtävä ja pidä vaikeustaso ensimmäisessä kokeessa matalana.
+3. Rekisteröi koodi tehtävän asetuksissa.
+4. Anna herätykselle nimi, joka ei paljasta arkaluonteisia tietoja.
+5. Tarkista äänenvoimakkuus, värinä ja heräämisen jälkitarkistus.
 
-## Grant permissions with a purpose
+Jos ketjutat tehtäviä, valitse järjestys, jossa sinun ei tarvitse kiirehtiä portaissa.
 
-Allow notifications and alarm-related access needed for delivery. Grant camera access only when using a scan mission, and sensor access when the chosen mission needs it. On Android, review exact-alarm and battery settings if the app's reliability check flags them. Do not assume that saving an alarm proves background delivery is permitted.
+## Anna vain tarvittavat käyttöoikeudet
 
-## Test the complete overnight path
+Salli ilmoitukset ja herätyksiin liittyvät oikeudet. Kameraa tarvitaan vain skannaustehtävään ja antureita vain liiketehtäviin. Tarkista Androidissa tarkkojen herätysten ja akun asetukset, jos sovelluksen luotettavuustarkistus huomauttaa niistä. Tallennettu herätys ei vielä takaa, että se saa toimia taustalla.
 
-Set a test a few minutes ahead. Lock the screen, leave BarcodeWake in the background and put the phone in the same sound and power state planned for overnight. Confirm that the alarm appears, audio is audible and the exact selected mission can be completed. Then repeat after moving the registered object to its real location.
+## Kokeile samoissa oloissa kuin yöllä
 
-If delivery fails, use the [alarm delivery checklist](../help/alarm-delivery.md). If it succeeds, consider making a [local backup](backup-and-sharing.md) after the setup is stable.
+Aseta herätys muutaman minuutin päähän, lukitse näyttö ja jätä sovellus taustalle. Varmista, että herätys tulee näkyviin, ääni kuuluu ja tehtävän voi suorittaa. Toista koe, kun esine on oikealla paikallaan.
 
+Jos herätys ei soi, käytä [tarkistuslistaa](../help/alarm-delivery.md). Jos kaikki toimii, tee [varmuuskopio](backup-and-sharing.md).

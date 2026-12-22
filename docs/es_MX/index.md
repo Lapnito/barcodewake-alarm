@@ -18,13 +18,14 @@ BarcodeWake es un reloj despertador que convierte la acción de silenciar la ala
 
 La idea central es distancia más intención. Si el código registrado está pegado a un objeto que está lejos de la cama, silenciar la alarma implica levantarse, llegar a ese objeto y escanearlo. El mismo modelo de alarma también puede usar misiones de matemáticas, escritura, sacudidas o pasos. El código fuente actual soporta una única misión, una cadena ordenada o una selección aleatoria de misiones configuradas.
 
-Esa fricción es útil para personas que silencia una alarma обычную sin llegar a estar completamente alertas. No se trata de un análisis de etapas del sueño, orientación médica ni una garantía de que alguien se despertará. El soporte de hardware, los permisos y los controles de batería del proveedor aún afectan la entrega. La [referencia de misión](features/missions.md) explica las opciones, mientras que la [solución de problemas de entrega de alarma](help/alarm-delivery.md) cubre la configuración del sistema que puede interferir.
+Esa fricción es útil para personas que silencian una alarma normal sin llegar a estar completamente alertas. No se trata de un análisis de etapas del sueño, orientación médica ni una garantía de que alguien se despertará. El soporte de hardware, los permisos y los controles de batería del proveedor aún afectan la entrega. La [referencia de misión](features/missions.md) explica las opciones, mientras que la [solución de problemas de entrega de alarma](help/alarm-delivery.md) cubre la configuración del sistema que puede interferir.
 
 ## Comienza con el documento correcto
 
 Usa la [guía de configuración](guides/set-up-an-alarm.md) al crear una alarma y registrar un código físico. Lee la [copia de seguridad y uso compartido](guides/backup-and-sharing.md) antes de mover datos o enviar un QR de configuración a otra persona. El formato de uso compartido excluye deliberadamente los códigos registrado, identificadores NFC, PINs e historial de alarmas, por lo que el destinatario debe completar la configuración sensible de manera local.
 
-Para un resumen breve y auditable, consulta los [datos del producto](facts.md). Para conocer el estado de lanzamiento, consulta la [disponibilidad](availability.md): la versión pública de Google Play capturada para esta auditoría difiere de la versión declarada por el árbol de código fuente revisado. Por lo tanto, la versión más reciente del código fuente se documenta como capacidad del código fuente, no se afirma como un lanzamiento publicado en la tienda.
+- [Datos sobre BarcodeWake](facts.md)
+- [BarcodeWake: Descarga](availability.md)
 
 ## Límites de privacidad y confiabilidad
 

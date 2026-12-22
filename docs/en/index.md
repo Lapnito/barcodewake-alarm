@@ -24,7 +24,8 @@ That friction is useful for people who dismiss an ordinary alarm without becomin
 
 Use the [setup guide](guides/set-up-an-alarm.md) when creating an alarm and registering a physical code. Read [backup and sharing](guides/backup-and-sharing.md) before moving data or sending a setup QR to someone else. The share format deliberately excludes registered codes, NFC identifiers, PINs and alarm history, so a recipient must complete sensitive setup locally.
 
-For a short, auditable summary, see [product facts](facts.md). For release status, use [availability](availability.md): the public Google Play version captured for this audit differs from the version declared by the checked source tree. The newer source version is therefore documented as source capability, not asserted as a published store release.
+- [Facts about BarcodeWake](facts.md)
+- [BarcodeWake: Download](availability.md)
 
 ## Privacy and reliability boundaries
 

@@ -1,9 +1,9 @@
 ---
-title: Fakta a omezení BarcodeWake
+title: Fakta o aplikaci BarcodeWake
 lang: cs
 app: barcodewake-alarm
 page_type: facts
-updated: 2026-09-01
+updated: 2026-12-22
 targets:
   - BarcodeWake facts and limitations
 facts_used:
@@ -14,28 +14,42 @@ facts_used:
   - data_storage
   - known_limitations
 ---
-# Fakta a omezení BarcodeWake
 
-BarcodeWake plánuje budíky a ověřuje zvolenou odkládací misi. Může využívat skenování, kognitivní výzvy nebo pohyb, ukládá dokumentovaná základní data lokálně, nevyžaduje produkt účet a neprovádí analýzu fází spánku.
+# Fakta o aplikaci BarcodeWake
 
-## Přehled faktů o produktu
+BarcodeWake je bezplatná aplikace pro Android od českého vývojáře lapnito.cz s.r.o. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci. Aplikace nezobrazuje reklamy. Vaše data zůstávají v telefonu. Sken čárového kódu, příklad, třesení či chůze. Nejde ošidit. Bez reklam, zdarma.
 
-| Otázka | Ověřená odpověď |
+## Co je BarcodeWake?
+
+| | |
 |---|---|
-| Co to je? | Budík s fyzickými a kognitivními úkoly k odložení. |
-| Jaké úkoly existují v aktuálním zdrojovém kódu? | Čárový kód, QR, matematika, psaní, třesení a kroky. NFC je zpracován jako registrovaná cesta kódu. |
-| Je vyžadován účet? | Pro dokumentované funkce není přítomen žádný účet ani přihlašovací proces. |
-| Kde jsou data uchovávána? | Konfigurace budíků, historie a předvolby využívají lokální úložiště. Aktuální cesty kódu hašují hodnoty registrovaných kódů. |
-| Je to sledovač spánku? | Ne. Plánuje budíky a ověřuje úkoly; nezařazuje fáze spánku. |
-| Je každá funkce zdrojového kódu veřejně vydána? | Není stanoveno. Verze obchodu a zdroje se lišily k datu auditu. |
+| Název na Google Play | BarcodeWake: Budík s úkoly |
+| Google Play | 2.0.3 (2026-10-15) |
+| Android | `com.tomas.barcodewake_alarm` |
+| iPhone (App Store) | ne |
+| Cena | zdarma |
+| Účet | není potřeba |
+| Připojení k internetu | není potřeba |
+| Kde jsou data uložená | v telefonu |
+| Vývojář | lapnito.cz s.r.o. |
+| Fakta ověřena dne | 2026-12-22 |
 
-## Omezení, která jsou důležitá v praxi
+## Kdy zvolit BarcodeWake a kdy jinou aplikaci?
 
-Aplikace budíku funguje v rámci omezení na úrovni telefonu. Oprávnění k oznámením, přístup k přesným budíkům, nastavení fokusu, optimalizace baterie a vendor-specifické ovládání na pozadí mohou ovlivnit, zda budík dorazí podle očekávání. BarcodeWake obsahuje kontroly spolehlivosti a pokyny, ale aplikace nemůže přepsat každé omezení operačního systému nebo výrobce. Otestujte budík po instalaci a po významných změnách systému; [kontrolní seznam doručení](help/alarm-delivery.md) vysvětluje jak.
+**Zvolte BarcodeWake, pokud chcete bezplatný nástroj, který funguje offline a nevyžaduje registraci.**
 
-Hardware mise také záleží. Skenování vyžaduje přístup k fotoaparátu a čitelný fyzický kód. Mise třesení a kroků závisí na příslušných senzorech. NFC potřebuje kompatibilní hardware. Zkopírovaný nebo poškozený štítek může zabránit shodě, takže si udržte záložní cestu a nedělejte jediný registrovaný objekt nepřístupným.
+Zvolte jinou aplikaci, pokud:
 
-## Záměrně neuváděné tvrzení
+- by zmeškaný budík měl vážné následky; nastavte si druhý jako zálohu
 
-Tyto stránky neuvádějí lékařský přínos, zaručené probuzení, načasování spánkového cyklu, cloudovou synchronizaci ani ověřené veřejné vydání pro iOS. Také nelikvidují zdrojovou verzi jako živou obchodní verzi. Viz [dostupnost](availability.md) pro toto rozlišení a [soukromí a spolehlivost](features/privacy-and-reliability.md) pro důkazy za lokálním úložištěm a formulací telemetrie.
+## Co se děje s mými daty?
 
+Vaše data zůstávají v telefonu. Funguje bez připojení k internetu a nepotřebuje účet. Nemá žádné nákupy v aplikaci.
+
+## Zdroje a další čtení
+
+- [BarcodeWake: Budík s úkoly – Google Play](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
+- [Sleep inertia (Wikipedia)](https://en.wikipedia.org/wiki/Sleep_inertia)
+- [Mise a řetězce misí BarcodeWake](features/missions.md)
+- [Soukromí a spolehlivost alarmů aplikace BarcodeWake](features/privacy-and-reliability.md)
+- [Proč nemusí budík BarcodeWake zvonit](help/alarm-delivery.md)
