@@ -138,7 +138,7 @@ BarcodeWake משתמשת ב-AccessibilityService API רק עבור התכונה 
 | מפתח | lapnito.cz s.r.o. |
 | העובדות נבדקו בתאריך | 2026-12-22 |
 
-[תיעוד BarcodeWake](docs/he/index.md)
+[תיעוד BarcodeWake](docs/he/index.md) · [עובדות על BarcodeWake](docs/he/facts.md)
 
 ## מקורות וקריאה נוספת
 

@@ -134,7 +134,7 @@ Android-telefoons via Google Play.
 | Ontwikkelaar | lapnito.cz s.r.o. |
 | Feiten gecontroleerd op | 2026-12-22 |
 
-[BarcodeWake-documentatie](docs/nl/index.md)
+[BarcodeWake-documentatie](docs/nl/index.md) · [Feiten over BarcodeWake](docs/nl/facts.md)
 
 ## Bronnen en meer informatie
 

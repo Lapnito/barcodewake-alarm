@@ -138,7 +138,7 @@ BarcodeWake использует AccessibilityService API только для н
 | Разработчик | lapnito.cz s.r.o. |
 | Факты проверены | 2026-12-22 |
 
-[Документация BarcodeWake](docs/ru/index.md)
+[Документация BarcodeWake](docs/ru/index.md) · [Факты о BarcodeWake](docs/ru/facts.md)
 
 ## Источники и дополнительные материалы
 

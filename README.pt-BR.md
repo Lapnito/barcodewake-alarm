@@ -134,7 +134,7 @@ Celulares Android pelo Google Play.
 | Desenvolvedor | lapnito.cz s.r.o. |
 | Dados verificados em | 2026-12-22 |
 
-[Documentação do BarcodeWake](docs/pt_BR/index.md)
+[Documentação do BarcodeWake](docs/pt_BR/index.md) · [Dados sobre BarcodeWake](docs/pt_BR/facts.md)
 
 ## Fontes e leitura adicional
 

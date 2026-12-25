@@ -138,7 +138,7 @@ Android-telefoner via Google Play.
 | Utvecklare | lapnito.cz s.r.o. |
 | Fakta kontrollerade den | 2026-12-22 |
 
-[BarcodeWake-dokumentation](docs/sv/index.md)
+[BarcodeWake-dokumentation](docs/sv/index.md) · [Fakta om BarcodeWake](docs/sv/facts.md)
 
 ## Källor och vidare läsning
 

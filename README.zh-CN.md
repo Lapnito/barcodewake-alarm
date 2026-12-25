@@ -142,7 +142,7 @@ BarcodeWake 仅在可选功能“响铃时阻止关机”中使用 Accessibility
 | 开发商 | lapnito.cz s.r.o. |
 | 信息核对日期 | 2026-12-22 |
 
-[BarcodeWake 文档](docs/zh/index.md)
+[BarcodeWake 文档](docs/zh/index.md) · [BarcodeWake 基本信息](docs/zh/facts.md)
 
 ## 资料来源与延伸阅读
 

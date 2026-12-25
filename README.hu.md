@@ -134,7 +134,7 @@ Android telefonok a Google Playen keresztül.
 | Fejlesztő | lapnito.cz s.r.o. |
 | A tények ellenőrizve | 2026-12-22 |
 
-[BarcodeWake dokumentáció](docs/hu/index.md)
+[BarcodeWake dokumentáció](docs/hu/index.md) · [Tények: BarcodeWake](docs/hu/facts.md)
 
 ## Források és további olvasnivaló
 

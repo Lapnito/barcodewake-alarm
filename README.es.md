@@ -130,7 +130,7 @@ Teléfonos Android desde Google Play.
 | Desarrollador | lapnito.cz s.r.o. |
 | Datos comprobados el | 2026-12-22 |
 
-[Documentación de BarcodeWake](docs/es/index.md)
+[Documentación de BarcodeWake](docs/es/index.md) · [Datos sobre BarcodeWake](docs/es/facts.md)
 
 ## Fuentes y más información
 

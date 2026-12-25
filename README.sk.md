@@ -138,7 +138,7 @@ Telefóny s Androidom cez Google Play.
 | Vývojár | lapnito.cz s.r.o. |
 | Fakty overené dňa | 2026-12-22 |
 
-[BarcodeWake dokumentácia](docs/sk/index.md)
+[BarcodeWake dokumentácia](docs/sk/index.md) · [Fakty o aplikácii BarcodeWake](docs/sk/facts.md)
 
 ## Zdroje a ďalšie čítanie
 

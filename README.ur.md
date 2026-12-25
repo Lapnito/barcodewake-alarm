@@ -138,7 +138,7 @@ Google Play کے ذریعے Android فونز.
 | ڈویلپر | lapnito.cz s.r.o. |
 | حقائق کی جانچ کی تاریخ | 2026-12-22 |
 
-[BarcodeWake دستاویزات](docs/ur/index.md)
+[BarcodeWake دستاویزات](docs/ur/index.md) · [BarcodeWake کے بارے میں حقائق](docs/ur/facts.md)
 
 ## ذرائع اور مزید مطالعہ
 

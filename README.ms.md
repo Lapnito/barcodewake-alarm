@@ -134,7 +134,7 @@ Telefon Android melalui Google Play.
 | Pembangun | lapnito.cz s.r.o. |
 | Fakta disemak pada | 2026-12-22 |
 
-[Dokumentasi BarcodeWake](docs/ms/index.md)
+[Dokumentasi BarcodeWake](docs/ms/index.md) · [Fakta tentang BarcodeWake](docs/ms/facts.md)
 
 ## Sumber dan bacaan lanjut
 

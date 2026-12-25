@@ -11,7 +11,7 @@
 
 ## Mikä on BarcodeWake?
 
-BarcodeWake on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: Android. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi. Skannaa viivakoodi, laske, ravista, kävele. Ei huijausta, ei mainoksia. Ilmainen.
+BarcodeWake on tšekkiläisen lapnito.cz s.r.o. -kehittäjän ilmainen sovellus. Alustat: Android. Se toimii ilman internetyhteyttä eikä vaadi tiliä. Sovelluksen sisäisiä ostoja ei ole. Sovellus ei näytä mainoksia. Tietosi pysyvät puhelimessasi. Skannaa viivakoodi, laske, ravista, kävele. Ei huijausta, ei mainoksia. Ilmainen. BarcodeWake on tehtäväherätyskello unikeoille.
 
 [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
 
@@ -134,7 +134,7 @@ Android-puhelimet Google Playn kautta.
 | Kehittäjä | lapnito.cz s.r.o. |
 | Tiedot tarkistettu | 2026-12-22 |
 
-[BarcodeWake-dokumentaatio](docs/fi/index.md)
+[BarcodeWake-dokumentaatio](docs/fi/index.md) · [Tietoja: BarcodeWake](docs/fi/facts.md)
 
 ## Lähteet ja lisälukemista
 

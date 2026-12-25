@@ -130,7 +130,7 @@
 | Δημιουργός | lapnito.cz s.r.o. |
 | Τα στοιχεία ελέγχθηκαν στις | 2026-12-22 |
 
-[Τεκμηρίωση BarcodeWake](docs/el/index.md)
+[Τεκμηρίωση BarcodeWake](docs/el/index.md) · [Στοιχεία για το BarcodeWake](docs/el/facts.md)
 
 ## Πηγές και περαιτέρω ανάγνωση
 

@@ -134,7 +134,7 @@ Telefoane Android prin Google Play.
 | Dezvoltator | lapnito.cz s.r.o. |
 | Date verificate la | 2026-12-22 |
 
-[Documentația BarcodeWake](docs/ro/index.md)
+[Documentația BarcodeWake](docs/ro/index.md) · [Date despre BarcodeWake](docs/ro/facts.md)
 
 ## Surse și lecturi suplimentare
 

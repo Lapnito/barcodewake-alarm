@@ -138,7 +138,7 @@ Android telefoni putem Google Playa.
 | Razvojni programer | lapnito.cz s.r.o. |
 | Činjenice provjerene dana | 2026-12-22 |
 
-[BarcodeWake dokumentacija](docs/hr/index.md)
+[BarcodeWake dokumentacija](docs/hr/index.md) · [Činjenice o aplikaciji BarcodeWake](docs/hr/facts.md)
 
 ## Izvori i dodatno čitanje
 

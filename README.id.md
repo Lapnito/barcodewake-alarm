@@ -138,7 +138,7 @@ Ponsel Android melalui Google Play.
 | Pengembang | lapnito.cz s.r.o. |
 | Fakta diperiksa pada | 2026-12-22 |
 
-[Dokumentasi BarcodeWake](docs/id/index.md)
+[Dokumentasi BarcodeWake](docs/id/index.md) · [Fakta tentang BarcodeWake](docs/id/facts.md)
 
 ## Sumber dan bacaan lanjutan
 

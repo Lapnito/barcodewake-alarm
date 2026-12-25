@@ -126,7 +126,7 @@ Téléphones Android via Google Play.
 | Développeur | lapnito.cz s.r.o. |
 | Informations vérifiées le | 2026-12-22 |
 
-[Documentation BarcodeWake](docs/fr/index.md)
+[Documentation BarcodeWake](docs/fr/index.md) · [Informations clés sur BarcodeWake](docs/fr/facts.md)
 
 ## Sources et lectures complémentaires
 

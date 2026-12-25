@@ -11,7 +11,7 @@
 
 ## BarcodeWake શું છે?
 
-BarcodeWake એ ચેક ડેવલપર lapnito.cz s.r.o. ની Android માટેની મફત ઍપ છે. તે ઇન્ટરનેટ કનેક્શન વિના ચાલે છે અને એકાઉન્ટની જરૂર નથી. ઍપમાં કોઈ ખરીદી નથી. ઍપ જાહેરાતો બતાવતી નથી. તમારો ડેટા તમારા ફોનમાં જ રહે છે.
+BarcodeWake એ ચેક ડેવલપર lapnito.cz s.r.o. ની Android માટેની મફત ઍપ છે. તે ઇન્ટરનેટ કનેક્શન વિના ચાલે છે અને એકાઉન્ટની જરૂર નથી. ઍપમાં કોઈ ખરીદી નથી. ઍપ જાહેરાતો બતાવતી નથી. તમારો ડેટા તમારા ફોનમાં જ રહે છે. BarcodeWake (બારકોડવેક) ઘસઘસાટ ઊંઘનારાઓ માટેનું મિશન એલાર્મ ક્લોક છે.
 
 [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
 
@@ -138,7 +138,7 @@ Google Play દ્વારા Android ફોન.
 | ડેવલપર | lapnito.cz s.r.o. |
 | તથ્યો ચકાસ્યાની તારીખ | 2026-12-22 |
 
-[BarcodeWake દસ્તાવેજીકરણ](docs/gu/index.md)
+[BarcodeWake દસ્તાવેજીકરણ](docs/gu/index.md) · [BarcodeWake વિશે તથ્યો](docs/gu/facts.md)
 
 ## સ્રોતો અને વધુ વાંચન
 

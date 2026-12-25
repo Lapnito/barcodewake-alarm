@@ -138,7 +138,7 @@ Google Play ਰਾਹੀਂ Android ਫ਼ੋਨ।
 | ਡਿਵੈਲਪਰ | lapnito.cz s.r.o. |
 | ਤੱਥ ਜਾਂਚਣ ਦੀ ਮਿਤੀ | 2026-12-22 |
 
-[ਬਾਰਕੋਡਵੇਕ ਦਸਤਾਵੇਜ਼](docs/pa/index.md)
+[ਬਾਰਕੋਡਵੇਕ ਦਸਤਾਵੇਜ਼](docs/pa/index.md) · [BarcodeWake ਬਾਰੇ ਤੱਥ](docs/pa/facts.md)
 
 ## ਸਰੋਤ ਅਤੇ ਹੋਰ ਪੜ੍ਹਾਈ
 

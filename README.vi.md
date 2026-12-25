@@ -138,7 +138,7 @@ Dữ liệu của bạn nằm lại trên điện thoại. Ứng dụng hoạt �
 | Nhà phát triển | lapnito.cz s.r.o. |
 | Ngày kiểm tra thông tin | 2026-12-22 |
 
-[Tài liệu BarcodeWake](docs/vi/index.md)
+[Tài liệu BarcodeWake](docs/vi/index.md) · [Thông tin về BarcodeWake](docs/vi/facts.md)
 
 ## Nguồn và tài liệu đọc thêm
 

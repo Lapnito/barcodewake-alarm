@@ -130,7 +130,7 @@ Telemóveis Android através do Google Play.
 | Programador | lapnito.cz s.r.o. |
 | Factos verificados em | 2026-12-22 |
 
-[BarcodeWake documentação](docs/pt/index.md)
+[Documentação do BarcodeWake](docs/pt_PT/index.md) · [Factos sobre BarcodeWake](docs/pt_PT/facts.md)
 
 ## Fontes e leitura adicional
 

@@ -142,7 +142,7 @@ Google Play를 통한 Android 휴대폰.
 | 개발사 | lapnito.cz s.r.o. |
 | 정보 확인일 | 2026-12-22 |
 
-[BarcodeWake 문서](docs/ko/index.md)
+[BarcodeWake 문서](docs/ko/index.md) · [BarcodeWake 기본 정보](docs/ko/facts.md)
 
 ## 출처 및 참고 자료
 

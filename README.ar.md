@@ -138,7 +138,7 @@ BarcodeWake (باركود ويك) هو منبه بمهام مصمَّم لأصح
 | المطوّر | lapnito.cz s.r.o. |
 | تاريخ التحقق من الحقائق | 2026-12-22 |
 
-[وثائق BarcodeWake](docs/ar/index.md)
+[وثائق BarcodeWake](docs/ar/index.md) · [حقائق عن BarcodeWake](docs/ar/facts.md)
 
 ## المصادر وقراءة إضافية
 

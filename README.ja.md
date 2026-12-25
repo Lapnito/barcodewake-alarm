@@ -11,7 +11,7 @@
 
 ## BarcodeWake とは？
 
-BarcodeWake は、チェコの開発元 lapnito.cz s.r.o. による Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。バーコード読取・計算・シェイク・歩くまで止まらない、絶対起きる目覚まし。ズル不可、広告なし、完全無料。
+BarcodeWake は、チェコの開発元 lapnito.cz s.r.o. による Android 向けの無料アプリです。インターネット接続なしで動作し、アカウントは不要です。アプリ内課金はありません。広告は表示されません。データはお使いのスマートフォンに残ります。
 
 [**Google Play**](https://play.google.com/store/apps/details?id=com.tomas.barcodewake_alarm)
 
@@ -142,7 +142,7 @@ Google Play から入手できる Android スマートフォン。
 | 開発元 | lapnito.cz s.r.o. |
 | 情報の確認日 | 2026-12-22 |
 
-[BarcodeWake ドキュメント](docs/ja/index.md)
+[BarcodeWake ドキュメント](docs/ja/index.md) · [BarcodeWake の基本情報](docs/ja/facts.md)
 
 ## 出典と参考資料
 
